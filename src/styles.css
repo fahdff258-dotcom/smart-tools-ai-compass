@@ -57,6 +57,9 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
   --color-ring-offset-background: var(--background);
+  --color-pricing-free: var(--pricing-free);
+  --color-pricing-paid: var(--pricing-paid);
+  --color-pricing-freemium: var(--pricing-freemium);
   --color-chart-1: var(--chart-1);
   --color-chart-2: var(--chart-2);
   --color-chart-3: var(--chart-3);
@@ -74,6 +77,9 @@
 
 :root {
   --radius: 0.625rem;
+  --pricing-free: oklch(0.46 0.1 160);
+  --pricing-paid: oklch(0.5 0.1 75);
+  --pricing-freemium: oklch(0.48 0.14 260);
   --background: oklch(1 0 0);
   --foreground: oklch(0.129 0.042 264.695);
   --card: oklch(1 0 0);
@@ -110,6 +116,9 @@
 
 .dark {
   color-scheme: dark;
+  --pricing-free: oklch(0.8 0.12 160);
+  --pricing-paid: oklch(0.84 0.12 75);
+  --pricing-freemium: oklch(0.8 0.1 260);
   --background: oklch(0.16 0.03 280);
   --foreground: oklch(0.97 0.01 280);
   --card: oklch(0.21 0.04 280);

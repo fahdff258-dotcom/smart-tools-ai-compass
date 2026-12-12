@@ -45,3 +45,8 @@ Common findings:
   handler.
 - Component defined inside a component: move it to module level.
 - File over 600 lines: move a component, hook or helper into its own file.
+
+## Directory structure
+- Keep the fixed curated sample catalog, category definitions, and pricing provenance in `src/lib/tools.ts` so featured and filtered cards use the same metadata.
+- Render every tool through `ToolCard` with typed pricing and best-for metadata so card details stay consistent across sections.
+- Keep suggestion delivery in `SuggestToolDialog`; its copy must explain the actual delivery method rather than claiming a submission was received.

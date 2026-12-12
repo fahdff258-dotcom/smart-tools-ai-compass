@@ -17,7 +17,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
           <Link to="/" className="text-2xl font-extrabold">
             <span className="text-gradient-brand">SmartAI</span> Hub
           </Link>
-          <nav className="flex gap-1 text-sm sm:gap-2">
+          <nav className="flex flex-wrap items-center gap-1 text-sm sm:gap-2">
             {nav.map((n) => (
               <Link
                 key={n.to}

@@ -1,4 +1,5 @@
 import { useState, type FormEvent } from "react";
+import { Mail, Plus } from "lucide-react";
 import { CONTACT_EMAIL } from "@/lib/site";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 
@@ -22,15 +23,16 @@ export function SuggestToolDialog() {
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="rounded-lg bg-gradient-brand px-3 py-2 font-semibold text-primary-foreground transition hover:opacity-90"
+        className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-gradient-brand px-3 py-2 font-semibold text-primary-foreground transition hover:opacity-90"
       >
-        اقترح أداة
+        <Plus aria-hidden="true" className="size-4" />
+        أضف أداة
       </button>
       <Dialog open={open} onOpenChange={setOpen}>
-        <DialogContent className="max-w-md border-border bg-card">
+        <DialogContent dir="rtl" className="max-w-md border-border bg-card p-6 sm:p-8">
           <form onSubmit={submit}>
-            <DialogTitle className="mb-1 text-2xl font-bold">اقترح أداة</DialogTitle>
-            <DialogDescription className="mb-5">سيُفتح بريدك الإلكتروني لإرسال الاقتراح إلينا.</DialogDescription>
+            <DialogTitle className="mb-2 text-2xl font-bold">أضف أداة</DialogTitle>
+            <DialogDescription className="mb-6 leading-relaxed">تعرف أداة مفيدة؟ اقترح اسمها ورابط موقعها الرسمي لمراجعتها وإضافتها إلى الدليل.</DialogDescription>
             <label className="mb-4 block text-sm">
               اسم الأداة
               <input required value={name} onChange={(e) => setName(e.target.value)} className="mt-1 w-full rounded-xl border border-input bg-background px-4 py-2.5 outline-hidden focus:border-primary" />
@@ -39,8 +41,9 @@ export function SuggestToolDialog() {
               رابط الموقع الرسمي
               <input required type="url" dir="ltr" placeholder="https://" value={url} onChange={(e) => setUrl(e.target.value)} className="mt-1 w-full rounded-xl border border-input bg-background px-4 py-2.5 outline-hidden focus:border-primary" />
             </label>
+            <p className="mb-5 rounded-xl bg-secondary p-3 text-xs leading-relaxed text-muted-foreground">سيُفتح تطبيق بريدك برسالة جاهزة إلى <span dir="ltr">{CONTACT_EMAIL}</span>. يجب إرسال الرسالة من تطبيق البريد؛ لا يُحفظ الاقتراح في الموقع.</p>
             <div className="flex gap-2">
-              <button type="submit" className="flex-1 rounded-xl bg-gradient-brand py-2.5 font-semibold text-primary-foreground">إرسال</button>
+              <button type="submit" className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-gradient-brand py-2.5 font-semibold text-primary-foreground"><Mail aria-hidden="true" className="size-4" />فتح البريد للإرسال</button>
               <button type="button" onClick={() => setOpen(false)} className="rounded-xl border border-border px-4 py-2.5">إلغاء</button>
             </div>
           </form>

@@ -13,7 +13,7 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "SmartAI Hub — دليل أدوات الذكاء الاصطناعي بالعربية" },
-      { name: "description", content: "اكتشف أفضل أدوات الذكاء الاصطناعي للكتابة والصور والفيديو والتعليم في دليل عربي واحد." },
+      { name: "description", content: "اكتشف 30 أداة ذكاء اصطناعي للكتابة والصور والفيديو والتعليم والإنتاجية والبرمجة، مع نوع التسعير ونصائح الاستخدام وروابط رسمية." },
       { property: "og:title", content: "SmartAI Hub — دليل أدوات الذكاء الاصطناعي" },
       { property: "og:description", content: "اكتشف أفضل أدوات الذكاء الاصطناعي في دليل عربي واحد." },
       { property: "og:type", content: "website" },
@@ -64,7 +64,8 @@ function Index() {
       )}
 
       <section className="mx-auto max-w-6xl px-4 py-14">
-        <h2 className="mb-6 text-3xl font-bold">جميع الأدوات</h2>
+        <h2 className="mb-3 text-3xl font-bold">جميع الأدوات</h2>
+        <p className="mb-6 text-sm leading-relaxed text-muted-foreground">{tools.length} أداة حقيقية · 5 أدوات في كل تصنيف. مجاني جزئياً يعني توفر استخدام مجاني محدود وخيارات مدفوعة. قد تتغير الخطط والحدود حسب البلد؛ راجع الموقع الرسمي قبل الاشتراك.</p>
         <div className="mb-8 flex flex-wrap gap-2">
           <Link
             to="."
