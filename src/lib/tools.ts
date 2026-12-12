@@ -1,9 +1,10 @@
-export type CategoryId = "writing" | "image" | "video" | "education";
+export type CategoryId = "writing" | "image" | "video" | "coding" | "education";
 
 export const categories: { id: CategoryId; name: string; icon: string }[] = [
   { id: "writing", name: "الكتابة بالذكاء الاصطناعي", icon: "✍️" },
   { id: "image", name: "توليد الصور", icon: "🎨" },
   { id: "video", name: "الفيديو", icon: "🎬" },
+  { id: "coding", name: "البرمجة", icon: "💻" },
   { id: "education", name: "التعليم والإنتاجية", icon: "📚" },
 ];
 
@@ -29,6 +30,11 @@ export const tools: Tool[] = [
   { name: "Synthesia", description: "إنشاء فيديوهات بمقدمين افتراضيين وبلغات متعددة.", category: "video", url: "https://www.synthesia.io" },
   { name: "Pika", description: "تحويل النصوص والصور إلى مقاطع فيديو قصيرة.", category: "video", url: "https://pika.art" },
   { name: "CapCut", description: "محرر فيديو بميزات ذكية مثل الترجمة التلقائية وإزالة الخلفية.", category: "video", url: "https://www.capcut.com" },
+  { name: "GitHub Copilot", description: "مساعد برمجة ذكي يقترح الأكواد ويكملها داخل محرر الكود مباشرة.", category: "coding", url: "https://github.com/features/copilot", featured: true },
+  { name: "Cursor", description: "محرر أكواد مبني على الذكاء الاصطناعي يفهم مشروعك بالكامل ويعدّل الملفات بطلب نصي.", category: "coding", url: "https://cursor.com" },
+  { name: "Replit", description: "بيئة تطوير سحابية مع وكيل ذكي يبني التطبيقات وينشرها من المتصفح.", category: "coding", url: "https://replit.com" },
+  { name: "Lovable", description: "منصة لبناء تطبيقات ومواقع ويب كاملة عبر المحادثة بالذكاء الاصطناعي.", category: "coding", url: "https://lovable.dev" },
+  { name: "Tabnine", description: "إكمال تلقائي للأكواد يدعم عشرات اللغات مع خيارات خصوصية للشركات.", category: "coding", url: "https://www.tabnine.com" },
   { name: "Notion AI", description: "مساعد ذكي داخل Notion لتنظيم الملاحظات وكتابة المستندات.", category: "education", url: "https://www.notion.com/product/ai", featured: true },
   { name: "Khanmigo", description: "معلم ذكي من أكاديمية خان يساعد الطلاب على التعلم.", category: "education", url: "https://www.khanmigo.ai" },
   { name: "Perplexity", description: "محرك بحث بالذكاء الاصطناعي يقدم إجابات مع المصادر.", category: "education", url: "https://www.perplexity.ai", featured: true },

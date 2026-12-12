@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
+import { CONTACT_EMAIL, X_HANDLE, X_URL } from "@/lib/site";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -25,8 +26,12 @@ function Contact() {
         </p>
         <div className="rounded-2xl border border-border bg-card p-8 shadow-glow">
           <p className="mb-2 text-sm text-muted-foreground">البريد الإلكتروني</p>
-          <a href="mailto:hello@smartaihub.com" dir="ltr" className="text-xl font-bold text-primary hover:underline">
-            hello@smartaihub.com
+          <a href={`mailto:${CONTACT_EMAIL}`} dir="ltr" className="text-xl font-bold text-primary hover:underline">
+            {CONTACT_EMAIL}
+          </a>
+          <p className="mb-2 mt-6 text-sm text-muted-foreground">تابعنا على X</p>
+          <a href={X_URL} target="_blank" rel="noopener noreferrer" dir="ltr" className="text-xl font-bold text-primary hover:underline">
+            @{X_HANDLE}
           </a>
         </div>
       </section>
