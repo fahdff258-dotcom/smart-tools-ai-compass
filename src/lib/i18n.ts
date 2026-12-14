@@ -1,8 +1,10 @@
 import { useParams } from "@tanstack/react-router";
 import type { CategoryId, PricingId } from "./tools";
 
-export const LANGS = ["ar", "en", "fr"] as const;
-export type Lang = (typeof LANGS)[number];
+// French texts are kept but the French version is switched off; /fr URLs redirect to /en.
+const ALL_LANGS = ["ar", "en", "fr"] as const;
+export type Lang = (typeof ALL_LANGS)[number];
+export const LANGS: readonly Lang[] = ["ar", "en"];
 export const DEFAULT_LANG: Lang = "en";
 export const LANG_STORAGE_KEY = "smartai_lang";
 export const langNames: Record<Lang, string> = { ar: "العربية", en: "English", fr: "Français" };
@@ -14,7 +16,6 @@ export const dirOf = (lang: Lang) => (lang === "ar" ? "rtl" : "ltr");
 
 // Countries used only when the browser sends no language preference.
 const ARABIC_COUNTRIES = new Set(["MA", "DZ", "TN", "LY", "EG", "SD", "MR", "SA", "AE", "QA", "KW", "BH", "OM", "YE", "JO", "LB", "SY", "IQ", "PS"]);
-const FRENCH_COUNTRIES = new Set(["FR", "MC", "LU", "SN", "CI", "ML", "BF", "NE", "TG", "BJ", "GA", "CG", "CD", "CM", "MG", "GN", "TD", "CF", "HT"]);
 
 /** Priority: saved choice → browser languages → country → English. */
 export function detectLang(opts: { saved?: string | null; languages?: readonly string[]; country?: string | null }): Lang {
@@ -26,7 +27,6 @@ export function detectLang(opts: { saved?: string | null; languages?: readonly s
   if (opts.languages && opts.languages.length > 0) return DEFAULT_LANG;
   const c = opts.country?.toUpperCase();
   if (c && ARABIC_COUNTRIES.has(c)) return "ar";
-  if (c && FRENCH_COUNTRIES.has(c)) return "fr";
   return DEFAULT_LANG;
 }
 
