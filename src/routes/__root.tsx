@@ -4,6 +4,7 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
+  useRouterState,
   HeadContent,
   Scripts,
   type ErrorComponentProps,
@@ -14,23 +15,27 @@ import appCss from "../styles.css?url";
 import { CookieConsent } from "@/components/CookieConsent";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { GSC_VERIFICATION } from "@/lib/site";
+import { dictionaries, dirOf, isLang, type Lang } from "@/lib/i18n";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
 function NotFoundComponent() {
+  const lang = useRouterState({ select: (s) => langFromPath(s.location.pathname) });
+  const t = dictionaries[lang].notFound;
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <h1 className="text-7xl font-bold text-foreground">404</h1>
-        <h2 className="mt-4 text-xl font-semibold text-foreground">Page not found</h2>
+        <h2 className="mt-4 text-xl font-semibold text-foreground">{t.title}</h2>
         <p className="mt-2 text-sm text-muted-foreground">
-          The page you're looking for doesn't exist or has been moved.
+          {t.body}
         </p>
         <div className="mt-6">
           <Link
-            to="/"
+            to="/$lang"
+            params={{ lang }}
             className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
           >
-            Go home
+            {t.home}
           </Link>
         </div>
       </div>
@@ -87,10 +92,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "SmartAI Hub" },
-      { name: "description", content: "دليل عربي لأدوات الذكاء الاصطناعي" },
+      { name: "description", content: "AI tools directory in Arabic, English and French" },
       { name: "author", content: "Lovable" },
       { property: "og:title", content: "SmartAI Hub" },
-      { property: "og:description", content: "دليل عربي لأدوات الذكاء الاصطناعي" },
+      { property: "og:description", content: "AI tools directory in Arabic, English and French" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
@@ -113,9 +118,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   errorComponent: ErrorComponent,
 });
 
+function langFromPath(pathname: string): Lang {
+  const first = pathname.split("/")[1];
+  return isLang(first) ? first : "ar";
+}
+
 function RootShell({ children }: { children: ReactNode }) {
+  const lang = useRouterState({ select: (s) => langFromPath(s.location.pathname) });
   return (
-    <html lang="ar" dir="rtl" className="dark">
+    <html lang={lang} dir={dirOf(lang)} className="dark">
       <head>
         <HeadContent />
       </head>

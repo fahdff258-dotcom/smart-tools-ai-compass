@@ -10,45 +10,33 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as AboutRouteImport } from './routes/about'
-import { Route as AffiliateDisclosureRouteImport } from './routes/affiliate-disclosure'
-import { Route as BlogRouteImport } from './routes/blog'
-import { Route as ContactRouteImport } from './routes/contact'
-import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as SplatRouteImport } from './routes/$'
+import { Route as LangRouteRouteImport } from './routes/$lang/route'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
-import { Route as TermsRouteImport } from './routes/terms'
-import { Route as BlogIndexRouteImport } from './routes/blog.index'
-import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
-import { Route as ToolsSlugRouteImport } from './routes/tools.$slug'
+import { Route as LangIndexRouteImport } from './routes/$lang/index'
+import { Route as LangAboutRouteImport } from './routes/$lang/about'
+import { Route as LangAffiliateDisclosureRouteImport } from './routes/$lang/affiliate-disclosure'
+import { Route as LangBlogRouteImport } from './routes/$lang/blog'
+import { Route as LangContactRouteImport } from './routes/$lang/contact'
+import { Route as LangPrivacyRouteImport } from './routes/$lang/privacy'
+import { Route as LangTermsRouteImport } from './routes/$lang/terms'
+import { Route as LangBlogIndexRouteImport } from './routes/$lang/blog.index'
+import { Route as LangBlogSlugRouteImport } from './routes/$lang/blog.$slug'
+import { Route as LangToolsSlugRouteImport } from './routes/$lang/tools.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AboutRoute = AboutRouteImport.update({
-  id: '/about',
-  path: '/about',
+const SplatRoute = SplatRouteImport.update({
+  id: '/$',
+  path: '/$',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AffiliateDisclosureRoute = AffiliateDisclosureRouteImport.update({
-  id: '/affiliate-disclosure',
-  path: '/affiliate-disclosure',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const BlogRoute = BlogRouteImport.update({
-  id: '/blog',
-  path: '/blog',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ContactRoute = ContactRouteImport.update({
-  id: '/contact',
-  path: '/contact',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PrivacyRoute = PrivacyRouteImport.update({
-  id: '/privacy',
-  path: '/privacy',
+const LangRouteRoute = LangRouteRouteImport.update({
+  id: '/$lang',
+  path: '/$lang',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
@@ -56,117 +44,158 @@ const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
-const TermsRoute = TermsRouteImport.update({
-  id: '/terms',
-  path: '/terms',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const BlogIndexRoute = BlogIndexRouteImport.update({
+const LangIndexRoute = LangIndexRouteImport.update({
   id: '/',
   path: '/',
-  getParentRoute: () => BlogRoute,
+  getParentRoute: () => LangRouteRoute,
 } as any)
-const BlogSlugRoute = BlogSlugRouteImport.update({
+const LangAboutRoute = LangAboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => LangRouteRoute,
+} as any)
+const LangAffiliateDisclosureRoute = LangAffiliateDisclosureRouteImport.update({
+  id: '/affiliate-disclosure',
+  path: '/affiliate-disclosure',
+  getParentRoute: () => LangRouteRoute,
+} as any)
+const LangBlogRoute = LangBlogRouteImport.update({
+  id: '/blog',
+  path: '/blog',
+  getParentRoute: () => LangRouteRoute,
+} as any)
+const LangContactRoute = LangContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => LangRouteRoute,
+} as any)
+const LangPrivacyRoute = LangPrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => LangRouteRoute,
+} as any)
+const LangTermsRoute = LangTermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => LangRouteRoute,
+} as any)
+const LangBlogIndexRoute = LangBlogIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => LangBlogRoute,
+} as any)
+const LangBlogSlugRoute = LangBlogSlugRouteImport.update({
   id: '/$slug',
   path: '/$slug',
-  getParentRoute: () => BlogRoute,
+  getParentRoute: () => LangBlogRoute,
 } as any)
-const ToolsSlugRoute = ToolsSlugRouteImport.update({
+const LangToolsSlugRoute = LangToolsSlugRouteImport.update({
   id: '/tools/$slug',
   path: '/tools/$slug',
-  getParentRoute: () => rootRouteImport,
+  getParentRoute: () => LangRouteRoute,
 } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
-  '/about': typeof AboutRoute
-  '/affiliate-disclosure': typeof AffiliateDisclosureRoute
-  '/blog': typeof BlogRouteWithChildren
-  '/contact': typeof ContactRoute
-  '/privacy': typeof PrivacyRoute
+  '/$lang': typeof LangRouteRouteWithChildren
+  '/$': typeof SplatRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
-  '/terms': typeof TermsRoute
-  '/blog/$slug': typeof BlogSlugRoute
-  '/tools/$slug': typeof ToolsSlugRoute
-  '/blog/': typeof BlogIndexRoute
+  '/$lang/about': typeof LangAboutRoute
+  '/$lang/affiliate-disclosure': typeof LangAffiliateDisclosureRoute
+  '/$lang/blog': typeof LangBlogRouteWithChildren
+  '/$lang/contact': typeof LangContactRoute
+  '/$lang/privacy': typeof LangPrivacyRoute
+  '/$lang/terms': typeof LangTermsRoute
+  '/$lang/': typeof LangIndexRoute
+  '/$lang/blog/$slug': typeof LangBlogSlugRoute
+  '/$lang/tools/$slug': typeof LangToolsSlugRoute
+  '/$lang/blog/': typeof LangBlogIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
-  '/about': typeof AboutRoute
-  '/affiliate-disclosure': typeof AffiliateDisclosureRoute
-  '/contact': typeof ContactRoute
-  '/privacy': typeof PrivacyRoute
+  '/$': typeof SplatRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
-  '/terms': typeof TermsRoute
-  '/blog/$slug': typeof BlogSlugRoute
-  '/tools/$slug': typeof ToolsSlugRoute
-  '/blog': typeof BlogIndexRoute
+  '/$lang/about': typeof LangAboutRoute
+  '/$lang/affiliate-disclosure': typeof LangAffiliateDisclosureRoute
+  '/$lang/contact': typeof LangContactRoute
+  '/$lang/privacy': typeof LangPrivacyRoute
+  '/$lang/terms': typeof LangTermsRoute
+  '/$lang': typeof LangIndexRoute
+  '/$lang/blog/$slug': typeof LangBlogSlugRoute
+  '/$lang/tools/$slug': typeof LangToolsSlugRoute
+  '/$lang/blog': typeof LangBlogIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
-  '/about': typeof AboutRoute
-  '/affiliate-disclosure': typeof AffiliateDisclosureRoute
-  '/blog': typeof BlogRouteWithChildren
-  '/contact': typeof ContactRoute
-  '/privacy': typeof PrivacyRoute
+  '/$lang': typeof LangRouteRouteWithChildren
+  '/$': typeof SplatRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
-  '/terms': typeof TermsRoute
-  '/blog/$slug': typeof BlogSlugRoute
-  '/tools/$slug': typeof ToolsSlugRoute
-  '/blog/': typeof BlogIndexRoute
+  '/$lang/about': typeof LangAboutRoute
+  '/$lang/affiliate-disclosure': typeof LangAffiliateDisclosureRoute
+  '/$lang/blog': typeof LangBlogRouteWithChildren
+  '/$lang/contact': typeof LangContactRoute
+  '/$lang/privacy': typeof LangPrivacyRoute
+  '/$lang/terms': typeof LangTermsRoute
+  '/$lang/': typeof LangIndexRoute
+  '/$lang/blog/$slug': typeof LangBlogSlugRoute
+  '/$lang/tools/$slug': typeof LangToolsSlugRoute
+  '/$lang/blog/': typeof LangBlogIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
-    | '/about'
-    | '/affiliate-disclosure'
-    | '/blog'
-    | '/contact'
-    | '/privacy'
+    | '/$lang'
+    | '/$'
     | '/sitemap.xml'
-    | '/terms'
-    | '/blog/$slug'
-    | '/tools/$slug'
-    | '/blog/'
+    | '/$lang/about'
+    | '/$lang/affiliate-disclosure'
+    | '/$lang/blog'
+    | '/$lang/contact'
+    | '/$lang/privacy'
+    | '/$lang/terms'
+    | '/$lang/'
+    | '/$lang/blog/$slug'
+    | '/$lang/tools/$slug'
+    | '/$lang/blog/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
-    | '/about'
-    | '/affiliate-disclosure'
-    | '/contact'
-    | '/privacy'
+    | '/$'
     | '/sitemap.xml'
-    | '/terms'
-    | '/blog/$slug'
-    | '/tools/$slug'
-    | '/blog'
+    | '/$lang/about'
+    | '/$lang/affiliate-disclosure'
+    | '/$lang/contact'
+    | '/$lang/privacy'
+    | '/$lang/terms'
+    | '/$lang'
+    | '/$lang/blog/$slug'
+    | '/$lang/tools/$slug'
+    | '/$lang/blog'
   id:
     | '__root__'
     | '/'
-    | '/about'
-    | '/affiliate-disclosure'
-    | '/blog'
-    | '/contact'
-    | '/privacy'
+    | '/$lang'
+    | '/$'
     | '/sitemap.xml'
-    | '/terms'
-    | '/blog/$slug'
-    | '/tools/$slug'
-    | '/blog/'
+    | '/$lang/about'
+    | '/$lang/affiliate-disclosure'
+    | '/$lang/blog'
+    | '/$lang/contact'
+    | '/$lang/privacy'
+    | '/$lang/terms'
+    | '/$lang/'
+    | '/$lang/blog/$slug'
+    | '/$lang/tools/$slug'
+    | '/$lang/blog/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
-  AboutRoute: typeof AboutRoute
-  AffiliateDisclosureRoute: typeof AffiliateDisclosureRoute
-  BlogRoute: typeof BlogRouteWithChildren
-  ContactRoute: typeof ContactRoute
-  PrivacyRoute: typeof PrivacyRoute
+  LangRouteRoute: typeof LangRouteRouteWithChildren
+  SplatRoute: typeof SplatRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
-  TermsRoute: typeof TermsRoute
-  ToolsSlugRoute: typeof ToolsSlugRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -178,39 +207,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/about': {
-      id: '/about'
-      path: '/about'
-      fullPath: '/about'
-      preLoaderRoute: typeof AboutRouteImport
+    '/$': {
+      id: '/$'
+      path: '/$'
+      fullPath: '/$'
+      preLoaderRoute: typeof SplatRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/affiliate-disclosure': {
-      id: '/affiliate-disclosure'
-      path: '/affiliate-disclosure'
-      fullPath: '/affiliate-disclosure'
-      preLoaderRoute: typeof AffiliateDisclosureRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/blog': {
-      id: '/blog'
-      path: '/blog'
-      fullPath: '/blog'
-      preLoaderRoute: typeof BlogRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/contact': {
-      id: '/contact'
-      path: '/contact'
-      fullPath: '/contact'
-      preLoaderRoute: typeof ContactRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/privacy': {
-      id: '/privacy'
-      path: '/privacy'
-      fullPath: '/privacy'
-      preLoaderRoute: typeof PrivacyRouteImport
+    '/$lang': {
+      id: '/$lang'
+      path: '/$lang'
+      fullPath: '/$lang'
+      preLoaderRoute: typeof LangRouteRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/sitemap.xml': {
@@ -220,59 +228,124 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/terms': {
-      id: '/terms'
-      path: '/terms'
-      fullPath: '/terms'
-      preLoaderRoute: typeof TermsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/blog/': {
-      id: '/blog/'
+    '/$lang/': {
+      id: '/$lang/'
       path: '/'
-      fullPath: '/blog/'
-      preLoaderRoute: typeof BlogIndexRouteImport
-      parentRoute: typeof BlogRoute
+      fullPath: '/$lang/'
+      preLoaderRoute: typeof LangIndexRouteImport
+      parentRoute: typeof LangRouteRoute
     }
-    '/blog/$slug': {
-      id: '/blog/$slug'
+    '/$lang/about': {
+      id: '/$lang/about'
+      path: '/about'
+      fullPath: '/$lang/about'
+      preLoaderRoute: typeof LangAboutRouteImport
+      parentRoute: typeof LangRouteRoute
+    }
+    '/$lang/affiliate-disclosure': {
+      id: '/$lang/affiliate-disclosure'
+      path: '/affiliate-disclosure'
+      fullPath: '/$lang/affiliate-disclosure'
+      preLoaderRoute: typeof LangAffiliateDisclosureRouteImport
+      parentRoute: typeof LangRouteRoute
+    }
+    '/$lang/blog': {
+      id: '/$lang/blog'
+      path: '/blog'
+      fullPath: '/$lang/blog'
+      preLoaderRoute: typeof LangBlogRouteImport
+      parentRoute: typeof LangRouteRoute
+    }
+    '/$lang/contact': {
+      id: '/$lang/contact'
+      path: '/contact'
+      fullPath: '/$lang/contact'
+      preLoaderRoute: typeof LangContactRouteImport
+      parentRoute: typeof LangRouteRoute
+    }
+    '/$lang/privacy': {
+      id: '/$lang/privacy'
+      path: '/privacy'
+      fullPath: '/$lang/privacy'
+      preLoaderRoute: typeof LangPrivacyRouteImport
+      parentRoute: typeof LangRouteRoute
+    }
+    '/$lang/terms': {
+      id: '/$lang/terms'
+      path: '/terms'
+      fullPath: '/$lang/terms'
+      preLoaderRoute: typeof LangTermsRouteImport
+      parentRoute: typeof LangRouteRoute
+    }
+    '/$lang/blog/': {
+      id: '/$lang/blog/'
+      path: '/'
+      fullPath: '/$lang/blog/'
+      preLoaderRoute: typeof LangBlogIndexRouteImport
+      parentRoute: typeof LangBlogRoute
+    }
+    '/$lang/blog/$slug': {
+      id: '/$lang/blog/$slug'
       path: '/$slug'
-      fullPath: '/blog/$slug'
-      preLoaderRoute: typeof BlogSlugRouteImport
-      parentRoute: typeof BlogRoute
+      fullPath: '/$lang/blog/$slug'
+      preLoaderRoute: typeof LangBlogSlugRouteImport
+      parentRoute: typeof LangBlogRoute
     }
-    '/tools/$slug': {
-      id: '/tools/$slug'
+    '/$lang/tools/$slug': {
+      id: '/$lang/tools/$slug'
       path: '/tools/$slug'
-      fullPath: '/tools/$slug'
-      preLoaderRoute: typeof ToolsSlugRouteImport
-      parentRoute: typeof rootRouteImport
+      fullPath: '/$lang/tools/$slug'
+      preLoaderRoute: typeof LangToolsSlugRouteImport
+      parentRoute: typeof LangRouteRoute
     }
   }
 }
 
-interface BlogRouteChildren {
-  BlogSlugRoute: typeof BlogSlugRoute
-  BlogIndexRoute: typeof BlogIndexRoute
+interface LangBlogRouteChildren {
+  LangBlogSlugRoute: typeof LangBlogSlugRoute
+  LangBlogIndexRoute: typeof LangBlogIndexRoute
 }
 
-const BlogRouteChildren: BlogRouteChildren = {
-  BlogSlugRoute: BlogSlugRoute,
-  BlogIndexRoute: BlogIndexRoute,
+const LangBlogRouteChildren: LangBlogRouteChildren = {
+  LangBlogSlugRoute: LangBlogSlugRoute,
+  LangBlogIndexRoute: LangBlogIndexRoute,
 }
 
-const BlogRouteWithChildren = BlogRoute._addFileChildren(BlogRouteChildren)
+const LangBlogRouteWithChildren = LangBlogRoute._addFileChildren(
+  LangBlogRouteChildren,
+)
+
+interface LangRouteRouteChildren {
+  LangAboutRoute: typeof LangAboutRoute
+  LangAffiliateDisclosureRoute: typeof LangAffiliateDisclosureRoute
+  LangBlogRoute: typeof LangBlogRouteWithChildren
+  LangContactRoute: typeof LangContactRoute
+  LangPrivacyRoute: typeof LangPrivacyRoute
+  LangTermsRoute: typeof LangTermsRoute
+  LangIndexRoute: typeof LangIndexRoute
+  LangToolsSlugRoute: typeof LangToolsSlugRoute
+}
+
+const LangRouteRouteChildren: LangRouteRouteChildren = {
+  LangAboutRoute: LangAboutRoute,
+  LangAffiliateDisclosureRoute: LangAffiliateDisclosureRoute,
+  LangBlogRoute: LangBlogRouteWithChildren,
+  LangContactRoute: LangContactRoute,
+  LangPrivacyRoute: LangPrivacyRoute,
+  LangTermsRoute: LangTermsRoute,
+  LangIndexRoute: LangIndexRoute,
+  LangToolsSlugRoute: LangToolsSlugRoute,
+}
+
+const LangRouteRouteWithChildren = LangRouteRoute._addFileChildren(
+  LangRouteRouteChildren,
+)
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
-  AboutRoute: AboutRoute,
-  AffiliateDisclosureRoute: AffiliateDisclosureRoute,
-  BlogRoute: BlogRouteWithChildren,
-  ContactRoute: ContactRoute,
-  PrivacyRoute: PrivacyRoute,
+  LangRouteRoute: LangRouteRouteWithChildren,
+  SplatRoute: SplatRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
-  TermsRoute: TermsRoute,
-  ToolsSlugRoute: ToolsSlugRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

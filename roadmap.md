@@ -7,3 +7,7 @@
 - [ ] Accounts (name-only profiles), favorites, reviews — needs Lovable Cloud
 - [ ] New categories (Audio, Research, Business) and Open Source pricing
 - [ ] Waiting on owner: GA4 measurement ID, Search Console verification code
+
+## Languages (phase 2)
+- Translate tool descriptions, best-for tips, pricing notes and tool-page features into English and French.
+- Translate the three articles and the privacy, terms and affiliate pages, then add them to the en/fr sitemap.

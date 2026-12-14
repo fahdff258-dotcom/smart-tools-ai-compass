@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ContentPage } from "@/components/ContentPage";
 import { pageHead } from "@/lib/page-head";
+import { dictionaries, isLang, useT } from "@/lib/i18n";
 
 const sections = [
   { title: "ما هي الروابط التابعة؟", paragraphs: ["الرابط التابع (Affiliate) رابط خاص قد يمنح SmartAI Hub عمولة إذا اشتركت في خدمة أو اشتريتها بعد الضغط عليه، دون أي تكلفة إضافية عليك."] },
@@ -9,8 +10,10 @@ const sections = [
   { title: "الخصوصية", paragraphs: ["عند تفعيل تتبع النقرات مستقبلاً، سنحسب عدد النقرات على كل رابط فقط، دون حفظ اسمك أو بريدك أو عنوان IP الخاص بك. التفاصيل في سياسة الخصوصية."] },
 ];
 
-export const Route = createFileRoute("/affiliate-disclosure")({
+export const Route = createFileRoute("/$lang/affiliate-disclosure")({
   staticData: { sitemap: true },
-  head: () => pageHead("إفصاح الروابط التابعة", "كيف يتعامل SmartAI Hub مع الروابط التابعة والعمولات وما يعنيه ذلك لك.", "/affiliate-disclosure"),
-  component: () => <ContentPage title="إفصاح الروابط التابعة" intro="نلتزم بالشفافية الكاملة حول أي علاقة مالية قد تربطنا بالأدوات المعروضة." sections={sections} />,
+  head: ({ params }) => { const lang = isLang(params.lang) ? params.lang : "ar"; const t = dictionaries[lang].legal; return pageHead(lang, t.affiliate, t.affiliateDesc, "/affiliate-disclosure"); },
+  component: Affiliate,
 });
+
+function Affiliate() { const t = useT().legal; return <ContentPage arabicBody title={t.affiliate} intro={t.affiliateIntro} sections={sections} />; }

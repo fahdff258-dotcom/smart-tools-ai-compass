@@ -54,8 +54,10 @@ Common findings:
 - Keep the three launch articles in `src/lib/articles.ts` as a fixed collection; move growing publication content to external storage to avoid unbounded server bundles.
 - Tool detail pages derive their identities and pricing provenance from the existing catalog; keep one source of truth to preserve tools and card consistency.
 - Use the supplied consent module and Consent Mode defaults for privacy decisions; mount the consent UI at the root so settings also work on missing and error pages.
-- Put canonical and Open Graph URLs on leaf content routes via `pageHead`; never add a root canonical because nested links concatenate.
+- Put canonical, hreflang and Open Graph URLs on leaf content routes via `pageHead(lang, …)`; never add a root canonical because nested links concatenate.
 - Ad spaces go through `AdSlot` as labelled placeholders only; keep them away from navigation and tool links, and load no ad script until AdSense is approved.
 - Every route sets `staticData.sitemap`; `/sitemap.xml` derives static URLs from the router and adds tool/article slugs from the local catalogs.
 - GA4 and Search Console IDs are public constants in `src/lib/site.ts` (empty = off); GA loads under the existing Consent Mode defaults.
 - Tool profiles show `toolLastUpdated` (per-tool `lastUpdated` or `CATALOG_REVIEWED`); bump it only after rechecking official sources.
+- Every page lives under `src/routes/$lang/` (ar|en|fr); UI strings come from `src/lib/i18n.ts` dictionaries so no page mixes languages; `/` detects language server-side (saved cookie → Accept-Language → country header → English) and legacy unprefixed URLs 301 to `/ar/...`.
+- Content not yet translated (tool texts, articles, legal bodies) is wrapped with `lang="ar" dir="rtl"` and listed in the sitemap for Arabic only until translated.

@@ -1,22 +1,52 @@
-import { Link } from "@tanstack/react-router";
+import { Link, useNavigate, useRouterState } from "@tanstack/react-router";
 import type { ReactNode } from "react";
+import { Globe } from "lucide-react";
 import { SuggestToolDialog } from "./SuggestToolDialog";
 import { openPrivacySettings } from "./CookieConsent";
 import { X_URL } from "@/lib/site";
+import { dictionaries, isLang, LANGS, langNames, saveLang, useLang } from "@/lib/i18n";
 
-const nav = [
-  { to: "/", label: "الرئيسية" },
-  { to: "/blog", label: "المدونة" },
-  { to: "/about", label: "من نحن" },
-  { to: "/contact", label: "تواصل معنا" },
-] as const;
+function LanguageSwitcher() {
+  const lang = useLang();
+  const t = dictionaries[lang].nav;
+  const navigate = useNavigate();
+  const { pathname, searchStr, hash } = useRouterState({ select: (s) => s.location });
+  return (
+    <label className="inline-flex items-center gap-1.5 rounded-lg border border-border px-2 py-1.5 text-sm text-muted-foreground">
+      <Globe aria-hidden="true" className="size-4 shrink-0" />
+      <span className="sr-only">{t.language}</span>
+      <select
+        aria-label={t.language}
+        value={lang}
+        className="bg-transparent text-foreground outline-hidden"
+        onChange={(e) => {
+          const next = e.target.value;
+          if (!isLang(next)) return;
+          saveLang(next);
+          const rest = pathname.replace(/^\/[^/]+/, "");
+          void navigate({ href: `/${next}${rest}${searchStr}${hash ? `#${hash}` : ""}` });
+        }}
+      >
+        {LANGS.map((l) => <option key={l} value={l} lang={l} className="bg-card">{langNames[l]}</option>)}
+      </select>
+    </label>
+  );
+}
 
 export function SiteLayout({ children }: { children: ReactNode }) {
+  const lang = useLang();
+  const t = dictionaries[lang];
+  const nav = [
+    { to: "/$lang", label: t.nav.home },
+    { to: "/$lang/blog", label: t.nav.blog },
+    { to: "/$lang/about", label: t.nav.about },
+    { to: "/$lang/contact", label: t.nav.contact },
+  ] as const;
   return (
     <div className="flex min-h-screen flex-col">
       <header className="sticky top-0 z-20 border-b border-border bg-background/80 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-4">
-          <Link to="/" className="text-2xl font-extrabold">
+          <Link to="/$lang" params={{ lang }} className="text-2xl font-extrabold">
             <span className="text-gradient-brand">SmartAI</span> Hub
           </Link>
           <nav className="flex flex-wrap items-center gap-1 text-sm sm:gap-2">
@@ -24,6 +54,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
               <Link
                 key={n.to}
                 to={n.to}
+                params={{ lang }}
                 activeOptions={{ exact: true }}
                 className="rounded-lg px-3 py-2 text-muted-foreground transition hover:text-foreground"
                 activeProps={{ className: "bg-secondary text-foreground" }}
@@ -32,21 +63,22 @@ export function SiteLayout({ children }: { children: ReactNode }) {
               </Link>
             ))}
             <SuggestToolDialog />
+            <LanguageSwitcher />
           </nav>
         </div>
       </header>
       <main className="flex-1">{children}</main>
       <footer className="border-t border-border bg-card/40 px-4 py-10 text-sm text-muted-foreground">
         <div className="mx-auto mb-8 grid max-w-6xl gap-8 sm:grid-cols-3">
-          <div><h2 className="mb-3 text-xl font-bold text-foreground">SmartAI Hub</h2><p className="leading-loose">دليل عربي لأدوات حقيقية ومقالات عملية. تحقق من المعلومات والشروط الرسمية قبل الاستخدام.</p></div>
-          <nav aria-label="صفحات الموقع" className="flex flex-col items-start gap-3"><h2 className="font-bold text-foreground">استكشف الموقع</h2><Link to="/">دليل الأدوات</Link><Link to="/blog">المدونة</Link><Link to="/about">من نحن</Link><Link to="/contact">تواصل معنا</Link></nav>
-          <nav aria-label="المعلومات القانونية" className="flex flex-col items-start gap-3"><h2 className="font-bold text-foreground">المعلومات والخصوصية</h2><Link to="/privacy">سياسة الخصوصية</Link><Link to="/terms">شروط الاستخدام</Link><Link to="/affiliate-disclosure">إفصاح الروابط التابعة</Link><button onClick={openPrivacySettings} className="text-start underline underline-offset-4">إعدادات الخصوصية</button></nav>
+          <div><h2 className="mb-3 text-xl font-bold text-foreground">SmartAI Hub</h2><p className="leading-loose">{t.footer.tagline}</p></div>
+          <nav aria-label={t.footer.sitePages} className="flex flex-col items-start gap-3"><h2 className="font-bold text-foreground">{t.footer.explore}</h2><Link to="/$lang" params={{ lang }}>{t.footer.directory}</Link><Link to="/$lang/blog" params={{ lang }}>{t.nav.blog}</Link><Link to="/$lang/about" params={{ lang }}>{t.nav.about}</Link><Link to="/$lang/contact" params={{ lang }}>{t.nav.contact}</Link></nav>
+          <nav aria-label={t.footer.legal} className="flex flex-col items-start gap-3"><h2 className="font-bold text-foreground">{t.footer.legal}</h2><Link to="/$lang/privacy" params={{ lang }}>{t.footer.privacy}</Link><Link to="/$lang/terms" params={{ lang }}>{t.footer.terms}</Link><Link to="/$lang/affiliate-disclosure" params={{ lang }}>{t.footer.affiliate}</Link><button onClick={openPrivacySettings} className="text-start underline underline-offset-4">{t.footer.privacySettings}</button></nav>
         </div>
         <div className="text-center">
-        <a href={X_URL} target="_blank" rel="noopener noreferrer" aria-label="حسابنا على X" className="mx-auto mb-3 flex size-10 items-center justify-center rounded-full border border-border text-foreground transition hover:border-primary">
+        <a href={X_URL} target="_blank" rel="noopener noreferrer" aria-label={t.footer.x} className="mx-auto mb-3 flex size-10 items-center justify-center rounded-full border border-border text-foreground transition hover:border-primary">
           <XIcon />
         </a>
-        © SmartAI Hub — دليلك العربي لأدوات الذكاء الاصطناعي
+        © SmartAI Hub — {t.footer.copy}
         </div>
       </footer>
     </div>
