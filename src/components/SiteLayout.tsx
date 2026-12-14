@@ -1,6 +1,8 @@
 import { Link, useNavigate, useRouterState } from "@tanstack/react-router";
 import type { ReactNode } from "react";
 import { Globe } from "lucide-react";
+import logoMark from "@/assets/smartai_hub_logo_mark.png.asset.json";
+import logoFull from "@/assets/smartai_hub_logo.png.asset.json";
 import { SuggestToolDialog } from "./SuggestToolDialog";
 import { openPrivacySettings } from "./CookieConsent";
 import { X_URL } from "@/lib/site";
@@ -46,7 +48,8 @@ export function SiteLayout({ children }: { children: ReactNode }) {
     <div className="flex min-h-screen flex-col">
       <header className="sticky top-0 z-20 border-b border-border bg-background/80 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-4">
-          <Link to="/$lang" params={{ lang }} className="text-2xl font-extrabold">
+          <Link to="/$lang" params={{ lang }} aria-label="SmartAI Hub" className="inline-flex shrink-0 items-center gap-2 text-2xl font-extrabold">
+            <img src={logoMark.url} alt="" width={40} height={40} className="size-9 shrink-0 object-contain sm:size-10" />
             <span className="text-gradient-brand">SmartAI</span> Hub
           </Link>
           <nav className="flex flex-wrap items-center gap-1 text-sm sm:gap-2">
@@ -70,7 +73,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       <main className="flex-1">{children}</main>
       <footer className="border-t border-border bg-card/40 px-4 py-10 text-sm text-muted-foreground">
         <div className="mx-auto mb-8 grid max-w-6xl gap-8 sm:grid-cols-3">
-          <div><h2 className="mb-3 text-xl font-bold text-foreground">SmartAI Hub</h2><p className="leading-loose">{t.footer.tagline}</p></div>
+          <div><Link to="/$lang" params={{ lang }} className="mb-4 inline-block rounded-2xl bg-white/95 px-4 py-3"><img src={logoFull.url} alt="SmartAI Hub" width={1353} height={632} loading="lazy" className="h-16 w-auto object-contain" /></Link><p className="leading-loose">{t.footer.tagline}</p></div>
           <nav aria-label={t.footer.sitePages} className="flex flex-col items-start gap-3"><h2 className="font-bold text-foreground">{t.footer.explore}</h2><Link to="/$lang" params={{ lang }}>{t.footer.directory}</Link><Link to="/$lang/blog" params={{ lang }}>{t.nav.blog}</Link><Link to="/$lang/about" params={{ lang }}>{t.nav.about}</Link><Link to="/$lang/contact" params={{ lang }}>{t.nav.contact}</Link></nav>
           <nav aria-label={t.footer.legal} className="flex flex-col items-start gap-3"><h2 className="font-bold text-foreground">{t.footer.legal}</h2><Link to="/$lang/privacy" params={{ lang }}>{t.footer.privacy}</Link><Link to="/$lang/terms" params={{ lang }}>{t.footer.terms}</Link><Link to="/$lang/affiliate-disclosure" params={{ lang }}>{t.footer.affiliate}</Link><button onClick={openPrivacySettings} className="text-start underline underline-offset-4">{t.footer.privacySettings}</button></nav>
         </div>
