@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
+import { AdSlot } from "@/components/AdSlot";
 import { ToolCard } from "@/components/ToolCard";
 import { categories, filterTools, tools } from "@/lib/tools";
 
@@ -52,6 +53,8 @@ function Index() {
         </div>
       </section>
 
+      <div className="px-4"><AdSlot id="home-below-intro" /></div>
+
       {q === "" && cat === "" && (
         <section className="mx-auto max-w-6xl px-4 py-14">
           <h2 className="mb-8 text-3xl font-bold">⭐ أدوات مميزة</h2>
@@ -62,6 +65,8 @@ function Index() {
           </div>
         </section>
       )}
+
+      <div className="px-4"><AdSlot id="home-between-sections" /></div>
 
       <section className="mx-auto max-w-6xl px-4 py-14">
         <h2 className="mb-3 text-3xl font-bold">جميع الأدوات</h2>

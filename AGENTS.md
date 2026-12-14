@@ -55,3 +55,4 @@ Common findings:
 - Tool detail pages derive their identities and pricing provenance from the existing catalog; keep one source of truth to preserve tools and card consistency.
 - Use the supplied consent module and Consent Mode defaults for privacy decisions; mount the consent UI at the root so settings also work on missing and error pages.
 - Put canonical and Open Graph URLs on leaf content routes via `pageHead`; never add a root canonical because nested links concatenate.
+- Ad spaces go through `AdSlot` as labelled placeholders only; keep them away from navigation and tool links, and load no ad script until AdSense is approved.
