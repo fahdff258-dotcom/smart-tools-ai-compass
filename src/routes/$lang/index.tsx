@@ -7,6 +7,9 @@ import { categories, filterTools, tools, type PricingId } from "@/lib/tools";
 import { dictionaries, isLang } from "@/lib/i18n";
 import { pageHead } from "@/lib/page-head";
 import { localizeTool } from "@/lib/localized";
+import { homeDicts } from "@/lib/i18n-home";
+import { BadgeCheck, BookOpen, Code2, Film, Image as ImageIcon, Link2, PenLine, Search, ShieldCheck, Zap, type LucideIcon } from "lucide-react";
+import type { CategoryId } from "@/lib/tools";
 
 type DirSearch = { q?: string | undefined; cat?: string | undefined; pricing?: string | undefined; sort?: string | undefined; ar?: boolean | undefined; nosignup?: boolean | undefined };
 
@@ -25,65 +28,90 @@ export const Route = createFileRoute("/$lang/")({ staticData: { sitemap: true },
 });
 
 const pricingIds: PricingId[] = ["free", "freemium", "paid"];
+const catIcons: Record<CategoryId, LucideIcon> = { writing: PenLine, image: ImageIcon, video: Film, education: BookOpen, productivity: Zap, coding: Code2 };
+const whyIcons: LucideIcon[] = [Link2, BadgeCheck, ShieldCheck];
 
 function Index() {
   const { q = "", cat = "", pricing = "", sort = "", ar = false, nosignup = false } = Route.useSearch();
   const navigate = Route.useNavigate();
   const { lang: raw } = Route.useParams();
   const lang = isLang(raw) ? raw : "en";
-  const d = dictionaries[lang]; const t = d.home;
+  const d = dictionaries[lang]; const t = d.home; const h = homeDicts[lang];
   const localTools = tools.map((tool) => localizeTool(tool, lang));
   const results = filterTools(localTools, q, cat, { pricing, sort, arabic: ar, noSignup: nosignup });
   const extraFilters = pricing !== "" || ar || nosignup;
   const selectCls = "rounded-xl border border-border bg-card px-3 py-2 text-sm text-foreground focus:border-primary";
-  const featured = localTools.filter((t) => t.featured);
+  const featured = localTools.filter((t) => t.featured).slice(0, 3);
+  const showIntro = q === "" && cat === "" && !extraFilters;
 
   return (
     <SiteLayout>
-      <section className="bg-hero px-4 py-20 text-center">
-        <div className="mx-auto max-w-3xl">
-          <h1 className="mb-5 text-4xl font-extrabold leading-tight sm:text-6xl">
-            {t.h1a} <span className="text-gradient-brand">{t.h1b}</span>
+      <section className="border-b border-border bg-hero pb-14 pt-16 sm:pt-24">
+        <div className="mx-auto max-w-6xl px-4">
+          <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-border bg-card/60 px-3 py-1 text-xs font-medium text-muted-foreground"><span aria-hidden="true" className="size-1.5 rounded-full bg-primary" />{h.eyebrow}</p>
+          <h1 className="mb-5 max-w-3xl text-4xl font-extrabold leading-[1.1] tracking-tight sm:text-6xl">
+            {t.h1a} <span className="text-primary">{t.h1b}</span>
           </h1>
-          <p className="mb-10 text-lg text-muted-foreground">
-            {t.sub}
-          </p>
-          <input
-            type="search"
-            aria-label={t.search}
-            placeholder={t.placeholder}
-            value={q}
-            onChange={(e) =>
-              void navigate({ to: ".", search: (p) => ({ ...p, q: e.target.value || undefined }), replace: true })
-            }
-            className="w-full rounded-2xl border border-border bg-card px-6 py-4 text-lg text-foreground shadow-glow outline-hidden placeholder:text-muted-foreground focus:border-primary"
-          />
+          <p className="mb-9 max-w-2xl text-lg leading-relaxed text-muted-foreground">{t.sub}</p>
+          <div className="relative max-w-2xl">
+            <Search aria-hidden="true" className="pointer-events-none absolute start-5 top-1/2 size-5 -translate-y-1/2 text-muted-foreground" />
+            <input
+              type="search"
+              aria-label={t.search}
+              placeholder={t.placeholder}
+              value={q}
+              onChange={(e) =>
+                void navigate({ to: ".", search: (p) => ({ ...p, q: e.target.value || undefined }), replace: true })
+              }
+              className="w-full rounded-2xl border border-border bg-card py-4 pe-5 ps-14 text-lg text-foreground shadow-card outline-hidden transition placeholder:text-muted-foreground focus:border-primary focus:ring-3 focus:ring-primary/20"
+            />
+          </div>
         </div>
       </section>
 
       <div className="px-4"><AdSlot id="home-below-intro" /></div>
 
-      {q === "" && cat === "" && !extraFilters && (
+      {showIntro && (<>
+        <section className="mx-auto max-w-6xl px-4 pt-14">
+          <h2 className="mb-5 text-sm font-semibold uppercase tracking-wider text-muted-foreground">{h.browse}</h2>
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+            {categories.map((c) => { const Icon = catIcons[c.id]; return (
+              <Link key={c.id} to="." search={(p) => ({ ...p, cat: c.id })} className="group rounded-xl border border-border bg-card p-4 transition hover:border-primary/50 hover:bg-accent">
+                <Icon aria-hidden="true" className="mb-3 size-5 text-primary" />
+                <span className="block font-semibold text-foreground">{d.categories[c.id]}</span>
+                <span className="text-xs text-muted-foreground">{h.tools(tools.filter((x) => x.category === c.id).length)}</span>
+              </Link>); })}
+          </div>
+        </section>
         <section className="mx-auto max-w-6xl px-4 py-14">
-          <h2 className="mb-8 text-3xl font-bold">⭐ {t.featured}</h2>
+          <div className="mb-8 grid gap-1 sm:flex sm:items-end sm:justify-between"><h2 className="text-3xl font-bold tracking-tight">{h.picks}</h2><p className="text-sm text-muted-foreground">{h.picksNote}</p></div>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {featured.map((t) => (
               <ToolCard key={t.name} tool={t} />
             ))}
           </div>
         </section>
-      )}
+        <section className="border-y border-border bg-card/40 py-14">
+          <div className="mx-auto max-w-6xl px-4">
+            <h2 className="mb-8 text-3xl font-bold tracking-tight">{h.whyTitle}</h2>
+            <div className="grid gap-6 sm:grid-cols-3">
+              {h.why.map((w, i) => { const Icon = whyIcons[i] ?? BadgeCheck; return (
+                <div key={w.title}><div className="mb-4 flex size-10 items-center justify-center rounded-lg border border-border bg-background"><Icon aria-hidden="true" className="size-5 text-primary" /></div><h3 className="mb-2 font-semibold text-foreground">{w.title}</h3><p className="leading-relaxed text-muted-foreground">{w.body}</p></div>); })}
+            </div>
+          </div>
+        </section>
+      </>)}
 
       <div className="px-4"><AdSlot id="home-between-sections" /></div>
 
       <section className="mx-auto max-w-6xl px-4 py-14">
-        <h2 className="mb-3 text-3xl font-bold">{t.all}</h2>
+        <h2 className="mb-3 text-3xl font-bold tracking-tight">{t.all}</h2>
         <p className="mb-6 text-sm leading-relaxed text-muted-foreground">{t.allNote(tools.length)}</p>
         <div className="mb-8 flex flex-wrap gap-2">
           <Link
             to="."
             search={(p) => ({ ...p, cat: undefined })}
-            className={`rounded-full border px-4 py-2 text-sm transition ${cat === "" ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card hover:border-primary"}`}
+            className={`rounded-full border px-4 py-2 text-sm transition-colors ${cat === "" ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card hover:border-primary"}`}
           >
             {t.allCat}
           </Link>
@@ -92,9 +120,9 @@ function Index() {
               key={c.id}
               to="."
               search={(p) => ({ ...p, cat: c.id })}
-              className={`rounded-full border px-4 py-2 text-sm transition ${cat === c.id ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card hover:border-primary"}`}
+              className={`rounded-full border px-4 py-2 text-sm transition-colors ${cat === c.id ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card hover:border-primary"}`}
             >
-              {c.icon} {d.categories[c.id]}
+              {d.categories[c.id]}
             </Link>
           ))}
         </div>
