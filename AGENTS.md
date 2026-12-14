@@ -50,3 +50,8 @@ Common findings:
 - Keep the fixed curated sample catalog, category definitions, and pricing provenance in `src/lib/tools.ts` so featured and filtered cards use the same metadata.
 - Render every tool through `ToolCard` with typed pricing and best-for metadata so card details stay consistent across sections.
 - Keep suggestion delivery in `SuggestToolDialog`; its copy must explain the actual delivery method rather than claiming a submission was received.
+
+- Keep the three launch articles in `src/lib/articles.ts` as a fixed collection; move growing publication content to external storage to avoid unbounded server bundles.
+- Tool detail pages derive their identities and pricing provenance from the existing catalog; keep one source of truth to preserve tools and card consistency.
+- Use the supplied consent module and Consent Mode defaults for privacy decisions; mount the consent UI at the root so settings also work on missing and error pages.
+- Put canonical and Open Graph URLs on leaf content routes via `pageHead`; never add a root canonical because nested links concatenate.

@@ -1,3 +1,5 @@
+import { Link } from "@tanstack/react-router";
+import { toolSlug } from "@/lib/tool-details";
 import { ExternalLink, Lightbulb } from "lucide-react";
 import { categoryName, pricingLabels, type PricingId, type Tool } from "@/lib/tools";
 
@@ -27,6 +29,7 @@ export function ToolCard({ tool }: { tool: Tool }) {
         <p className="min-w-0 text-secondary-foreground"><span className="font-semibold">الأفضل لـ: </span>{tool.bestFor}</p>
       </div>
       {tool.pricingNote && <p className="mb-4 text-xs leading-relaxed text-muted-foreground">{tool.pricingNote}</p>}
+      <Link to="/tools/$slug" params={{ slug: toolSlug(tool) }} className="mb-3 rounded-xl border border-border px-4 py-2.5 text-center text-sm font-semibold text-primary transition hover:border-primary">تفاصيل الأداة</Link>
       <a
         href={tool.url}
         target="_blank"
