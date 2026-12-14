@@ -1,1 +1,1819 @@
-{}
+{
+ "chatgpt": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Free Tier FAQ",
+    "url": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq"
+   },
+   {
+    "label": "ChatGPT",
+    "url": "https://chatgpt.com"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "ChatGPT is a conversational AI assistant that can search the web, analyze data, and work with uploaded files and images. It also generates images from prompts.",
+    "uses": [
+     "Look up current information on the web",
+     "Analyze data in an uploaded file",
+     "Generate an image from a written brief"
+    ],
+    "audience": "For people who need conversational help with web research, files, or visual ideas.",
+    "freePlan": "An ongoing free tier includes web search, data analysis, uploads, and image creation. Analysis, uploads, and image creation have separate usage limits.",
+    "drawbacks": [
+     "Reaching a tool limit means waiting for it to reset.",
+     "Conversations have a context limit; a summary carried into a new chat may omit details."
+    ],
+    "editorNote": "A sensible first stop if you want several kinds of AI assistance in one place, provided you can work around tool limits."
+   },
+   "ar": {
+    "overview": "ChatGPT مساعد ذكاء اصطناعي للمحادثة، يتيح البحث في الويب وتحليل البيانات والتعامل مع الملفات والصور المرفوعة. ويمكنه أيضًا توليد صور انطلاقًا من تعليمات نصية.",
+    "uses": [
+     "البحث في الويب عن معلومات حديثة",
+     "تحليل بيانات ملف مرفوع",
+     "توليد صورة بناءً على وصف مكتوب"
+    ],
+    "audience": "لمن يحتاجون إلى مساعدة عبر المحادثة في البحث على الويب أو التعامل مع الملفات أو تطوير أفكار بصرية.",
+    "freePlan": "تتضمن الخطة المجانية المستمرة البحث في الويب وتحليل البيانات ورفع الملفات وتوليد الصور. وللتحليل والرفع وتوليد الصور حدود استخدام منفصلة.",
+    "drawbacks": [
+     "عند بلوغ حد إحدى الأدوات، يجب انتظار تجدد إتاحتها.",
+     "للمحادثة حد للسياق؛ وقد يغفل الملخص المنقول إلى محادثة جديدة بعض التفاصيل."
+    ],
+    "editorNote": "قد يكون نقطة بداية مناسبة لمن يريدون أنواعًا متعددة من المساعدة في مكان واحد، ما داموا قادرين على التكيف مع حدود الأدوات."
+   },
+   "fr": {
+    "overview": "ChatGPT est un assistant conversationnel qui peut effectuer des recherches sur le Web, analyser des données et traiter des fichiers et images importés. Il génère aussi des images à partir de consignes.",
+    "uses": [
+     "Rechercher des informations récentes sur le Web",
+     "Analyser les données d’un fichier importé",
+     "Générer une image à partir d’un brief écrit"
+    ],
+    "audience": "Pour les personnes qui cherchent une aide conversationnelle pour leurs recherches Web, leurs fichiers ou leurs idées visuelles.",
+    "freePlan": "Une formule gratuite permanente comprend la recherche Web, l’analyse de données, les imports et la génération d’images. L’analyse, les imports et la création d’images ont des limites d’utilisation distinctes.",
+    "drawbacks": [
+     "Une fois la limite d’un outil atteinte, il faut attendre sa réinitialisation.",
+     "Les conversations ont une limite de contexte ; un résumé transféré dans une nouvelle discussion peut omettre des détails."
+    ],
+    "editorNote": "Un point de départ raisonnable pour réunir plusieurs usages de l’IA, à condition de pouvoir composer avec les limites des outils."
+   }
+  }
+ },
+ "claude": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Pricing",
+    "url": "https://claude.com/pricing"
+   },
+   {
+    "label": "Claude",
+    "url": "https://claude.ai"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Claude is Anthropic’s conversational AI assistant for working on documents, websites, graphics, and code. Its Artifacts feature lets you draft and revise these alongside a chat, and the service also supports web search.",
+    "uses": [
+     "Draft a document alongside a conversation",
+     "Develop a website prototype with Artifacts",
+     "Search the web while investigating a question"
+    ],
+    "audience": "For people whose work involves documents, coding, or web research.",
+    "freePlan": "Claude has an ongoing Free plan with limited usage and access to web search and Artifacts. Paid plans provide more usage.",
+    "drawbacks": [
+     "Usage allowances depend on the model, conversation length, and file size rather than a fixed message count.",
+     "Claude Code is not included in the Free plan."
+    ],
+    "editorNote": "Worth considering if your work moves between discussion and creating documents or code; check the usage allowance before relying on long sessions."
+   },
+   "ar": {
+    "overview": "Claude مساعد محادثة من Anthropic للعمل على المستندات والمواقع والرسوم والشيفرة البرمجية. وتتيح ميزة Artifacts إعداد هذه المواد ومراجعتها بجوار المحادثة، كما تدعم الخدمة البحث في الويب.",
+    "uses": [
+     "إعداد مسودة مستند بجوار المحادثة",
+     "تطوير نموذج أولي لموقع باستخدام Artifacts",
+     "البحث في الويب أثناء تقصي مسألة"
+    ],
+    "audience": "لمن تتضمن أعمالهم إعداد المستندات أو البرمجة أو البحث على الويب.",
+    "freePlan": "يوفر Claude خطة مجانية مستمرة باستخدام محدود، تشمل البحث في الويب وArtifacts. وتمنح الخطط المدفوعة استخدامًا أكبر.",
+    "drawbacks": [
+     "يتوقف حجم الاستخدام المتاح على النموذج وطول المحادثة وحجم الملفات، وليس على عدد ثابت من الرسائل.",
+     "لا تشمل الخطة المجانية Claude Code."
+    ],
+    "editorNote": "قد يستحق النظر إذا كنت تنتقل بين النقاش وإنشاء مستندات أو شيفرة؛ راجع حدود الاستخدام قبل الاعتماد عليه في جلسات طويلة."
+   },
+   "fr": {
+    "overview": "Claude est l’assistant conversationnel d’Anthropic pour travailler sur des documents, des sites Web, des visuels et du code. Sa fonction Artifacts permet de les rédiger et de les modifier à côté de la conversation ; le service propose aussi la recherche Web.",
+    "uses": [
+     "Rédiger un document à côté de la conversation",
+     "Développer une maquette de site avec Artifacts",
+     "Effectuer une recherche Web pour approfondir une question"
+    ],
+    "audience": "Pour les personnes qui travaillent sur des documents, du code ou des recherches Web.",
+    "freePlan": "Claude propose une formule gratuite permanente avec un usage limité, la recherche Web et Artifacts. Les abonnements payants offrent davantage d’utilisation.",
+    "drawbacks": [
+     "Les quotas dépendent du modèle, de la longueur des échanges et de la taille des fichiers, plutôt que d’un nombre fixe de messages.",
+     "Claude Code n’est pas inclus dans la formule gratuite."
+    ],
+    "editorNote": "À envisager si vous alternez entre discussion et création de documents ou de code ; mieux vaut vérifier les quotas avant de prévoir de longues sessions."
+   }
+  }
+ },
+ "grammarly": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Plans",
+    "url": "https://www.grammarly.com/plans"
+   },
+   {
+    "label": "Grammarly",
+    "url": "https://www.grammarly.com"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Grammarly provides writing suggestions for spelling, grammar, clarity, and tone. It also offers AI text generation, with full-sentence rewrites and tone adjustments on Pro.",
+    "uses": [
+     "Proofread a work email for grammar mistakes",
+     "Rewrite a sentence for clarity with Pro",
+     "Adjust the tone of a message with Pro"
+    ],
+    "audience": "For people editing written communication and teams that need shared writing guidance.",
+    "freePlan": "The Free plan includes spelling and grammar help, tone identification, and 100 AI prompts per month. Pro adds rewriting and tone-adjustment features.",
+    "drawbacks": [
+     "Free users are limited to 100 AI prompts per month.",
+     "Full-sentence rewrites and tone adjustments require Pro or above."
+    ],
+    "editorNote": "A reasonable starting point for routine proofreading; the free tier is less suited to repeated rewriting."
+   },
+   "ar": {
+    "overview": "يقدم Grammarly اقتراحات للإملاء والقواعد والوضوح والنبرة. ويوفر أيضًا توليد النصوص بالذكاء الاصطناعي، مع إعادة صياغة الجمل كاملة وتعديل النبرة ضمن Pro.",
+    "uses": [
+     "تدقيق رسالة عمل بحثًا عن أخطاء نحوية",
+     "إعادة صياغة جملة لتوضيحها باستخدام Pro",
+     "تعديل نبرة رسالة باستخدام Pro"
+    ],
+    "audience": "لمن يراجعون مراسلاتهم المكتوبة، وللفرق التي تحتاج إلى إرشادات كتابة مشتركة.",
+    "freePlan": "تشمل الخطة المجانية المساعدة الإملائية والنحوية وتحديد النبرة و100 طلب ذكاء اصطناعي شهريًا. وتضيف Pro ميزات إعادة الصياغة وتعديل النبرة.",
+    "drawbacks": [
+     "تقتصر الخطة المجانية على 100 طلب ذكاء اصطناعي شهريًا.",
+     "تتطلب إعادة صياغة الجمل كاملة وتعديل النبرة خطة Pro أو أعلى."
+    ],
+    "editorNote": "قد يكون بداية مناسبة للتدقيق اليومي؛ أما إعادة الصياغة المتكررة فقد لا تناسبها الخطة المجانية."
+   },
+   "fr": {
+    "overview": "Grammarly propose des suggestions d’orthographe, de grammaire, de clarté et de ton. Il permet aussi de générer du texte par IA, avec la réécriture de phrases entières et l’ajustement du ton dans Pro.",
+    "uses": [
+     "Corriger la grammaire d’un e-mail professionnel",
+     "Reformuler une phrase pour la clarifier avec Pro",
+     "Adapter le ton d’un message avec Pro"
+    ],
+    "audience": "Pour les personnes qui révisent leurs communications écrites et les équipes ayant besoin de consignes rédactionnelles communes.",
+    "freePlan": "La formule gratuite inclut l’aide orthographique et grammaticale, l’identification du ton et 100 requêtes IA par mois. Pro ajoute la réécriture et l’ajustement du ton.",
+    "drawbacks": [
+     "La formule gratuite est limitée à 100 requêtes IA par mois.",
+     "La réécriture de phrases entières et l’ajustement du ton nécessitent Pro ou une formule supérieure."
+    ],
+    "editorNote": "Un choix raisonnable pour la correction courante ; la formule gratuite paraît moins adaptée aux réécritures répétées."
+   }
+  }
+ },
+ "jasper": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Pricing",
+    "url": "https://www.jasper.ai/pricing"
+   },
+   {
+    "label": "Jasper",
+    "url": "https://www.jasper.ai"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Jasper is an AI platform for creating and adapting marketing content using brand voices, company knowledge, and audience profiles. It combines a content workspace with agents for marketing workflows and tools for generating and editing campaign images.",
+    "uses": [
+     "Adapt campaign copy for different audiences",
+     "Repurpose existing text for another marketing channel",
+     "Generate or edit imagery for a campaign"
+    ],
+    "audience": "For marketing teams and brand managers producing campaign content.",
+    "freePlan": "Jasper advertises a free trial rather than an ongoing free plan. The reviewed pricing page does not specify the trial duration or whether a payment card is required.",
+    "drawbacks": [
+     "Pro includes one seat and limits customization to two Brand Voices, five Knowledge assets, and three Audiences.",
+     "API access and the no-code custom agent builder are listed under Business rather than Pro."
+    ],
+    "editorNote": "A more focused option for brand-led marketing than for general chat; check whether Pro’s customization limits match your workload."
+   },
+   "ar": {
+    "overview": "Jasper منصة ذكاء اصطناعي لإنشاء المحتوى التسويقي وتكييفه بالاستناد إلى أسلوب العلامة التجارية ومعرفة الشركة وملفات الجمهور. وتجمع مساحة للعمل على المحتوى ووكلاء لسير العمل التسويقي وأدوات لتوليد صور الحملات وتحريرها.",
+    "uses": [
+     "تكييف نص حملة مع شرائح مختلفة من الجمهور",
+     "إعادة توظيف نص لقناة تسويقية أخرى",
+     "توليد صور لحملة أو تعديلها"
+    ],
+    "audience": "لفرق التسويق ومديري العلامات التجارية الذين ينتجون محتوى الحملات.",
+    "freePlan": "يعلن Jasper عن تجربة مجانية، وليس خطة مجانية مستمرة. ولا تحدد صفحة التسعير التي تمت مراجعتها مدة التجربة أو ما إذا كانت تتطلب بطاقة دفع.",
+    "drawbacks": [
+     "تشمل Pro مقعدًا واحدًا، وتقتصر خيارات التخصيص على أسلوبين للعلامة التجارية وخمسة مصادر معرفة وثلاثة ملفات جمهور.",
+     "تُدرج إتاحة API وأداة بناء الوكلاء المخصصين دون برمجة ضمن Business، لا Pro."
+    ],
+    "editorNote": "قد يكون أنسب للتسويق المرتبط بهوية العلامة التجارية منه للمحادثة العامة؛ تحقّق من ملاءمة حدود تخصيص Pro لحجم عملك."
+   },
+   "fr": {
+    "overview": "Jasper est une plateforme d’IA pour créer et adapter des contenus marketing à partir de voix de marque, de connaissances internes et de profils d’audience. Elle réunit un espace de travail éditorial, des agents pour les processus marketing et des outils de génération et de retouche d’images de campagne.",
+    "uses": [
+     "Adapter les textes d’une campagne à différents publics",
+     "Décliner un texte pour un autre canal marketing",
+     "Générer ou retoucher des images pour une campagne"
+    ],
+    "audience": "Pour les équipes marketing et les responsables de marque qui produisent des contenus de campagne.",
+    "freePlan": "Jasper annonce un essai gratuit, pas de formule gratuite permanente. La page tarifaire consultée ne précise ni la durée de l’essai ni la nécessité d’une carte de paiement.",
+    "drawbacks": [
+     "Pro comprend un siège et limite la personnalisation à deux voix de marque, cinq ressources de connaissances et trois profils d’audience.",
+     "L’accès à l’API et le créateur d’agents personnalisés sans code figurent dans Business, pas dans Pro."
+    ],
+    "editorNote": "Une option qui semble davantage orientée vers le marketing de marque que vers la conversation généraliste ; vérifiez si les limites de personnalisation de Pro conviennent à votre activité."
+   }
+  }
+ },
+ "quillbot": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Premium and Free plans",
+    "url": "https://quillbot.com/premium"
+   },
+   {
+    "label": "QuillBot",
+    "url": "https://quillbot.com"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "QuillBot brings together paraphrasing, grammar checking, summarization, translation, and citation tools. Its paraphraser rewrites existing text, while Premium adds more rewriting options and custom summaries.",
+    "uses": [
+     "Rephrase a paragraph in an existing draft",
+     "Produce a basic summary of a text",
+     "Check grammar before submitting a document"
+    ],
+    "audience": "For students, content creators, and professionals revising existing writing.",
+    "freePlan": "The Free plan allows paraphrasing up to 125 words in two modes and includes basic summaries. Premium expands paraphrasing access and adds custom summaries.",
+    "drawbacks": [
+     "Free paraphrasing is limited to 125 words at a time.",
+     "The Free plan offers only two paraphrasing modes."
+    ],
+    "editorNote": "A practical candidate for targeted text revision; try the free limits against your usual paragraph length before subscribing."
+   },
+   "ar": {
+    "overview": "يجمع QuillBot أدوات لإعادة الصياغة والتدقيق النحوي والتلخيص والترجمة وإنشاء الاستشهادات. وتعيد أداة الصياغة كتابة النص الموجود، بينما تضيف Premium خيارات أوسع للصياغة وملخصات مخصصة.",
+    "uses": [
+     "إعادة صياغة فقرة في مسودة موجودة",
+     "إعداد ملخص أساسي لنص",
+     "تدقيق القواعد قبل تسليم مستند"
+    ],
+    "audience": "للطلاب وصناع المحتوى والمهنيين الذين يراجعون نصوصًا موجودة.",
+    "freePlan": "تتيح الخطة المجانية إعادة صياغة ما يصل إلى 125 كلمة بنمطين، وتشمل ملخصات أساسية. وتوسع Premium إمكانات إعادة الصياغة وتضيف ملخصات مخصصة.",
+    "drawbacks": [
+     "تقتصر إعادة الصياغة المجانية على 125 كلمة في المرة الواحدة.",
+     "توفر الخطة المجانية نمطين فقط لإعادة الصياغة."
+    ],
+    "editorNote": "قد يكون خيارًا عمليًا لمراجعة مقاطع محددة؛ اختبر حدود الخطة المجانية مع طول فقراتك المعتاد قبل الاشتراك."
+   },
+   "fr": {
+    "overview": "QuillBot réunit des outils de reformulation, de correction grammaticale, de résumé, de traduction et de création de références. Son outil de reformulation réécrit un texte existant, tandis que Premium ajoute des options de réécriture et des résumés personnalisés.",
+    "uses": [
+     "Reformuler un paragraphe dans un brouillon existant",
+     "Produire un résumé simple d’un texte",
+     "Vérifier la grammaire avant de remettre un document"
+    ],
+    "audience": "Pour les étudiants, les créateurs de contenu et les professionnels qui retravaillent des textes existants.",
+    "freePlan": "La formule gratuite permet de reformuler jusqu’à 125 mots dans deux modes et comprend des résumés simples. Premium élargit l’accès à la reformulation et ajoute des résumés personnalisés.",
+    "drawbacks": [
+     "La reformulation gratuite est limitée à 125 mots à la fois.",
+     "La formule gratuite ne propose que deux modes de reformulation."
+    ],
+    "editorNote": "Une piste pratique pour des révisions ciblées ; testez les limites gratuites avec la longueur habituelle de vos paragraphes avant de vous abonner."
+   }
+  }
+ },
+ "midjourney": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Getting Started Guide",
+    "url": "https://docs.midjourney.com/hc/en-us/articles/33329261836941-Getting-Started-Guide"
+   },
+   {
+    "label": "Pricing",
+    "url": "https://www.midjourney.com/pricing"
+   },
+   {
+    "label": "Midjourney",
+    "url": "https://www.midjourney.com"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Midjourney generates images from text prompts and can use reference images to guide their content or style. It also supports image editing through written instructions and turning images into videos.",
+    "uses": [
+     "Explore visual concepts from a written description",
+     "Revise an existing image with text instructions",
+     "Animate a still image into a video"
+    ],
+    "audience": "For people developing visual concepts or creating images and image-based videos.",
+    "freePlan": "A subscription is required to begin creating on Midjourney; there is no ongoing free creation plan on the website.",
+    "drawbacks": [
+     "Private creation is listed on Pro and Mega, not Basic or Standard.",
+     "Unlimited image creation in Relax mode starts with Standard, not Basic."
+    ],
+    "editorNote": "Worth considering for visual exploration if you are comfortable paying before creating; privacy requirements may make the higher tiers relevant."
+   },
+   "ar": {
+    "overview": "يولد Midjourney صورًا من أوصاف نصية، ويمكنه الاستعانة بصور مرجعية لتوجيه المحتوى أو الأسلوب البصري. ويدعم أيضًا تحرير الصور بتعليمات مكتوبة وتحويلها إلى فيديو.",
+    "uses": [
+     "استكشاف تصورات بصرية انطلاقًا من وصف مكتوب",
+     "تعديل صورة موجودة بتعليمات نصية",
+     "تحريك صورة ثابتة وتحويلها إلى فيديو"
+    ],
+    "audience": "لمن يطورون أفكارًا بصرية أو ينشئون صورًا ومقاطع فيديو انطلاقًا من الصور.",
+    "freePlan": "يلزم الاشتراك لبدء الإنشاء في Midjourney؛ ولا توجد على الموقع خطة مجانية مستمرة لإنشاء المحتوى.",
+    "drawbacks": [
+     "يُدرج إنشاء المحتوى بخصوصية ضمن Pro وMega، وليس Basic أوStandard.",
+     "يبدأ إنشاء الصور بلا حد في وضع Relax مع Standard، وليس Basic."
+    ],
+    "editorNote": "قد يستحق النظر للاستكشاف البصري إذا كنت تقبل الدفع قبل بدء الإنشاء؛ وقد تدفعك متطلبات الخصوصية إلى النظر في الخطط الأعلى."
+   },
+   "fr": {
+    "overview": "Midjourney génère des images à partir de descriptions textuelles et peut utiliser des images de référence pour orienter le contenu ou le style. Il permet aussi de modifier des images avec des instructions écrites et de les transformer en vidéos.",
+    "uses": [
+     "Explorer des concepts visuels à partir d’une description écrite",
+     "Modifier une image existante avec des consignes textuelles",
+     "Animer une image fixe pour en faire une vidéo"
+    ],
+    "audience": "Pour les personnes qui développent des concepts visuels ou créent des images et des vidéos à partir d’images.",
+    "freePlan": "Un abonnement est nécessaire pour commencer à créer sur Midjourney ; le site ne propose pas de formule gratuite permanente de création.",
+    "drawbacks": [
+     "La création privée figure dans Pro et Mega, pas dans Basic ou Standard.",
+     "La création illimitée d’images en mode Relax commence avec Standard, pas avec Basic."
+    ],
+    "editorNote": "À envisager pour l’exploration visuelle si vous acceptez de payer avant de créer ; les besoins de confidentialité peuvent justifier d’examiner les formules supérieures."
+   }
+  }
+ },
+ "adobe-firefly": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://www.adobe.com/products/firefly.html"
+   },
+   {
+    "label": "Pricing",
+    "url": "https://www.adobe.com/products/firefly/plans.html"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Adobe Firefly is a creative workspace for generating and editing images, video, audio and vector graphics from text prompts. It also supports mood boards, storyboards and assembling content on a timeline.",
+    "uses": [
+     "Explore visual concepts on a mood board",
+     "Generate B-roll for a video project",
+     "Create music and sound effects for a scene"
+    ],
+    "audience": "Its documented workflows cover designers, video creators and other people producing visual and audio content.",
+    "freePlan": "Firefly Free includes limited daily generations and limited access to Adobe and partner models. Paid plans provide monthly generative credits.",
+    "drawbacks": [
+     "Free generation and model access are limited.",
+     "Some unlimited-generation offers on paid plans apply only to selected models and the first year."
+    ],
+    "editorNote": "A sensible starting point if your project combines still images, video and sound; check model-specific allowances before committing to a plan."
+   },
+   "ar": {
+    "overview": "Adobe Firefly مساحة لإنشاء الصور والفيديو والصوت والرسومات المتجهة وتحريرها انطلاقًا من أوصاف نصية. وتدعم أيضًا لوحات الإلهام والقصص المصورة وتجميع المحتوى على خط زمني.",
+    "uses": [
+     "استكشاف أفكار بصرية على لوحة إلهام",
+     "توليد لقطات تكميلية لمشروع فيديو",
+     "إنشاء موسيقى ومؤثرات صوتية لمشهد"
+    ],
+    "audience": "تشمل استخداماته الموثقة المصممين وصنّاع الفيديو وغيرهم من منتجي المحتوى البصري والصوتي.",
+    "freePlan": "تتيح Firefly Free عددًا محدودًا من عمليات التوليد اليومية ووصولًا محدودًا إلى نماذج Adobe وشركائها. وتضيف الخطط المدفوعة رصيد توليد شهريًا.",
+    "drawbacks": [
+     "التوليد والوصول إلى النماذج محدودان في الخطة المجانية.",
+     "بعض عروض التوليد غير المحدود في الخطط المدفوعة تخص نماذج معينة والسنة الأولى فقط."
+    ],
+    "editorNote": "قد يكون نقطة بداية مناسبة لمشروع يجمع الصور والفيديو والصوت؛ راجع حصص كل نموذج قبل الاشتراك."
+   },
+   "fr": {
+    "overview": "Adobe Firefly réunit la génération et la retouche d’images, de vidéos, de sons et de visuels vectoriels à partir de consignes textuelles. Il permet aussi de travailler sur des planches d’inspiration, des storyboards et une timeline.",
+    "uses": [
+     "Explorer des pistes visuelles sur une planche d’inspiration",
+     "Générer des plans de coupe pour une vidéo",
+     "Créer de la musique et des effets sonores pour une scène"
+    ],
+    "audience": "Les usages documentés concernent les designers, les vidéastes et les autres créateurs de contenus visuels et sonores.",
+    "freePlan": "Firefly Free offre des générations quotidiennes limitées et un accès restreint aux modèles Adobe et partenaires. Les abonnements payants ajoutent des crédits génératifs mensuels.",
+    "drawbacks": [
+     "Les générations et l’accès aux modèles sont limités en gratuit.",
+     "Certaines offres de génération illimitée payantes ne concernent que des modèles sélectionnés et la première année."
+    ],
+    "editorNote": "Une piste raisonnable pour un projet mêlant image, vidéo et son ; mieux vaut vérifier les quotas de chaque modèle avant de choisir un abonnement."
+   }
+  }
+ },
+ "leonardo-ai": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://leonardo.ai"
+   },
+   {
+    "label": "Pricing",
+    "url": "https://leonardo.ai/pricing"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Leonardo.Ai generates images from prompts or custom models and turns still visuals into motion content. Its tools also cover image and video editing, background removal and upscaling.",
+    "uses": [
+     "Develop character and concept-art directions",
+     "Animate visuals for social content",
+     "Upscale artwork for print delivery"
+    ],
+    "audience": "The platform describes workflows for artists, designers, content creators and small businesses.",
+    "freePlan": "The Free plan provides 150 Fast Tokens per day, Auto-only model access and basic quality settings. Token costs vary by action, so this is not a fixed daily image allowance.",
+    "drawbacks": [
+     "The free tier restricts model access and quality settings.",
+     "Relaxed Generation is limited to eligible plans and selected models, and may slow with demand."
+    ],
+    "editorNote": "Worth considering for visual exploration, though we would clarify privacy settings before uploading sensitive work: the pricing table and FAQ disagree on free-plan privacy."
+   },
+   "ar": {
+    "overview": "يولّد Leonardo.Ai الصور من الأوصاف النصية أو النماذج المخصصة، ويحوّل الصور الثابتة إلى محتوى متحرك. وتشمل أدواته أيضًا تحرير الصور والفيديو وإزالة الخلفيات ورفع الدقة.",
+    "uses": [
+     "تطوير تصورات للشخصيات والرسوم المفاهيمية",
+     "تحريك صور لمحتوى التواصل الاجتماعي",
+     "رفع دقة الرسوم لتجهيزها للطباعة"
+    ],
+    "audience": "تعرض المنصة استخدامات للفنانين والمصممين وصنّاع المحتوى والشركات الصغيرة.",
+    "freePlan": "تمنح الخطة المجانية 150 من رموز Fast Tokens يوميًا، مع إتاحة وضع Auto فقط للنماذج وإعدادات جودة أساسية. وتختلف تكلفة الرموز باختلاف العملية، لذا لا تعادل الحصة عددًا ثابتًا من الصور.",
+    "drawbacks": [
+     "الخطة المجانية تقيّد اختيار النماذج وإعدادات الجودة.",
+     "يتاح وضع Relaxed Generation لخطط ونماذج محددة فقط، وقد يبطؤ عند زيادة الطلب."
+    ],
+    "editorNote": "قد يستحق النظر لاستكشاف الأفكار البصرية، لكنني أفضل توضيح إعدادات الخصوصية قبل رفع أعمال حساسة؛ فجدول الأسعار والأسئلة الشائعة يختلفان بشأن خصوصية الخطة المجانية."
+   },
+   "fr": {
+    "overview": "Leonardo.Ai génère des images à partir de consignes ou de modèles personnalisés, et anime des visuels fixes. Ses outils couvrent aussi la retouche d’images et de vidéos, le détourage et l’agrandissement.",
+    "uses": [
+     "Explorer des personnages et des pistes de concept art",
+     "Animer des visuels pour les réseaux sociaux",
+     "Agrandir des illustrations destinées à l’impression"
+    ],
+    "audience": "La plateforme présente des usages pour les artistes, designers, créateurs de contenu et petites entreprises.",
+    "freePlan": "La formule Free comprend 150 Fast Tokens par jour, le seul mode Auto pour les modèles et des réglages de qualité basiques. Le coût varie selon l’action : ce quota ne correspond pas à un nombre fixe d’images.",
+    "drawbacks": [
+     "Le gratuit limite l’accès aux modèles et les réglages de qualité.",
+     "La génération Relaxed dépend de la formule et des modèles éligibles, avec des ralentissements possibles selon la demande."
+    ],
+    "editorNote": "À envisager pour explorer des pistes visuelles, mais je clarifierais la confidentialité avant tout envoi sensible : le tableau tarifaire et la FAQ se contredisent sur le gratuit."
+   }
+  }
+ },
+ "ideogram": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://ideogram.ai"
+   },
+   {
+    "label": "Pricing",
+    "url": "https://docs.ideogram.ai/plans-and-billing/available-plans"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Ideogram generates and edits images, including graphics containing text. It also provides tools for targeted edits, background and object removal, ad resizing and editable SVG creation.",
+    "uses": [
+     "Create a poster with text inside the artwork",
+     "Adapt product photos into different ad sizes",
+     "Generate editable vector artwork"
+    ],
+    "audience": "Its documented applications include graphic design, product imagery and print-on-demand work.",
+    "freePlan": "New accounts without a creator badge receive no free generation credits and must purchase credits or subscribe. Weekly free allowances remain available only to qualifying existing accounts and creator badge holders.",
+    "drawbacks": [
+     "Generations made with pay-as-you-go or weekly free credits are public.",
+     "Unused monthly subscription credits do not roll over."
+    ],
+    "editorNote": "A candidate for text-led graphics, but we would budget for paid access from the start rather than assume a generally available free tier."
+   },
+   "ar": {
+    "overview": "ينشئ Ideogram الصور ويحررها، بما فيها التصاميم التي تتضمن نصوصًا داخل الصورة. ويوفر أيضًا أدوات لتعديل مناطق محددة وإزالة الخلفيات والعناصر وتغيير مقاسات الإعلانات وإنشاء ملفات SVG قابلة للتحرير.",
+    "uses": [
+     "تصميم ملصق يتضمن نصًا داخل الرسم",
+     "تكييف صور المنتجات لمقاسات إعلانية مختلفة",
+     "توليد رسومات متجهة قابلة للتحرير"
+    ],
+    "audience": "تشمل تطبيقاته الموثقة التصميم الجرافيكي وصور المنتجات وتصاميم الطباعة عند الطلب.",
+    "freePlan": "لا تحصل الحسابات الجديدة التي لا تحمل شارة منشئ على رصيد توليد مجاني، ويلزم شراء رصيد أو الاشتراك. وتبقى الحصص الأسبوعية المجانية متاحة فقط للحسابات السابقة المؤهلة وحاملي شارات المنشئين.",
+    "drawbacks": [
+     "المخرجات المنشأة برصيد الدفع حسب الاستخدام أو الرصيد الأسبوعي المجاني تكون عامة.",
+     "لا يُرحّل رصيد الاشتراك الشهري غير المستخدم."
+    ],
+    "editorNote": "قد يكون خيارًا للتصاميم التي تتمحور حول النصوص، لكنني أوصي باحتساب تكلفة الاستخدام منذ البداية بدل افتراض وجود خطة مجانية متاحة للجميع."
+   },
+   "fr": {
+    "overview": "Ideogram génère et retouche des images, notamment des compositions intégrant du texte. Il propose aussi la retouche localisée, la suppression d’arrière-plans et d’objets, le redimensionnement publicitaire et la création de SVG modifiables.",
+    "uses": [
+     "Créer une affiche avec du texte intégré au visuel",
+     "Adapter des photos de produits à plusieurs formats publicitaires",
+     "Générer des illustrations vectorielles modifiables"
+    ],
+    "audience": "Ses applications documentées couvrent le graphisme, les visuels de produits et l’impression à la demande.",
+    "freePlan": "Les nouveaux comptes sans badge de créateur ne reçoivent aucun crédit de génération gratuit et doivent acheter des crédits ou s’abonner. Les quotas hebdomadaires gratuits restent réservés aux anciens comptes éligibles et aux détenteurs de badges.",
+    "drawbacks": [
+     "Les créations financées à l’usage ou par des crédits hebdomadaires gratuits sont publiques.",
+     "Les crédits mensuels d’abonnement inutilisés ne sont pas reportés."
+    ],
+    "editorNote": "Un candidat pour les compositions centrées sur le texte, mais je prévoirais un accès payant dès le départ plutôt que de compter sur un gratuit ouvert à tous."
+   }
+  }
+ },
+ "canva-ai": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://www.canva.com/magic/"
+   },
+   {
+    "label": "Pricing",
+    "url": "https://www.canva.com/pricing/"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Canva combines AI-assisted design and editing with documents, presentations and social content. The supplied Magic page currently presents Cora, an assistant that creates editable designs and adapts content from a brief, existing work or brand assets.",
+    "uses": [
+     "Turn an outline into an editable presentation",
+     "Create promotional ads and social posts from a brief",
+     "Retouch product photos for a menu or catalog"
+    ],
+    "audience": "The official examples address small businesses, workplace teams and content creators.",
+    "freePlan": "Canva Free includes a limited AI allowance. Pro and Business trials use the same AI allowance as Free; the full paid allowance starts with the paid plan.",
+    "drawbacks": [
+     "Some AI tools draw from a shared monthly allowance, with different costs by tool.",
+     "Other AI design tools remain subject to fair-use limits even when they do not consume that allowance."
+    ],
+    "editorNote": "A reasonable option if you want AI assistance inside an editable design workflow rather than a standalone image generator."
+   },
+   "ar": {
+    "overview": "يجمع Canva أدوات التصميم والتحرير بمساعدة الذكاء الاصطناعي مع المستندات والعروض التقديمية ومحتوى التواصل الاجتماعي. وتعرض صفحة Magic المقدمة حاليًا Cora، وهو مساعد ينشئ تصاميم قابلة للتحرير ويكيّف المحتوى انطلاقًا من موجز أو أعمال سابقة أو عناصر الهوية البصرية.",
+    "uses": [
+     "تحويل مخطط أولي إلى عرض تقديمي قابل للتحرير",
+     "إنشاء إعلانات ومنشورات اجتماعية من موجز",
+     "تنقيح صور منتجات لقائمة طعام أو كتالوج"
+    ],
+    "audience": "تستهدف الأمثلة الرسمية الشركات الصغيرة وفرق العمل وصنّاع المحتوى.",
+    "freePlan": "تتضمن Canva Free حصة محدودة من استخدام الذكاء الاصطناعي. وتمنح الفترات التجريبية لخطتي Pro وBusiness الحصة نفسها المتاحة مجانًا؛ ولا تبدأ الحصة المدفوعة الكاملة إلا مع بدء الخطة المدفوعة.",
+    "drawbacks": [
+     "تستهلك بعض أدوات الذكاء الاصطناعي حصة شهرية مشتركة بمعدلات تختلف حسب الأداة.",
+     "تظل أدوات تصميم أخرى خاضعة لحدود الاستخدام العادل حتى عندما لا تستهلك تلك الحصة."
+    ],
+    "editorNote": "قد يناسبك إذا أردت مساعدة ذكية ضمن مسار تصميم قابل للتحرير بدل أداة مستقلة لتوليد الصور."
+   },
+   "fr": {
+    "overview": "Canva associe la conception et la retouche assistées par IA aux documents, présentations et contenus sociaux. La page Magic fournie présente désormais Cora, un assistant qui crée des designs modifiables et adapte des contenus à partir d’un brief, de créations existantes ou d’éléments de marque.",
+    "uses": [
+     "Transformer un plan en présentation modifiable",
+     "Créer des publicités et publications sociales à partir d’un brief",
+     "Retoucher des photos de produits pour un menu ou un catalogue"
+    ],
+    "audience": "Les exemples officiels s’adressent aux petites entreprises, aux équipes de travail et aux créateurs de contenu.",
+    "freePlan": "Canva Free comprend un quota d’IA limité. Les essais Pro et Business gardent le quota de Free ; le quota payant complet commence avec la formule payante.",
+    "drawbacks": [
+     "Certains outils puisent dans un quota mensuel commun, avec une consommation variable selon l’outil.",
+     "D’autres outils de conception IA restent soumis à un usage raisonnable même sans consommer ce quota."
+    ],
+    "editorNote": "Une option raisonnable pour intégrer l’IA à un travail de mise en page modifiable, plutôt que de recourir à un générateur d’images isolé."
+   }
+  }
+ },
+ "runway": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://runway.com"
+   },
+   {
+    "label": "Pricing",
+    "url": "https://runway.com/pricing"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Runway Creative is a cloud workspace for generating and editing video, images and audio. Paid plans also include tools to generate, test and publish ads and to build custom creative apps.",
+    "uses": [
+     "Test visual concepts with generative models",
+     "Generate and edit video content",
+     "Produce and publish advertising variants"
+    ],
+    "audience": "The platform serves individual creators and teams, including brands, agencies and studios.",
+    "freePlan": "The ongoing Free plan includes 125 credits once, a selection of models and 5GB of asset storage. Its credits are not a recurring monthly allowance.",
+    "drawbacks": [
+     "The free credit allocation is one-time only.",
+     "Free access covers a selection of models rather than the full model access listed for paid plans."
+    ],
+    "editorNote": "Worth shortlisting for mixed-media production, but we would treat the free credits as an evaluation budget rather than a recurring production allowance."
+   },
+   "ar": {
+    "overview": "Runway Creative مساحة سحابية لتوليد الفيديو والصور والصوت وتحريرها. وتتضمن الخطط المدفوعة أيضًا أدوات لإنشاء الإعلانات واختبارها ونشرها وبناء تطبيقات إبداعية مخصصة.",
+    "uses": [
+     "اختبار تصورات بصرية بنماذج التوليد",
+     "توليد محتوى فيديو وتحريره",
+     "إنتاج نسخ إعلانية ونشرها"
+    ],
+    "audience": "تخدم المنصة المبدعين الأفراد والفرق، بما فيها العلامات التجارية والوكالات والاستوديوهات.",
+    "freePlan": "تتضمن الخطة المجانية المستمرة 125 رصيدًا تُمنح مرة واحدة، ومجموعة مختارة من النماذج، ومساحة تخزين قدرها 5GB. ولا يتجدد هذا الرصيد شهريًا.",
+    "drawbacks": [
+     "يُمنح الرصيد المجاني مرة واحدة فقط.",
+     "يقتصر الوصول المجاني على نماذج مختارة بدل الوصول الكامل المذكور للخطط المدفوعة."
+    ],
+    "editorNote": "قد يستحق إدراجه ضمن خيارات إنتاج الوسائط المتعددة، لكنني أتعامل مع رصيده المجاني كميزانية للتقييم لا كحصة إنتاج متجددة."
+   },
+   "fr": {
+    "overview": "Runway Creative est un espace cloud pour générer et retoucher des vidéos, des images et des contenus audio. Les formules payantes comprennent aussi des outils pour créer, tester et publier des publicités, ainsi que pour construire des applications créatives personnalisées.",
+    "uses": [
+     "Tester des pistes visuelles avec des modèles génératifs",
+     "Générer et monter du contenu vidéo",
+     "Produire et publier des variantes publicitaires"
+    ],
+    "audience": "La plateforme s’adresse aux créateurs individuels et aux équipes, notamment aux marques, agences et studios.",
+    "freePlan": "La formule gratuite permanente comprend 125 crédits attribués une seule fois, une sélection de modèles et 5 Go de stockage. Ces crédits ne constituent pas un quota mensuel renouvelé.",
+    "drawbacks": [
+     "L’allocation gratuite de crédits est unique.",
+     "L’accès gratuit se limite à une sélection de modèles, contrairement à l’accès complet annoncé pour les formules payantes."
+    ],
+    "editorNote": "À retenir parmi les pistes de production multimédia, mais je considérerais les crédits gratuits comme un budget d’évaluation, pas comme une allocation de production récurrente."
+   }
+  }
+ },
+ "synthesia": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://www.synthesia.io"
+   },
+   {
+    "label": "Pricing",
+    "url": "https://www.synthesia.io/pricing"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Synthesia is a business video platform with AI avatars, video creation and dubbing tools. It also translates videos into other languages and offers an AI video agent called Syren.",
+    "uses": [
+     "Create employee onboarding videos",
+     "Prepare compliance training content",
+     "Translate and dub existing business videos"
+    ],
+    "audience": "Its documented use cases include workplace training, onboarding, marketing and product launches.",
+    "freePlan": "Basic is an ongoing free plan with a monthly allowance including 10 minutes of Studio video creation or dubbing and 500 credits. Free videos carry a Synthesia watermark.",
+    "drawbacks": [
+     "Basic videos carry a watermark.",
+     "Syren videos on Basic are capped at three minutes."
+    ],
+    "editorNote": "A sensible candidate for avatar-led business communication; we would check watermark requirements and the allocation across creation and dubbing before planning regular output."
+   },
+   "ar": {
+    "overview": "Synthesia منصة فيديو للأعمال تضم شخصيات افتراضية بالذكاء الاصطناعي وأدوات لإنشاء الفيديو والدبلجة. وتتيح أيضًا ترجمة الفيديو إلى لغات أخرى، وتقدم وكيلًا لإنشاء الفيديو يسمى Syren.",
+    "uses": [
+     "إعداد فيديوهات تعريفية للموظفين الجدد",
+     "إنتاج محتوى تدريبي حول الامتثال",
+     "ترجمة فيديوهات الأعمال الحالية ودبلجتها"
+    ],
+    "audience": "تشمل استخداماته الموثقة التدريب في العمل وتهيئة الموظفين والتسويق وإطلاق المنتجات.",
+    "freePlan": "Basic خطة مجانية مستمرة بحصة شهرية تتضمن 10 دقائق لإنشاء فيديو في Studio أو للدبلجة، و500 رصيد. وتحمل الفيديوهات المجانية علامة Synthesia المائية.",
+    "drawbacks": [
+     "تحمل فيديوهات Basic علامة مائية.",
+     "تقتصر مدة فيديوهات Syren في Basic على ثلاث دقائق."
+    ],
+    "editorNote": "قد يكون خيارًا مناسبًا للتواصل المؤسسي عبر الشخصيات الافتراضية؛ أفضل مراجعة متطلبات العلامة المائية وكيفية توزيع الحصة بين الإنشاء والدبلجة قبل التخطيط لإنتاج منتظم."
+   },
+   "fr": {
+    "overview": "Synthesia est une plateforme vidéo professionnelle proposant des avatars IA, des outils de création vidéo et du doublage. Elle traduit également les vidéos dans d’autres langues et propose un agent vidéo nommé Syren.",
+    "uses": [
+     "Créer des vidéos d’accueil pour les nouveaux salariés",
+     "Préparer des formations à la conformité",
+     "Traduire et doubler des vidéos professionnelles existantes"
+    ],
+    "audience": "Ses usages documentés couvrent la formation, l’intégration des salariés, le marketing et les lancements de produits.",
+    "freePlan": "Basic est une formule gratuite permanente avec une allocation mensuelle comprenant 10 minutes de création vidéo Studio ou de doublage et 500 crédits. Les vidéos gratuites portent un filigrane Synthesia.",
+    "drawbacks": [
+     "Les vidéos Basic portent un filigrane.",
+     "Les vidéos Syren sur Basic sont limitées à trois minutes."
+    ],
+    "editorNote": "Un candidat raisonnable pour la communication professionnelle avec avatars ; je vérifierais les contraintes de filigrane et le partage du quota entre création et doublage avant de prévoir une production régulière."
+   }
+  }
+ },
+ "pika": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://pika.art"
+   },
+   {
+    "label": "Pricing",
+    "url": "https://pika.art/pricing"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Pika brings AI video, image, and audio creation into one platform. It offers its own models alongside models from other providers, with generation charged in credits.",
+    "uses": [
+     "Generate short video clips.",
+     "Create and edit images.",
+     "Generate speech or music."
+    ],
+    "audience": "Creators working across video, images, and audio can access multiple models in one place.",
+    "freePlan": "A Free account includes all models and watermark-free exports, but the comparison table lists no monthly credits. Ongoing free generation beyond temporary promotions could not be verified.",
+    "drawbacks": [
+     "The Free plan excludes a commercial license.",
+     "Subscription credits do not roll over; purchased top-ups cannot be used in the API or iOS app."
+    ],
+    "editorNote": "Worth considering for multi-model creation, but we would check credit requirements and licensing before planning a project."
+   },
+   "ar": {
+    "overview": "يجمع Pika إنشاء الفيديو والصور والصوت بالذكاء الاصطناعي في منصة واحدة. ويتيح نماذجه الخاصة إلى جانب نماذج من مزودين آخرين، مع احتساب التوليد بالأرصدة.",
+    "uses": [
+     "توليد مقاطع فيديو قصيرة.",
+     "إنشاء الصور وتعديلها.",
+     "توليد الكلام أو الموسيقى."
+    ],
+    "audience": "يتيح لصناع المحتوى الذين يعملون على الفيديو والصور والصوت الوصول إلى نماذج متعددة في مكان واحد.",
+    "freePlan": "يشمل الحساب المجاني جميع النماذج وتصديراً بلا علامة مائية، لكن جدول المقارنة لا يخصص له أرصدة شهرية. لم يتسنّ التحقق من توفر توليد مجاني مستمر خارج العروض المؤقتة.",
+    "drawbacks": [
+     "لا تتضمن الخطة المجانية ترخيصاً للاستخدام التجاري.",
+     "لا تُرحّل أرصدة الاشتراك؛ ولا يمكن استخدام الأرصدة الإضافية المشتراة في API أو تطبيق iOS."
+    ],
+    "editorNote": "قد يستحق النظر لمن يحتاج إلى نماذج متعددة، لكنني أنصح بمراجعة الأرصدة المطلوبة والترخيص قبل التخطيط لمشروع."
+   },
+   "fr": {
+    "overview": "Pika réunit la création de vidéos, d’images et de contenus audio par IA. La plateforme propose ses propres modèles et ceux d’autres fournisseurs, avec une génération facturée en crédits.",
+    "uses": [
+     "Générer de courts clips vidéo.",
+     "Créer et modifier des images.",
+     "Générer de la parole ou de la musique."
+    ],
+    "audience": "Les créateurs travaillant sur plusieurs formats peuvent accéder à différents modèles au même endroit.",
+    "freePlan": "Le compte gratuit donne accès à tous les modèles et aux exports sans filigrane, mais le tableau ne lui attribue aucun crédit mensuel. La génération gratuite durable, hors promotions temporaires, n’a pas pu être vérifiée.",
+    "drawbacks": [
+     "La formule gratuite n’inclut pas de licence commerciale.",
+     "Les crédits d’abonnement ne sont pas reportés ; les recharges ne fonctionnent ni avec l’API ni dans l’application iOS."
+    ],
+    "editorNote": "Une piste pour la création multimodèle, mais je vérifierais les crédits nécessaires et la licence avant de prévoir un projet."
+   }
+  }
+ },
+ "capcut": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://www.capcut.com"
+   },
+   {
+    "label": "Pricing",
+    "url": "https://www.capcut.com/pricing"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "CapCut combines photo and video editing with AI generation tools. Its features include video generation from text or images, text-to-speech, background removal, and automatic captions with translation and styling.",
+    "uses": [
+     "Add translated captions to social videos.",
+     "Turn a script into spoken narration.",
+     "Generate a video from a text prompt or image."
+    ],
+    "audience": "It serves individual content creators and teams; the Team plan includes a brand kit.",
+    "freePlan": "The ongoing Free plan includes basic editing tools and free templates. A Pro trial is advertised, but availability varies by region, platform, billing channel, and offer.",
+    "drawbacks": [
+     "Premium templates and Pro features require a paid plan.",
+     "Plan availability and features can vary by region and platform."
+    ],
+    "editorNote": "A reasonable starting point for editing and AI-assisted production together; we would check the exact feature access on the intended device first."
+   },
+   "ar": {
+    "overview": "يجمع CapCut تحرير الصور والفيديو مع أدوات التوليد بالذكاء الاصطناعي. وتشمل ميزاته توليد الفيديو من نص أو صورة، وتحويل النص إلى كلام، وإزالة الخلفية، وإنشاء التعليقات النصية تلقائياً مع ترجمتها وتنسيقها.",
+    "uses": [
+     "إضافة تعليقات نصية مترجمة إلى فيديوهات التواصل الاجتماعي.",
+     "تحويل نص مكتوب إلى تعليق صوتي.",
+     "توليد فيديو انطلاقاً من وصف نصي أو صورة."
+    ],
+    "audience": "يخدم صناع المحتوى الأفراد والفرق؛ وتتضمن خطة Team مجموعة أصول للهوية البصرية.",
+    "freePlan": "تتضمن الخطة المجانية المستمرة أدوات التحرير الأساسية وقوالب مجانية. وتُعلن المنصة عن تجربة لخطة Pro، لكن توفرها يختلف بحسب المنطقة والمنصة وقناة الدفع والعرض.",
+    "drawbacks": [
+     "تتطلب القوالب المميزة وميزات Pro خطة مدفوعة.",
+     "قد يختلف توفر الخطط والميزات بحسب المنطقة والمنصة."
+    ],
+    "editorNote": "بداية معقولة لمن يريد الجمع بين التحرير والإنتاج بمساعدة الذكاء الاصطناعي؛ وأفضّل التأكد أولاً من الميزات المتاحة على الجهاز المقصود."
+   },
+   "fr": {
+    "overview": "CapCut associe le montage photo et vidéo à des outils de génération par IA. Il propose notamment la vidéo à partir de texte ou d’images, la synthèse vocale, la suppression d’arrière-plan et des sous-titres automatiques à traduire et à mettre en forme.",
+    "uses": [
+     "Sous-titrer et traduire des vidéos pour les réseaux sociaux.",
+     "Transformer un script en narration audio.",
+     "Générer une vidéo à partir d’un texte ou d’une image."
+    ],
+    "audience": "Il s’adresse aux créateurs individuels et aux équipes ; la formule Team comprend un kit de marque.",
+    "freePlan": "La formule gratuite permanente comprend les outils de montage de base et des modèles gratuits. Un essai Pro est annoncé, mais sa disponibilité dépend de la région, de la plateforme, du canal de facturation et de l’offre.",
+    "drawbacks": [
+     "Les modèles premium et les fonctions Pro nécessitent une formule payante.",
+     "La disponibilité des formules et des fonctions peut varier selon la région et la plateforme."
+    ],
+    "editorNote": "Un point de départ raisonnable pour réunir montage et création assistée par IA ; je vérifierais d’abord les fonctions accessibles sur l’appareil prévu."
+   }
+  }
+ },
+ "heygen": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://www.heygen.com"
+   },
+   {
+    "label": "Pricing",
+    "url": "https://www.heygen.com/pricing"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "HeyGen creates AI videos with ready-made presenters or a custom video avatar. It also offers video translation with lip synchronization and text-to-speech tools.",
+    "uses": [
+     "Create a presenter-led training video.",
+     "Translate a video with lip synchronization.",
+     "Generate narration from a script."
+    ],
+    "audience": "Creators and teams producing presenter-led or multilingual videos are its target users.",
+    "freePlan": "The Free plan allows three watermarked videos per month, each up to one minute long. Premium features have limited trial access.",
+    "drawbacks": [
+     "Free videos retain HeyGen branding.",
+     "The free tier restricts both monthly output and video length."
+    ],
+    "editorNote": "A sensible shortlist option for avatar-led video, though the free allowance looks better suited to evaluation than regular publishing."
+   },
+   "ar": {
+    "overview": "ينشئ HeyGen فيديوهات بالذكاء الاصطناعي باستخدام مقدّمين جاهزين أو شخصية فيديو مخصصة. ويقدم أيضاً ترجمة الفيديو مع مزامنة حركة الشفاه وأدوات لتحويل النص إلى كلام.",
+    "uses": [
+     "إنشاء فيديو تدريبي يقدمه متحدث افتراضي.",
+     "ترجمة فيديو مع مزامنة حركة الشفاه.",
+     "توليد تعليق صوتي من نص مكتوب."
+    ],
+    "audience": "يستهدف صناع المحتوى والفرق التي تنتج فيديوهات يقدمها متحدث أو تنشر بلغات متعددة.",
+    "freePlan": "تتيح الخطة المجانية ثلاثة فيديوهات شهرياً بعلامة مائية، مدة كل منها دقيقة واحدة كحد أقصى. وتتوفر الميزات المميزة للتجربة بشكل محدود.",
+    "drawbacks": [
+     "تحمل الفيديوهات المجانية علامة HeyGen.",
+     "تقيّد الخطة المجانية عدد الفيديوهات الشهري ومدة كل فيديو."
+    ],
+    "editorNote": "خيار يستحق الإدراج ضمن المقارنة لفيديوهات الشخصيات الافتراضية، لكن الحصة المجانية تبدو أنسب للتقييم منها للنشر المنتظم."
+   },
+   "fr": {
+    "overview": "HeyGen crée des vidéos par IA avec des présentateurs prédéfinis ou un avatar vidéo personnalisé. Il propose aussi la traduction vidéo avec synchronisation labiale et des outils de synthèse vocale.",
+    "uses": [
+     "Créer une vidéo de formation avec un présentateur.",
+     "Traduire une vidéo avec synchronisation labiale.",
+     "Générer une narration à partir d’un script."
+    ],
+    "audience": "Il vise les créateurs et les équipes produisant des vidéos avec présentateur ou en plusieurs langues.",
+    "freePlan": "La formule gratuite autorise trois vidéos avec filigrane par mois, d’une minute maximum chacune. L’essai des fonctions premium est limité.",
+    "drawbacks": [
+     "Les vidéos gratuites conservent la marque HeyGen.",
+     "La formule gratuite limite le volume mensuel et la durée des vidéos."
+    ],
+    "editorNote": "Une option à comparer pour les vidéos avec avatar, même si le quota gratuit me paraît plus adapté à une évaluation qu’à une publication régulière."
+   }
+  }
+ },
+ "khanmigo": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://www.khanmigo.ai"
+   },
+   {
+    "label": "Pricing",
+    "url": "https://www.khanmigo.ai/pricing"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Khanmigo is Khan Academy’s AI tutor and teaching assistant. It guides learners toward answers rather than simply providing them, while teacher tools generate lesson plans, rubrics, and exit tickets.",
+    "uses": [
+     "Work through an algebra problem with guidance.",
+     "Practice writing or coding with feedback.",
+     "Draft lesson plans and assessment rubrics."
+    ],
+    "audience": "Teachers, learners, and parents have separate offerings, including paid family tutoring and free teacher tools.",
+    "freePlan": "Teacher tools are free, but individual and family tutoring require payment. Free teacher access does not let a teacher grant students access to the tutor.",
+    "drawbacks": [
+     "Direct consumer signup requires an adult living in the United States with a U.S. billing address; minors need a parent or guardian.",
+     "Classroom tutor access is available through school or district implementations, not individual teacher access."
+    ],
+    "editorNote": "A sensible option to consider for guided learning, provided the distinction between free teacher tools and paid tutoring fits your needs."
+   },
+   "ar": {
+    "overview": "Khanmigo مساعد تعليمي ومدرّس خصوصي بالذكاء الاصطناعي من Khan Academy. يوجّه المتعلمين إلى اكتشاف الإجابات بدلاً من تقديمها مباشرة، وتتيح أدوات المعلمين إنشاء خطط الدروس وسلالم التقييم وأسئلة ختام الحصة.",
+    "uses": [
+     "حل مسألة جبرية خطوة بخطوة مع التوجيه.",
+     "التدرب على الكتابة أو البرمجة مع ملاحظات.",
+     "إعداد خطط دروس وسلالم تقييم."
+    ],
+    "audience": "توجد عروض منفصلة للمعلمين والمتعلمين وأولياء الأمور، تشمل تدريساً عائلياً مدفوعاً وأدوات مجانية للمعلمين.",
+    "freePlan": "أدوات المعلمين مجانية، لكن التدريس الفردي والعائلي يتطلب الدفع. ولا يمنح وصول المعلم المجاني صلاحية إتاحة المدرّس الخصوصي لطلابه.",
+    "drawbacks": [
+     "يتطلب الاشتراك الاستهلاكي المباشر شخصاً بالغاً مقيماً في الولايات المتحدة بعنوان فوترة أمريكي؛ ويحتاج القاصر إلى ولي أمر.",
+     "يتاح المدرّس الخصوصي داخل الفصول عبر ترتيبات المدارس أو المناطق التعليمية، لا عبر حساب المعلم الفردي."
+    ],
+    "editorNote": "خيار معقول للتعلم الموجّه، إذا كان الفصل بين أدوات المعلمين المجانية والتدريس المدفوع يناسب احتياجاتك."
+   },
+   "fr": {
+    "overview": "Khanmigo est le tuteur et l’assistant pédagogique par IA de Khan Academy. Il guide les élèves vers les réponses plutôt que de les donner directement, tandis que les outils enseignants produisent des plans de cours, des grilles d’évaluation et des questions de fin de séance.",
+    "uses": [
+     "Résoudre un problème d’algèbre avec un accompagnement.",
+     "Pratiquer l’écriture ou le code avec des retours.",
+     "Préparer des cours et des grilles d’évaluation."
+    ],
+    "audience": "Des offres distinctes s’adressent aux enseignants, aux apprenants et aux parents, avec un tutorat familial payant et des outils enseignants gratuits.",
+    "freePlan": "Les outils enseignants sont gratuits, mais le tutorat individuel et familial est payant. L’accès enseignant gratuit ne permet pas de donner accès au tuteur aux élèves.",
+    "drawbacks": [
+     "L’inscription directe des particuliers exige un adulte résidant aux États-Unis avec une adresse de facturation américaine ; les mineurs passent par un parent ou tuteur légal.",
+     "L’accès au tuteur en classe passe par un déploiement scolaire, et non par le compte individuel d’un enseignant."
+    ],
+    "editorNote": "Une piste raisonnable pour un apprentissage guidé, si la distinction entre outils enseignants gratuits et tutorat payant correspond à vos besoins."
+   }
+  }
+ },
+ "google-notebooklm": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://notebook.google"
+   },
+   {
+    "label": "Pricing",
+    "url": "https://notebook.google/plans"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Google’s NotebookLM site currently presents the service as Gemini Notebook, a research assistant grounded in the information you provide. It answers questions about sources and turns materials into outputs such as Audio Overviews, reports, flashcards, and quizzes.",
+    "uses": [
+     "Turn class materials into flashcards.",
+     "Listen to an audio summary of research documents.",
+     "Create reports from a collection of sources."
+    ],
+    "audience": "Students, researchers, and teams working with source collections are among its intended users.",
+    "freePlan": "The standard personal tier supports up to 50 sources per notebook and standard chat and generation limits. Google AI subscriptions provide higher limits.",
+    "drawbacks": [
+     "The standard tier caps sources per notebook.",
+     "Google AI upgrade plans are available only in specified regions."
+    ],
+    "editorNote": "A sensible first stop for studying a defined set of materials; we would choose a plan around source volume rather than the number of output formats."
+   },
+   "ar": {
+    "overview": "يعرض موقع NotebookLM من Google الخدمة حالياً باسم Gemini Notebook، وهي مساعد بحث يستند إلى المعلومات التي تقدمها. يجيب عن أسئلة حول المصادر ويحوّل المواد إلى مخرجات مثل الملخصات الصوتية والتقارير وبطاقات المراجعة والاختبارات.",
+    "uses": [
+     "تحويل مواد الدراسة إلى بطاقات مراجعة.",
+     "الاستماع إلى ملخص صوتي لوثائق بحثية.",
+     "إنشاء تقارير من مجموعة مصادر."
+    ],
+    "audience": "من بين مستخدميه المستهدفين الطلاب والباحثون والفرق التي تعمل على مجموعات من المصادر.",
+    "freePlan": "تتيح الفئة الشخصية الأساسية إضافة ما يصل إلى 50 مصدراً لكل دفتر، مع الحدود القياسية للدردشة والتوليد. وتوفر اشتراكات Google AI حدوداً أعلى.",
+    "drawbacks": [
+     "تضع الفئة الأساسية حداً لعدد المصادر في كل دفتر.",
+     "لا تتوفر خطط الترقية في Google AI إلا في مناطق محددة."
+    ],
+    "editorNote": "بداية معقولة لدراسة مجموعة مواد محددة؛ وأفضّل اختيار الخطة بحسب حجم المصادر بدلاً من عدد صيغ المخرجات."
+   },
+   "fr": {
+    "overview": "Le site NotebookLM de Google présente actuellement le service sous le nom Gemini Notebook, un assistant de recherche fondé sur les informations fournies. Il répond aux questions sur les sources et transforme les documents en synthèses audio, rapports, fiches de révision ou quiz.",
+    "uses": [
+     "Transformer des cours en fiches de révision.",
+     "Écouter une synthèse audio de documents de recherche.",
+     "Produire des rapports à partir d’un ensemble de sources."
+    ],
+    "audience": "Les étudiants, les chercheurs et les équipes travaillant sur des collections de sources font partie des publics visés.",
+    "freePlan": "Le niveau personnel standard accepte jusqu’à 50 sources par carnet, avec des limites standard pour le chat et la génération. Les abonnements Google AI augmentent ces plafonds.",
+    "drawbacks": [
+     "Le niveau standard plafonne le nombre de sources par carnet.",
+     "Les offres Google AI ne sont disponibles que dans certaines régions."
+    ],
+    "editorNote": "Un premier choix raisonnable pour étudier un corpus défini ; je choisirais la formule selon le volume de sources plutôt que le nombre de formats proposés."
+   }
+  }
+ },
+ "quizlet": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://quizlet.com"
+   },
+   {
+    "label": "Pricing",
+    "url": "https://quizlet.com/upgrade"
+   },
+   {
+    "label": "Help center",
+    "url": "https://help.quizlet.com/hc/en-us/articles/360041181691-Subscribing-to-Quizlet"
+   },
+   {
+    "label": "Help center",
+    "url": "https://help.quizlet.com/hc/en-us/articles/360030841732-Studying-on-Quizlet"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Quizlet combines flashcards with adaptive study activities and AI-powered study tools. It can turn course materials into study guides and flashcards, or generate practice tests from notes and flashcard sets.",
+    "uses": [
+     "Review vocabulary with flashcards.",
+     "Generate a study guide from class notes.",
+     "Build an AI practice test from study materials."
+    ],
+    "audience": "Students, teachers, and other learners can create, find, and share study sets.",
+    "freePlan": "Free accounts support flashcards and other study activities, with limited Learn rounds and limited access to AI Practice Tests. Plus subscriptions extend access; the standard Plus tier still has monthly usage caps.",
+    "drawbacks": [
+     "AI Practice Tests currently support science and humanities materials.",
+     "Standard Plus limits Learn rounds, practice tests, and solutions; it is not the unlimited tier."
+    ],
+    "editorNote": "A sensible option for structured revision; we would compare the study-mode quotas carefully before choosing a subscription."
+   },
+   "ar": {
+    "overview": "يجمع Quizlet بطاقات المراجعة مع أنشطة دراسة تكيفية وأدوات تعلم مدعومة بالذكاء الاصطناعي. ويمكنه تحويل مواد المقرر إلى أدلة دراسية وبطاقات مراجعة، أو توليد اختبارات تدريبية من الملاحظات ومجموعات البطاقات.",
+    "uses": [
+     "مراجعة المفردات باستخدام البطاقات.",
+     "توليد دليل دراسي من ملاحظات الحصة.",
+     "إنشاء اختبار تدريبي بالذكاء الاصطناعي من مواد الدراسة."
+    ],
+    "audience": "يتيح للطلاب والمعلمين وغيرهم من المتعلمين إنشاء مجموعات الدراسة والعثور عليها ومشاركتها.",
+    "freePlan": "تدعم الحسابات المجانية البطاقات وأنشطة دراسية أخرى، مع جولات محدودة في Learn ووصول محدود إلى اختبارات Practice Tests بالذكاء الاصطناعي. وتوسّع اشتراكات Plus الوصول، لكن فئة Plus الأساسية تظل خاضعة لحصص شهرية.",
+    "drawbacks": [
+     "تدعم اختبارات Practice Tests بالذكاء الاصطناعي حالياً مواد العلوم والعلوم الإنسانية.",
+     "تحد فئة Plus الأساسية من جولات Learn والاختبارات والحلول؛ فهي ليست الفئة غير المحدودة."
+    ],
+    "editorNote": "خيار معقول للمراجعة المنظمة؛ وأفضّل مقارنة حصص أنماط الدراسة بعناية قبل اختيار اشتراك."
+   },
+   "fr": {
+    "overview": "Quizlet associe des fiches de révision à des activités adaptatives et à des outils d’étude par IA. Il peut transformer les cours en guides et en fiches, ou générer des examens blancs à partir de notes et de séries de fiches.",
+    "uses": [
+     "Réviser du vocabulaire avec des fiches.",
+     "Générer un guide de révision à partir de notes de cours.",
+     "Créer un examen blanc par IA à partir de documents d’étude."
+    ],
+    "audience": "Les élèves, les enseignants et les autres apprenants peuvent créer, trouver et partager des séries de révision.",
+    "freePlan": "Les comptes gratuits donnent accès aux fiches et à d’autres activités, avec un nombre limité de séries Learn et un accès limité aux Practice Tests par IA. Les abonnements Plus étendent cet accès, mais la formule Plus standard conserve des quotas mensuels.",
+    "drawbacks": [
+     "Les Practice Tests par IA prennent actuellement en charge les matières scientifiques et les sciences humaines.",
+     "Plus standard limite les séries Learn, les tests et les solutions ; ce n’est pas la formule illimitée."
+    ],
+    "editorNote": "Une option raisonnable pour réviser de façon structurée ; je comparerais attentivement les quotas des modes d’étude avant de choisir un abonnement."
+   }
+  }
+ },
+ "elicit": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://elicit.com"
+   },
+   {
+    "label": "Pricing",
+    "url": "https://elicit.com/pricing"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Elicit searches scientific papers, summarizes them, and supports questions about papers with full-text access. Its paid workflows include systematic literature reviews and structured extraction from uploaded papers.",
+    "uses": [
+     "Find papers for a literature review.",
+     "Compare findings through paper summaries and source-linked answers.",
+     "Extract study variables from uploaded papers on a paid plan."
+    ],
+    "audience": "Academic researchers and scientific teams working with published evidence are its intended audience.",
+    "freePlan": "Basic includes unlimited paper search and summaries, plus chat with papers with full-text access. Research Agent and Research Reports usage is limited.",
+    "drawbacks": [
+     "The dedicated systematic review workflow requires Pro or higher.",
+     "Real-time team collaboration is listed under Scale, not Basic or Pro."
+    ],
+    "editorNote": "A sensible starting point for literature discovery; choose a paid tier only if its review or extraction workflow matches your project."
+   },
+   "ar": {
+    "overview": "يبحث Elicit في الأوراق العلمية ويلخصها، ويتيح طرح أسئلة حول الأوراق التي يتوفر نصها الكامل. وتشمل مسارات العمل المدفوعة المراجعات المنهجية للأدبيات واستخراج بيانات منظمة من الأوراق المرفوعة.",
+    "uses": [
+     "العثور على أوراق لإعداد مراجعة للأدبيات.",
+     "مقارنة النتائج باستخدام ملخصات الأوراق وإجابات مرتبطة بالمصادر.",
+     "استخراج متغيرات الدراسات من أوراق مرفوعة ضمن خطة مدفوعة."
+    ],
+    "audience": "يستهدف الباحثين الأكاديميين والفرق العلمية التي تعتمد على الأدلة المنشورة.",
+    "freePlan": "تشمل Basic بحثا وملخصات غير محدودة للأوراق، إلى جانب محادثة حول الأوراق المتاحة بنصها الكامل. ويخضع استخدام Research Agent وResearch Reports لحدود.",
+    "drawbacks": [
+     "يتطلب مسار المراجعة المنهجية المخصص خطة Pro أو أعلى.",
+     "التعاون الفوري بين أعضاء الفريق مدرج ضمن Scale وليس Basic أو Pro."
+    ],
+    "editorNote": "قد يكون نقطة بداية مناسبة لاستكشاف الأدبيات؛ ولا أرى داعيا للترقية إلا إذا كان مسار المراجعة أو الاستخراج يلائم مشروعك."
+   },
+   "fr": {
+    "overview": "Elicit recherche des articles scientifiques, les résume et permet de les interroger lorsque leur texte intégral est accessible. Ses parcours payants couvrent les revues systématiques de littérature et l’extraction structurée de données à partir d’articles importés.",
+    "uses": [
+     "Repérer des articles pour une revue de littérature.",
+     "Comparer des résultats à partir de résumés et de réponses reliées aux sources.",
+     "Extraire des variables d’étude d’articles importés avec une formule payante."
+    ],
+    "audience": "Il s’adresse aux chercheurs universitaires et aux équipes scientifiques qui travaillent sur des données publiées.",
+    "freePlan": "Basic comprend la recherche et les résumés d’articles sans limite, ainsi que le dialogue avec les articles accessibles en texte intégral. L’usage de Research Agent et de Research Reports est limité.",
+    "drawbacks": [
+     "Le parcours dédié aux revues systématiques exige Pro ou une formule supérieure.",
+     "La collaboration en temps réel figure dans Scale, pas dans Basic ou Pro."
+    ],
+    "editorNote": "Un point de départ raisonnable pour explorer la littérature ; une formule payante me paraît surtout justifiée si son parcours de revue ou d’extraction correspond au projet."
+   }
+  }
+ },
+ "google-gemini": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Student tools and offer",
+    "url": "https://gemini.google/students/"
+   },
+   {
+    "label": "Subscriptions",
+    "url": "https://gemini.google/subscriptions/"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Gemini is Google’s AI assistant for everyday questions, writing, and ideas. Its study tools use uploaded course materials to build study guides and quizzes, while Gemini Live supports real-time conversations.",
+    "uses": [
+     "Create a practice quiz from lecture notes.",
+     "Ask for a step-by-step explanation of a calculus problem.",
+     "Request essay feedback against an uploaded rubric."
+    ],
+    "audience": "Students working from their own course materials and people seeking writing or question-answering assistance are relevant audiences.",
+    "freePlan": "An ongoing Free plan is available with limited access and upload size. The separate one-year student Pro offer requires eligibility verification and a valid payment method, and renews as a paid subscription unless cancelled.",
+    "drawbacks": [
+     "The student offer is limited to eligible U.S. college students aged 18 or older.",
+     "Usage limits depend on prompt complexity, features used, and conversation length."
+    ],
+    "editorNote": "A reasonable study companion if you want explanations and practice materials in one place; treat the student promotion as a temporary subscription benefit, not permanent free access."
+   },
+   "ar": {
+    "overview": "Gemini هو مساعد Google للذكاء الاصطناعي للأسئلة اليومية والكتابة وتوليد الأفكار. وتستخدم أدوات الدراسة فيه مواد المقررات المرفوعة لإنشاء أدلة للمذاكرة واختبارات، بينما يتيح Gemini Live محادثات آنية.",
+    "uses": [
+     "إنشاء اختبار تدريبي من ملاحظات المحاضرات.",
+     "طلب شرح خطوة بخطوة لمسألة في التفاضل والتكامل.",
+     "طلب ملاحظات على مقال استنادا إلى معايير تقييم مرفوعة."
+    ],
+    "audience": "يناسب الطلاب الذين يدرسون من مواد مقرراتهم، ومن يبحثون عن مساعدة في الكتابة أو الإجابة عن الأسئلة.",
+    "freePlan": "تتوفر خطة Free مستمرة مع حدود للاستخدام وحجم الملفات المرفوعة. أما عرض Pro الطلابي المنفصل لمدة عام فيتطلب التحقق من الأهلية ووسيلة دفع صالحة، ويتجدد باشتراك مدفوع ما لم يُلغَ.",
+    "drawbacks": [
+     "يقتصر العرض الطلابي على طلاب الجامعات المؤهلين في الولايات المتحدة بعمر 18 عاما فأكثر.",
+     "تتأثر حدود الاستخدام بتعقيد الطلب والميزات المستخدمة وطول المحادثة."
+    ],
+    "editorNote": "قد يكون رفيقا دراسيا مناسبا لجمع الشروح والتدريبات في مكان واحد؛ والأفضل اعتبار العرض الطلابي ميزة مؤقتة للاشتراك لا وصولا مجانيا دائما."
+   },
+   "fr": {
+    "overview": "Gemini est l’assistant IA de Google pour les questions du quotidien, la rédaction et la recherche d’idées. Ses outils d’étude créent des guides de révision et des quiz à partir de cours importés, tandis que Gemini Live permet des conversations en temps réel.",
+    "uses": [
+     "Créer un quiz d’entraînement à partir de notes de cours.",
+     "Demander une explication pas à pas d’un problème de calcul différentiel.",
+     "Obtenir des commentaires sur une dissertation selon une grille d’évaluation importée."
+    ],
+    "audience": "Il s’adresse notamment aux étudiants travaillant sur leurs propres cours et aux personnes cherchant une aide à la rédaction ou des réponses à leurs questions.",
+    "freePlan": "Une formule Free permanente existe, avec un accès et une taille d’import limités. L’offre étudiante Pro distincte, valable un an, exige une vérification d’éligibilité et un moyen de paiement valide ; elle devient payante à son renouvellement sauf résiliation.",
+    "drawbacks": [
+     "L’offre étudiante est réservée aux étudiants éligibles de l’enseignement supérieur aux États-Unis, âgés d’au moins 18 ans.",
+     "Les limites d’usage dépendent de la complexité des demandes, des fonctions utilisées et de la longueur des échanges."
+    ],
+    "editorNote": "Un compagnon d’étude envisageable pour réunir explications et exercices ; mieux vaut considérer l’offre étudiante comme un avantage temporaire, pas comme un accès gratuit permanent."
+   }
+  }
+ },
+ "notion-ai": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://www.notion.com/product/ai"
+   },
+   {
+    "label": "AI FAQ",
+    "url": "https://www.notion.com/help/notion-ai-faqs"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Notion AI works inside Notion to create and edit pages and databases, search workspace information, and summarize meetings. It can also search connected applications such as Slack and Google Drive.",
+    "uses": [
+     "Find project information across Notion and connected apps.",
+     "Turn meeting transcripts into summaries.",
+     "Create a task database and help write its formulas."
+    ],
+    "audience": "Teams that keep project documents and tasks in Notion are the core audience.",
+    "freePlan": "There is no ongoing free Notion AI tier: Free and Plus users receive a limited set of complimentary responses as a trial. Continued access is included in Business and Enterprise.",
+    "drawbacks": [
+     "AI usage can pause when Standard or Select allowances are exhausted.",
+     "High-credit-consumption models require Notion credits from the start and must be enabled by a workspace owner."
+    ],
+    "editorNote": "Most worth considering if your team already works in Notion; the trial should help establish whether workspace context justifies moving to an AI-inclusive plan."
+   },
+   "ar": {
+    "overview": "يعمل Notion AI داخل Notion لإنشاء الصفحات وقواعد البيانات وتعديلها، والبحث في معلومات مساحة العمل وتلخيص الاجتماعات. ويمكنه أيضا البحث في تطبيقات مرتبطة مثل Slack وGoogle Drive.",
+    "uses": [
+     "العثور على معلومات المشاريع في Notion والتطبيقات المرتبطة.",
+     "تحويل نصوص الاجتماعات إلى ملخصات.",
+     "إنشاء قاعدة بيانات للمهام والمساعدة في كتابة صيغها."
+    ],
+    "audience": "جمهوره الأساسي فرق العمل التي تحفظ وثائق مشاريعها ومهامها في Notion.",
+    "freePlan": "لا توجد خطة مجانية مستمرة لـ Notion AI؛ يحصل مستخدمو Free وPlus على عدد محدود من الإجابات المجانية للتجربة. ويأتي الوصول المستمر ضمن Business وEnterprise.",
+    "drawbacks": [
+     "قد يتوقف استخدام الذكاء الاصطناعي مؤقتا عند استنفاد حصص Standard أو Select.",
+     "تحتاج النماذج مرتفعة الاستهلاك إلى أرصدة Notion منذ البداية، ولا تعمل إلا بعد تفعيلها من مالك مساحة العمل."
+    ],
+    "editorNote": "أراه جديرا بالنظر خصوصا للفرق التي تعمل بالفعل في Notion؛ وقد تساعد التجربة على تحديد ما إذا كان سياق مساحة العمل يبرر الانتقال إلى خطة تشمل الذكاء الاصطناعي."
+   },
+   "fr": {
+    "overview": "Notion AI intervient dans Notion pour créer et modifier des pages et des bases de données, rechercher des informations internes et résumer des réunions. Il peut aussi consulter des applications connectées comme Slack et Google Drive.",
+    "uses": [
+     "Retrouver des informations de projet dans Notion et les applications connectées.",
+     "Résumer des transcriptions de réunions.",
+     "Créer une base de tâches et aider à rédiger ses formules."
+    ],
+    "audience": "Il vise surtout les équipes qui conservent leurs documents de projet et leurs tâches dans Notion.",
+    "freePlan": "Notion AI ne propose pas de formule gratuite permanente : les utilisateurs Free et Plus disposent d’un nombre limité de réponses offertes pour l’essayer. L’accès durable est inclus dans Business et Enterprise.",
+    "drawbacks": [
+     "L’usage de l’IA peut être suspendu lorsque les quotas Standard ou Select sont épuisés.",
+     "Les modèles à forte consommation nécessitent des crédits Notion dès le départ et doivent être activés par un propriétaire de l’espace."
+    ],
+    "editorNote": "À envisager surtout si l’équipe travaille déjà dans Notion ; l’essai peut aider à déterminer si le contexte interne justifie une formule incluant l’IA."
+   }
+  }
+ },
+ "perplexity": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Search interface",
+    "url": "https://www.perplexity.ai"
+   },
+   {
+    "label": "Pricing",
+    "url": "https://www.perplexity.ai/hub/pricing"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Perplexity answers search questions with citations to sources. Paid plans add deeper research, model selection, and tools for creating documents and apps.",
+    "uses": [
+     "Look up a factual question and follow the cited sources.",
+     "Research a topic in depth with a paid plan.",
+     "Create a document from research using a paid plan."
+    ],
+    "audience": "It serves people looking for sourced answers, with paid options for more involved research and document work.",
+    "freePlan": "Free provides search with citations and access to basic AI models for limited daily use. Paid plans expand research and model access.",
+    "drawbacks": [
+     "Free is positioned for simple questions and limited daily use.",
+     "Model selection and deeper research are listed as paid-plan features."
+    ],
+    "editorNote": "A sensible first stop for finding sources; we would use the citations as a route to the original material rather than as the end of the research."
+   },
+   "ar": {
+    "overview": "يجيب Perplexity عن أسئلة البحث مع إيراد استشهادات بالمصادر. وتضيف الخطط المدفوعة بحثا أعمق واختيار النماذج وأدوات لإنشاء المستندات والتطبيقات.",
+    "uses": [
+     "البحث عن إجابة لسؤال واقعي ثم مراجعة المصادر المشار إليها.",
+     "دراسة موضوع بعمق باستخدام خطة مدفوعة.",
+     "إنشاء مستند انطلاقا من البحث ضمن خطة مدفوعة."
+    ],
+    "audience": "يخدم من يبحثون عن إجابات موثقة بالمصادر، مع خيارات مدفوعة للأبحاث الأكثر تفصيلا والعمل على المستندات.",
+    "freePlan": "تتيح Free البحث مع الاستشهادات والوصول إلى نماذج أساسية ضمن استخدام يومي محدود. وتوسع الخطط المدفوعة إمكانات البحث والوصول إلى النماذج.",
+    "drawbacks": [
+     "الخطة المجانية موجهة للأسئلة البسيطة والاستخدام اليومي المحدود.",
+     "اختيار النماذج والبحث الأعمق مدرجان ضمن الميزات المدفوعة."
+    ],
+    "editorNote": "قد يكون بداية مناسبة للعثور على المصادر؛ وأفضل التعامل مع الاستشهادات بوصفها طريقا إلى المادة الأصلية لا نهاية للبحث."
+   },
+   "fr": {
+    "overview": "Perplexity répond aux questions de recherche en citant ses sources. Les formules payantes ajoutent des recherches plus approfondies, le choix des modèles et des outils de création de documents et d’applications.",
+    "uses": [
+     "Chercher une réponse factuelle puis consulter les sources citées.",
+     "Approfondir un sujet avec une formule payante.",
+     "Créer un document à partir de recherches avec une formule payante."
+    ],
+    "audience": "Il s’adresse aux personnes recherchant des réponses sourcées, avec des options payantes pour des recherches et des travaux documentaires plus poussés.",
+    "freePlan": "Free propose la recherche avec citations et des modèles d’IA de base, pour un usage quotidien limité. Les formules payantes élargissent la recherche et l’accès aux modèles.",
+    "drawbacks": [
+     "La formule gratuite est présentée comme adaptée aux questions simples et à un usage quotidien limité.",
+     "Le choix des modèles et les recherches plus approfondies figurent parmi les fonctions payantes."
+    ],
+    "editorNote": "Un premier point de repère raisonnable pour trouver des sources ; je considérerais les citations comme un chemin vers les documents originaux, plutôt que comme l’aboutissement de la recherche."
+   }
+  }
+ },
+ "otter-ai": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://otter.ai"
+   },
+   {
+    "label": "Pricing",
+    "url": "https://otter.ai/pricing"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Otter transcribes conversations live, identifies speakers, and produces meeting summaries with decisions and action items. Its AI Chat can answer questions within and across meetings, with support for Zoom, Microsoft Teams, and Google Meet.",
+    "uses": [
+     "Record a project meeting and review its action items.",
+     "Search across past meetings through AI Chat.",
+     "Transcribe an imported audio or video recording."
+    ],
+    "audience": "Meeting-heavy teams and individuals who need searchable records of conversations are its intended users.",
+    "freePlan": "Basic includes 300 transcription minutes per month and three audio or video file imports over the lifetime of the account. Paid plans provide higher allowances.",
+    "drawbacks": [
+     "Basic’s three file imports are a lifetime allowance, not a monthly quota.",
+     "The Basic transcription allowance is capped at 300 minutes per month."
+    ],
+    "editorNote": "A practical candidate for occasional meeting capture; check the import allowance carefully if your work mainly involves existing recordings."
+   },
+   "ar": {
+    "overview": "ينسخ Otter المحادثات مباشرة إلى نص، ويميز المتحدثين، وينشئ ملخصات للاجتماعات تتضمن القرارات والمهام المطلوبة. وتتيح AI Chat طرح أسئلة ضمن الاجتماعات وعبر عدة اجتماعات، مع دعم Zoom وMicrosoft Teams وGoogle Meet.",
+    "uses": [
+     "تسجيل اجتماع مشروع ومراجعة المهام الناتجة عنه.",
+     "البحث في الاجتماعات السابقة عبر AI Chat.",
+     "تفريغ تسجيل صوتي أو مرئي مستورد إلى نص."
+    ],
+    "audience": "يستهدف الفرق كثيرة الاجتماعات والأفراد الذين يحتاجون إلى سجلات محادثات قابلة للبحث.",
+    "freePlan": "تشمل Basic نسخ 300 دقيقة شهريا واستيراد ثلاثة ملفات صوتية أو مرئية طوال عمر الحساب. وتوفر الخطط المدفوعة حصصا أكبر.",
+    "drawbacks": [
+     "السماح باستيراد ثلاثة ملفات في Basic هو حد طوال عمر الحساب، وليس حصة شهرية.",
+     "حصة النسخ في Basic محدودة بـ300 دقيقة شهريا."
+    ],
+    "editorNote": "قد يكون خيارا عمليا لتوثيق الاجتماعات من حين لآخر؛ لكن راجع حد الاستيراد بعناية إذا كان عملك يعتمد أساسا على تسجيلات موجودة."
+   },
+   "fr": {
+    "overview": "Otter transcrit les conversations en direct, identifie les intervenants et produit des résumés de réunions avec décisions et actions à suivre. Son AI Chat répond aux questions sur une ou plusieurs réunions, avec une prise en charge de Zoom, Microsoft Teams et Google Meet.",
+    "uses": [
+     "Enregistrer une réunion de projet et revoir les actions à suivre.",
+     "Interroger les réunions précédentes avec AI Chat.",
+     "Transcrire un enregistrement audio ou vidéo importé."
+    ],
+    "audience": "Il vise les équipes ayant de nombreuses réunions et les personnes souhaitant conserver des échanges consultables par recherche.",
+    "freePlan": "Basic comprend 300 minutes de transcription par mois et trois imports de fichiers audio ou vidéo sur toute la durée de vie du compte. Les formules payantes offrent des quotas supérieurs.",
+    "drawbacks": [
+     "Les trois imports de Basic constituent une limite à vie, pas un quota mensuel.",
+     "La transcription de Basic est plafonnée à 300 minutes par mois."
+    ],
+    "editorNote": "Un candidat pratique pour consigner des réunions occasionnelles ; vérifiez bien le quota d’import si vous travaillez surtout sur des enregistrements existants."
+   }
+  }
+ },
+ "gamma": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://gamma.app"
+   },
+   {
+    "label": "Pricing",
+    "url": "https://gamma.app/pricing"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Gamma creates presentations, documents, websites, and social visuals with AI assistance. Users can develop an outline through conversation, edit the result, and import or export presentation files.",
+    "uses": [
+     "Draft a presentation from a brief and refine its outline.",
+     "Create a visual one-page document.",
+     "Build and publish a website from a prompt."
+    ],
+    "audience": "People producing slide decks, visual documents, or websites are its audience.",
+    "freePlan": "Free includes 400 credits at signup and up to 10 slides per prompt, with PDF and PowerPoint import. It also supports export to PDF, PowerPoint, PNG, and Google Slides.",
+    "drawbacks": [
+     "Removing Gamma branding requires Plus or higher.",
+     "Free limits generation to 10 slides per prompt."
+    ],
+    "editorNote": "Worth considering for a first visual draft across several formats; check the slide cap and branding requirements before committing to the free plan."
+   },
+   "ar": {
+    "overview": "ينشئ Gamma عروضا تقديمية ومستندات ومواقع إلكترونية وتصاميم للشبكات الاجتماعية بمساعدة الذكاء الاصطناعي. ويمكن تطوير مخطط المحتوى عبر المحادثة، وتعديل النتيجة، واستيراد ملفات العروض وتصديرها.",
+    "uses": [
+     "إعداد مسودة عرض من وصف موجز وتنقيح مخططه.",
+     "إنشاء مستند مرئي من صفحة واحدة.",
+     "بناء موقع ونشره انطلاقا من طلب نصي."
+    ],
+    "audience": "يستهدف من يعدون العروض التقديمية أو المستندات المرئية أو المواقع الإلكترونية.",
+    "freePlan": "تشمل Free رصيدا قدره 400 عند التسجيل وإنشاء ما يصل إلى 10 شرائح لكل طلب، مع استيراد PDF وPowerPoint. وتدعم أيضا التصدير إلى PDF وPowerPoint وPNG وGoogle Slides.",
+    "drawbacks": [
+     "تتطلب إزالة علامة Gamma خطة Plus أو أعلى.",
+     "تحد Free التوليد بعشر شرائح لكل طلب."
+    ],
+    "editorNote": "يستحق النظر لإعداد مسودة مرئية أولى بعدة صيغ؛ ويستحسن التحقق من حد الشرائح ومتطلبات العلامة قبل الاعتماد على الخطة المجانية."
+   },
+   "fr": {
+    "overview": "Gamma crée des présentations, des documents, des sites web et des visuels pour les réseaux sociaux avec l’aide de l’IA. Il permet de construire un plan par la conversation, de modifier le résultat et d’importer ou d’exporter des fichiers de présentation.",
+    "uses": [
+     "Ébaucher une présentation à partir d’un brief et en affiner le plan.",
+     "Créer un document visuel d’une page.",
+     "Créer et publier un site web à partir d’une consigne."
+    ],
+    "audience": "Il s’adresse aux personnes qui produisent des diaporamas, des documents visuels ou des sites web.",
+    "freePlan": "Free comprend 400 crédits à l’inscription et jusqu’à 10 diapositives par demande, avec import PDF et PowerPoint. L’export vers PDF, PowerPoint, PNG et Google Slides est également proposé.",
+    "drawbacks": [
+     "La suppression de la marque Gamma nécessite Plus ou une formule supérieure.",
+     "Free limite la génération à 10 diapositives par demande."
+    ],
+    "editorNote": "À envisager pour une première ébauche visuelle déclinée en plusieurs formats ; vérifiez le plafond de diapositives et les contraintes de marque avant de retenir la formule gratuite."
+   }
+  }
+ },
+ "microsoft-copilot": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://www.microsoft.com/en-us/copilot"
+   },
+   {
+    "label": "Individual plans",
+    "url": "https://www.microsoft.com/en-us/copilot/pricing/individuals"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Microsoft Copilot is an AI assistant for asking questions, brainstorming, gathering information, and creating content. With eligible Microsoft 365 subscriptions, it also works inside Word, Excel, PowerPoint, and Outlook to draft documents, analyze data, create presentations, and summarize email.",
+    "uses": [
+     "Brainstorm an outline for a document.",
+     "Analyze spreadsheet data with Copilot in Excel on an eligible plan.",
+     "Summarize email in Outlook on an eligible plan."
+    ],
+    "audience": "Individuals creating content and people working in Microsoft 365 are its stated users. Access to in-app assistance depends on the subscription.",
+    "freePlan": "A limited free version is available, subject to capacity and usage limits. At a limit, users can upgrade or return later.",
+    "drawbacks": [
+     "Features and usage allowances vary by plan and region.",
+     "Microsoft 365 Family does not share in-app Copilot benefits with other family members; these are for the subscription owner."
+    ],
+    "editorNote": "A sensible first stop if your work already lives in Microsoft 365, but check which AI benefits your own account receives."
+   },
+   "ar": {
+    "overview": "Microsoft Copilot مساعد ذكاء اصطناعي للإجابة عن الأسئلة وتوليد الأفكار وجمع المعلومات وإنشاء المحتوى. ومع اشتراكات Microsoft 365 المؤهلة، يعمل أيضاً داخل Word وExcel وPowerPoint وOutlook لصياغة المستندات وتحليل البيانات وإعداد العروض وتلخيص البريد.",
+    "uses": [
+     "اقتراح مخطط أولي لمستند.",
+     "تحليل بيانات جداول Excel ضمن اشتراك مؤهل.",
+     "تلخيص البريد في Outlook ضمن اشتراك مؤهل."
+    ],
+    "audience": "يستهدف الأفراد الذين ينشئون المحتوى ومستخدمي Microsoft 365. ويتوقف توفر المساعدة داخل التطبيقات على الاشتراك.",
+    "freePlan": "تتوفر نسخة مجانية محدودة تخضع للطاقة الاستيعابية وحدود الاستخدام. وعند بلوغ الحد، يمكن الترقية أو العودة لاحقاً.",
+    "drawbacks": [
+     "تختلف الميزات وحصص الاستخدام باختلاف الخطة والمنطقة.",
+     "لا يتيح Microsoft 365 Family مشاركة مزايا Copilot داخل التطبيقات مع أفراد العائلة الآخرين؛ فهي لصاحب الاشتراك."
+    ],
+    "editorNote": "قد يكون نقطة بداية مناسبة إذا كان عملك يعتمد أصلاً على Microsoft 365، لكن يُستحسن التأكد من مزايا الذكاء الاصطناعي المتاحة لحسابك تحديداً."
+   },
+   "fr": {
+    "overview": "Microsoft Copilot est un assistant IA pour poser des questions, chercher des idées, rassembler des informations et créer du contenu. Avec un abonnement Microsoft 365 éligible, il intervient aussi dans Word, Excel, PowerPoint et Outlook pour rédiger des documents, analyser des données, créer des présentations et résumer des e-mails.",
+    "uses": [
+     "Trouver des idées de plan pour un document.",
+     "Analyser un tableau dans Excel avec un abonnement éligible.",
+     "Résumer des e-mails dans Outlook avec un abonnement éligible."
+    ],
+    "audience": "Il s’adresse aux particuliers qui créent du contenu et aux utilisateurs de Microsoft 365. L’assistance intégrée aux applications dépend de l’abonnement.",
+    "freePlan": "Une version gratuite limitée existe, sous réserve de capacité et de plafonds d’utilisation. Une fois un plafond atteint, il faut passer à une offre payante ou revenir plus tard.",
+    "drawbacks": [
+     "Les fonctions et quotas varient selon le forfait et la région.",
+     "Microsoft 365 Family réserve les avantages Copilot intégrés aux applications au titulaire de l’abonnement, sans partage avec les autres membres."
+    ],
+    "editorNote": "Un point de départ raisonnable si vous travaillez déjà dans Microsoft 365, à condition de vérifier les avantages IA réellement associés à votre compte."
+   }
+  }
+ },
+ "github-copilot": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://github.com/features/copilot"
+   },
+   {
+    "label": "Plans",
+    "url": "https://github.com/features/copilot/plans"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "GitHub Copilot provides AI code completion, chat, and agent-based coding assistance across supported editors and GitHub workflows. Depending on the plan, it can also review pull requests and carry out coding tasks in the cloud.",
+    "uses": [
+     "Complete code while editing in a supported IDE.",
+     "Use agent mode to implement a coding task.",
+     "Review a pull request with a plan that includes code review."
+    ],
+    "audience": "It serves developers using supported editors and teams working with GitHub pull requests.",
+    "freePlan": "Copilot Free includes 2,000 code completions per month and limited chat and agent usage. No credit card is required.",
+    "drawbacks": [
+     "The free tier caps completions and chat/agent usage.",
+     "Agent mode, code review, and cloud coding consume GitHub AI Credits."
+    ],
+    "editorNote": "Worth considering if you want assistance within an existing editor and GitHub workflow; distinguish completion allowances from agent usage before choosing a plan."
+   },
+   "ar": {
+    "overview": "يوفر GitHub Copilot إكمال الشيفرة والمحادثة والمساعدة البرمجية عبر وكلاء ذكاء اصطناعي داخل المحررات المدعومة ومسارات العمل على GitHub. وبحسب الخطة، يمكنه أيضاً مراجعة طلبات السحب وتنفيذ مهام برمجية في السحابة.",
+    "uses": [
+     "إكمال الشيفرة أثناء العمل في بيئة تطوير مدعومة.",
+     "استخدام وضع الوكيل لتنفيذ مهمة برمجية.",
+     "مراجعة طلب سحب ضمن خطة تتضمن مراجعة الشيفرة."
+    ],
+    "audience": "يخدم المطورين الذين يستخدمون المحررات المدعومة والفرق التي تعمل بطلبات السحب على GitHub.",
+    "freePlan": "تتضمن Copilot Free ألفَي إكمال للشيفرة شهرياً مع استخدام محدود للمحادثة والوكلاء. ولا تتطلب بطاقة ائتمان.",
+    "drawbacks": [
+     "تفرض الخطة المجانية حدوداً على الإكمال والمحادثة واستخدام الوكلاء.",
+     "يستهلك وضع الوكيل ومراجعة الشيفرة والبرمجة السحابية أرصدة GitHub AI Credits."
+    ],
+    "editorNote": "قد يستحق النظر إذا أردت المساعدة داخل محررك ومسار عملك الحالي على GitHub؛ ومن الأفضل التمييز بين حصص الإكمال واستخدام الوكلاء قبل اختيار الخطة."
+   },
+   "fr": {
+    "overview": "GitHub Copilot propose la complétion de code, le dialogue et une assistance par agents dans les éditeurs compatibles et les workflows GitHub. Selon le forfait, il peut aussi examiner des pull requests et effectuer des tâches de programmation dans le cloud.",
+    "uses": [
+     "Compléter du code dans un IDE compatible.",
+     "Confier une tâche de programmation au mode agent.",
+     "Faire examiner une pull request avec un forfait incluant la revue de code."
+    ],
+    "audience": "Il s’adresse aux développeurs utilisant des éditeurs compatibles et aux équipes travaillant avec les pull requests GitHub.",
+    "freePlan": "Copilot Free comprend 2 000 complétions par mois et un usage limité du dialogue et des agents. Aucune carte bancaire n’est nécessaire.",
+    "drawbacks": [
+     "L’offre gratuite plafonne les complétions ainsi que le dialogue et les agents.",
+     "Le mode agent, la revue de code et le travail dans le cloud consomment des GitHub AI Credits."
+    ],
+    "editorNote": "À envisager pour obtenir de l’aide dans son éditeur et son workflow GitHub existants ; mieux vaut distinguer les quotas de complétion de ceux des agents avant de choisir."
+   }
+  }
+ },
+ "cursor": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://cursor.com"
+   },
+   {
+    "label": "Pricing documentation",
+    "url": "https://cursor.com/help/account-and-billing/pricing"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Cursor is a coding agent with desktop-editor and terminal interfaces. Its product page describes cloud agents that build, test, and demonstrate features for review, alongside GitHub pull-request review.",
+    "uses": [
+     "Delegate the implementation of a feature to a cloud agent.",
+     "Have an agent test and demonstrate a proposed change.",
+     "Review a GitHub pull request."
+    ],
+    "audience": "It is aimed at developers delegating implementation and review tasks to coding agents.",
+    "freePlan": "A current Cursor-specific free tier could not be verified: the supplied billing page describes Grok Build and legacy Cursor plans. Those allowances should not be assumed to describe a new standalone Cursor subscription.",
+    "drawbacks": [
+     "The supplied billing page treats previous Cursor plans as legacy plans unavailable to new customers."
+    ],
+    "editorNote": "The agent workflow may appeal to developers who want to delegate implementation, but we would clarify the current product and subscription terms before committing."
+   },
+   "ar": {
+    "overview": "Cursor وكيل للبرمجة بواجهات تشمل محرر سطح المكتب والطرفية. وتصف صفحة المنتج وكلاء سحابيين يبنون الميزات ويختبرونها ويعرضونها للمراجعة، إلى جانب مراجعة طلبات السحب على GitHub.",
+    "uses": [
+     "تفويض تنفيذ ميزة إلى وكيل سحابي.",
+     "تكليف وكيل باختبار تعديل مقترح وعرضه.",
+     "مراجعة طلب سحب على GitHub."
+    ],
+    "audience": "يستهدف المطورين الذين يفوضون مهام التنفيذ والمراجعة إلى وكلاء برمجيين.",
+    "freePlan": "تعذر التحقق من خطة مجانية حالية خاصة بـ Cursor؛ فصفحة الفوترة المقدمة تصف Grok Build وخطط Cursor القديمة. ولا ينبغي اعتبار حصصها شروطاً لاشتراك Cursor مستقل جديد.",
+    "drawbacks": [
+     "تصنّف صفحة الفوترة المقدمة خطط Cursor السابقة كخطط قديمة غير متاحة للعملاء الجدد."
+    ],
+    "editorNote": "قد يناسب أسلوب العمل بالوكلاء المطورين الراغبين في تفويض التنفيذ، لكنني أفضل توضيح وضع المنتج وشروط الاشتراك الحالية قبل الالتزام."
+   },
+   "fr": {
+    "overview": "Cursor est un agent de programmation accessible dans un éditeur de bureau et dans le terminal. Sa page produit décrit des agents cloud capables de réaliser, tester et présenter des fonctionnalités à valider, ainsi que la revue de pull requests GitHub.",
+    "uses": [
+     "Déléguer la réalisation d’une fonctionnalité à un agent cloud.",
+     "Faire tester et présenter une modification par un agent.",
+     "Examiner une pull request GitHub."
+    ],
+    "audience": "Il vise les développeurs qui délèguent des tâches de réalisation et de revue à des agents de programmation.",
+    "freePlan": "Impossible de vérifier une offre gratuite actuelle propre à Cursor : la page de facturation fournie décrit Grok Build et d’anciens forfaits Cursor. Leurs quotas ne doivent pas être assimilés à ceux d’un nouvel abonnement Cursor autonome.",
+    "drawbacks": [
+     "La page de facturation fournie classe les anciens forfaits Cursor comme des offres historiques fermées aux nouveaux clients."
+    ],
+    "editorNote": "Le fonctionnement par agents peut intéresser les développeurs souhaitant déléguer la réalisation, mais je clarifierais le produit et les conditions d’abonnement actuels avant de m’engager."
+   }
+  }
+ },
+ "replit": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://replit.com"
+   },
+   {
+    "label": "Pricing",
+    "url": "https://replit.com/pricing"
+   },
+   {
+    "label": "Starter availability",
+    "url": "https://docs.replit.com/billing/plans/starter-plan"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Replit turns natural-language instructions into apps and provides publishing alongside built-in authentication, databases, hosting, and monitoring. Its visual canvas lets users explore and adjust designs before applying them to an app.",
+    "uses": [
+     "Prototype an app from a written description.",
+     "Adjust an app design visually on the canvas.",
+     "Publish an app using integrated hosting and database services."
+    ],
+    "audience": "It targets people building apps from ideas, including users without coding knowledge, as well as professional builders.",
+    "freePlan": "Ongoing free access for new accounts could not be confirmed: the homepage promotes Free Mode, while Starter documentation says Starter is closed to new builders. That documentation offers eligible new users a three-day Core trial.",
+    "drawbacks": [
+     "Replit warns that its AI agent can make mistakes.",
+     "For existing Starter users, the free published app link goes down after 30 days."
+    ],
+    "editorNote": "The combined building and hosting setup looks worth considering for prototypes, but we would verify new-account access terms rather than rely on the Free Mode label."
+   },
+   "ar": {
+    "overview": "يحوّل Replit التعليمات باللغة الطبيعية إلى تطبيقات، ويوفر النشر مع خدمات مدمجة للمصادقة وقواعد البيانات والاستضافة والمراقبة. وتتيح لوحته البصرية استكشاف التصاميم وتعديلها قبل تطبيقها على التطبيق.",
+    "uses": [
+     "إنشاء نموذج أولي لتطبيق انطلاقاً من وصف مكتوب.",
+     "تعديل تصميم التطبيق بصرياً على اللوحة.",
+     "نشر تطبيق باستخدام خدمات الاستضافة وقواعد البيانات المدمجة."
+    ],
+    "audience": "يستهدف من يحولون أفكارهم إلى تطبيقات، بمن فيهم غير الملمين بالبرمجة، وكذلك المطورين المحترفين.",
+    "freePlan": "تعذر تأكيد وجود استخدام مجاني مستمر للحسابات الجديدة؛ فالصفحة الرئيسية تروّج لـ Free Mode، بينما تنص وثائق Starter على إغلاق الخطة أمام المستخدمين الجدد. وتعرض هذه الوثائق تجربة Core لمدة ثلاثة أيام للمستخدمين الجدد المؤهلين.",
+    "drawbacks": [
+     "يحذر Replit من أن وكيله البرمجي قد يرتكب أخطاء.",
+     "بالنسبة لمستخدمي Starter الحاليين، يتوقف رابط التطبيق المنشور مجاناً بعد 30 يوماً."
+    ],
+    "editorNote": "قد يستحق الجمع بين البناء والاستضافة النظر عند إعداد نماذج أولية، لكنني أفضل التحقق من شروط الحسابات الجديدة بدلاً من الاعتماد على تسمية Free Mode."
+   },
+   "fr": {
+    "overview": "Replit transforme des instructions en langage naturel en applications et associe la publication à des services intégrés d’authentification, de base de données, d’hébergement et de suivi. Son canevas visuel permet d’explorer et de modifier des maquettes avant de les appliquer à une application.",
+    "uses": [
+     "Créer un prototype d’application à partir d’une description.",
+     "Modifier visuellement le design d’une application sur le canevas.",
+     "Publier une application avec les services intégrés d’hébergement et de base de données."
+    ],
+    "audience": "Il vise les personnes qui transforment leurs idées en applications, y compris sans connaissances en programmation, ainsi que les professionnels.",
+    "freePlan": "L’accès gratuit durable des nouveaux comptes reste incertain : la page d’accueil met en avant Free Mode, tandis que la documentation ferme Starter aux nouveaux utilisateurs. Celle-ci propose aux nouveaux utilisateurs éligibles un essai Core de trois jours.",
+    "drawbacks": [
+     "Replit prévient que son agent IA peut commettre des erreurs.",
+     "Pour les utilisateurs Starter existants, le lien de l’application publiée gratuitement cesse de fonctionner après 30 jours."
+    ],
+    "editorNote": "Le regroupement de la création et de l’hébergement mérite d’être envisagé pour des prototypes, mais je vérifierais les conditions des nouveaux comptes plutôt que de me fier au nom Free Mode."
+   }
+  }
+ },
+ "lovable": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Product",
+    "url": "https://lovable.dev"
+   },
+   {
+    "label": "Pricing and usage FAQ",
+    "url": "https://lovable.dev/pricing"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Lovable builds websites and web apps through a chat interface, without requiring technical knowledge. The platform also handles hosting, SSL, and backend infrastructure.",
+    "uses": [
+     "Create a landing page from a chat prompt.",
+     "Build an internal web tool.",
+     "Add sign-up and login to a web app through a prompt."
+    ],
+    "audience": "It is intended for people building websites and web apps, including nontechnical creators and teams sharing a workspace.",
+    "freePlan": "The Free plan provides five build credits per day, capped at 30 per month, plus separate monthly grants for Cloud and other services. A credit card is not required.",
+    "drawbacks": [
+     "Custom domains and removal of the Lovable badge require a paid plan.",
+     "Build-credit consumption in Default Mode varies with task complexity; unused daily build grants do not roll over."
+    ],
+    "editorNote": "A reasonable starting point for a web prototype if you prefer describing changes in chat; budget for iteration rather than assuming every prompt consumes the same credits."
+   },
+   "ar": {
+    "overview": "ينشئ Lovable المواقع وتطبيقات الويب عبر المحادثة دون اشتراط معرفة تقنية. وتتولى المنصة أيضاً الاستضافة وSSL والبنية التحتية للخدمات الخلفية.",
+    "uses": [
+     "إنشاء صفحة تعريفية انطلاقاً من طلب في المحادثة.",
+     "بناء أداة ويب للاستخدام الداخلي.",
+     "إضافة التسجيل وتسجيل الدخول إلى تطبيق ويب عبر طلب نصي."
+    ],
+    "audience": "يستهدف من ينشئون المواقع وتطبيقات الويب، بمن فيهم غير التقنيين والفرق التي تتشارك مساحة عمل.",
+    "freePlan": "تمنح الخطة المجانية خمسة أرصدة للبناء يومياً، بحد أقصى 30 شهرياً، إلى جانب حصص شهرية منفصلة لـ Cloud وخدمات أخرى. ولا تتطلب بطاقة ائتمان.",
+    "drawbacks": [
+     "تتطلب النطاقات المخصصة وإزالة شارة Lovable خطة مدفوعة.",
+     "يختلف استهلاك أرصدة البناء في Default Mode بحسب تعقيد المهمة، ولا تُرحّل الحصص اليومية غير المستخدمة."
+    ],
+    "editorNote": "قد يكون بداية مناسبة لنموذج ويب أولي إذا كنت تفضل وصف التعديلات في المحادثة؛ ومن الأفضل تخصيص رصيد للتعديلات المتكررة بدلاً من افتراض تكلفة موحدة لكل طلب."
+   },
+   "fr": {
+    "overview": "Lovable crée des sites et des applications web par le dialogue, sans exiger de connaissances techniques. La plateforme prend aussi en charge l’hébergement, SSL et l’infrastructure backend.",
+    "uses": [
+     "Créer une page de présentation à partir d’une consigne.",
+     "Construire un outil web interne.",
+     "Ajouter l’inscription et la connexion à une application par une demande dans le chat."
+    ],
+    "audience": "Il s’adresse aux créateurs de sites et d’applications web, notamment aux non-techniciens et aux équipes partageant un espace de travail.",
+    "freePlan": "Le forfait Free accorde cinq crédits de construction par jour, dans la limite de 30 par mois, ainsi que des dotations mensuelles distinctes pour Cloud et d’autres services. Aucune carte bancaire n’est nécessaire.",
+    "drawbacks": [
+     "Les domaines personnalisés et la suppression du badge Lovable nécessitent un forfait payant.",
+     "En Default Mode, la consommation de crédits de construction dépend de la complexité ; les dotations quotidiennes inutilisées ne sont pas reportées."
+    ],
+    "editorNote": "Un point de départ raisonnable pour un prototype web si vous préférez décrire les modifications dans un chat ; prévoyez les itérations plutôt qu’un coût identique pour chaque consigne."
+   }
+  }
+ },
+ "tabnine": {
+  "verified": "2026-12-14",
+  "sources": [
+   {
+    "label": "Documentation overview",
+    "url": "https://docs.tabnine.com/main"
+   },
+   {
+    "label": "Enterprise deployment",
+    "url": "https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans/enterprise-private-installation"
+   },
+   {
+    "label": "Subscription plans",
+    "url": "https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans"
+   }
+  ],
+  "text": {
+   "en": {
+    "overview": "Tabnine is an organization-aware AI coding agent that connects to repositories and development systems for code assistance and automated workflows. Its documentation describes agent access through a CLI or IDE, codebase questions through Chat, and private Enterprise deployment on-premises or in a VPC.",
+    "uses": [
+     "Ask Chat questions about an organizational codebase.",
+     "Delegate coding tasks through the CLI or IDE agent.",
+     "Get contextual code suggestions for repetitive coding tasks."
+    ],
+    "audience": "It targets software engineering teams seeking organization-specific assistance and private deployment under their own infrastructure controls.",
+    "freePlan": "A current free plan or trial could not be verified from the official pages reviewed. The supplied subscription page only links to Enterprise private installation.",
+    "drawbacks": [
+     "Private Enterprise installation requires deploying and hosting a server in a data center or supported cloud.",
+     "Self-hosted deployment must meet the documented system requirements."
+    ],
+    "editorNote": "Worth investigating if private deployment is a priority, but we would confirm current availability, licensing, and infrastructure requirements before putting it on a shortlist."
+   },
+   "ar": {
+    "overview": "Tabnine وكيل برمجي بالذكاء الاصطناعي يراعي سياق المؤسسة ويتصل بمستودعاتها وأنظمة التطوير لتقديم المساعدة في الشيفرة وأتمتة مسارات العمل. وتصف وثائقه استخدام الوكيل عبر CLI أو بيئة التطوير، وطرح أسئلة عن قاعدة الشيفرة عبر Chat، ونشر Enterprise بصورة خاصة داخل المؤسسة أو في VPC.",
+    "uses": [
+     "طرح أسئلة عبر Chat عن قاعدة شيفرة المؤسسة.",
+     "تفويض مهام برمجية إلى الوكيل عبر CLI أو بيئة التطوير.",
+     "الحصول على اقتراحات شيفرة سياقية للمهام المتكررة."
+    ],
+    "audience": "يستهدف فرق هندسة البرمجيات التي تريد مساعدة تراعي سياق المؤسسة ونشراً خاصاً يخضع لضوابط بنيتها التحتية.",
+    "freePlan": "تعذر التحقق من خطة مجانية أو تجربة حالية من الصفحات الرسمية التي تمت مراجعتها. ولا تتضمن صفحة الاشتراكات المقدمة سوى رابط لتثبيت Enterprise الخاص.",
+    "drawbacks": [
+     "يتطلب تثبيت Enterprise الخاص نشر خادم واستضافته في مركز بيانات أو لدى مزود سحابي مدعوم.",
+     "يجب أن يستوفي النشر المستضاف ذاتياً متطلبات النظام الموضحة في الوثائق."
+    ],
+    "editorNote": "قد يستحق البحث إذا كان النشر الخاص أولوية، لكنني أفضل تأكيد التوفر الحالي والترخيص ومتطلبات البنية التحتية قبل إدراجه ضمن الخيارات النهائية."
+   },
+   "fr": {
+    "overview": "Tabnine est un agent de programmation IA qui tient compte du contexte de l’organisation et se connecte à ses dépôts et systèmes de développement pour assister le codage et automatiser des workflows. Sa documentation décrit un agent accessible par CLI ou IDE, des questions sur le code via Chat et un déploiement Enterprise privé sur site ou dans un VPC.",
+    "uses": [
+     "Interroger Chat sur le code de l’organisation.",
+     "Déléguer des tâches de programmation à l’agent dans le CLI ou l’IDE.",
+     "Obtenir des suggestions contextuelles pour des tâches de codage répétitives."
+    ],
+    "audience": "Il vise les équipes d’ingénierie logicielle recherchant une assistance adaptée à leur organisation et un déploiement privé sous leur contrôle d’infrastructure.",
+    "freePlan": "Aucun forfait gratuit ni essai actuel n’a pu être confirmé dans les pages officielles consultées. La page d’abonnements fournie renvoie uniquement à l’installation privée Enterprise.",
+    "drawbacks": [
+     "L’installation privée Enterprise nécessite de déployer et d’héberger un serveur dans un centre de données ou un cloud compatible.",
+     "Le déploiement autohébergé doit respecter les prérequis système documentés."
+    ],
+    "editorNote": "À examiner si le déploiement privé est prioritaire, mais je confirmerais la disponibilité actuelle, la licence et les besoins d’infrastructure avant de le retenir."
+   }
+  }
+ }
+}
