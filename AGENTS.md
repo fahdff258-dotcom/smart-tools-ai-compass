@@ -49,7 +49,7 @@ Common findings:
 ## Directory structure
 - Keep the fixed curated sample catalog, category definitions, and pricing provenance in `src/lib/tools.ts` so featured and filtered cards use the same metadata.
 - Render every tool through `ToolCard` with typed pricing and best-for metadata so card details stay consistent across sections.
-- Keep suggestion delivery in `SuggestToolDialog`; its copy must explain the actual delivery method rather than claiming a submission was received.
+- Suggestions are inserted by `SuggestToolDialog` into `tool_suggestions` (anon insert only); only `has_role(admin)` can read/update/delete, reviewed at `/admin` (English, noindex). The owner email gets the admin role via a signup trigger.
 
 - Keep the three launch articles in `src/lib/articles.ts` as a fixed collection; move growing publication content to external storage to avoid unbounded server bundles.
 - Tool detail pages derive their identities and pricing provenance from the existing catalog; keep one source of truth to preserve tools and card consistency.
