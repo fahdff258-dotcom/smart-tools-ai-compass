@@ -8,3 +8,5 @@ export const X_URL = `https://x.com/${X_HANDLE}`;
 export const GA_MEASUREMENT_ID = "";
 /** Google Search Console HTML-tag verification code (the content value only). */
 export const GSC_VERIFICATION = "";
+/** Turn on only after Google AdSense approves the site; until then ad spaces render nothing. */
+export const ADS_ENABLED = false;

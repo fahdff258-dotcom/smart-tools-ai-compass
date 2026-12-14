@@ -25,12 +25,12 @@ export function ToolCard({ tool }: { tool: Tool }) {
           {d.categories[tool.category]}
         </span>
       </div>
-      <p lang="ar" dir="rtl" className="mb-4 flex-1 leading-relaxed text-muted-foreground">{tool.description}</p>
+      <p className="mb-4 flex-1 leading-relaxed text-muted-foreground">{tool.description}</p>
       <div className="mb-4 flex items-start gap-2 rounded-xl border border-primary/15 bg-primary/5 p-3 text-sm leading-relaxed">
         <Lightbulb aria-hidden="true" className="mt-1 size-4 shrink-0 text-primary" />
-        <p className="min-w-0 text-secondary-foreground"><span className="font-semibold">{d.card.bestFor}</span><span lang="ar" dir="rtl">{tool.bestFor}</span></p>
+        <p className="min-w-0 text-secondary-foreground"><span className="font-semibold">{d.card.bestFor}</span><span>{tool.bestFor}</span></p>
       </div>
-      {tool.pricingNote && <p lang="ar" dir="rtl" className="mb-4 text-xs leading-relaxed text-muted-foreground">{tool.pricingNote}</p>}
+      {tool.pricingNote && <p className="mb-4 text-xs leading-relaxed text-muted-foreground">{tool.pricingNote}</p>}
       <Link to="/$lang/tools/$slug" params={{ lang, slug: toolSlug(tool) }} className="mb-3 rounded-xl border border-border px-4 py-2.5 text-center text-sm font-semibold text-primary transition hover:border-primary">{d.card.details}</Link>
       <a
         href={tool.url}

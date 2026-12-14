@@ -1,4 +1,7 @@
 import { type CategoryId, type Tool, tools } from "./tools";
+import type { Lang } from "./i18n";
+import { advantagesI18n, categoryFeaturesI18n } from "./tools-i18n";
+import { localizeTool } from "./localized";
 const categoryFeatures: Record<CategoryId, string[]> = {
   writing: ["تطوير مسودة كتابية قابلة للمراجعة", "تجربة صياغات تناسب الجمهور والغرض"],
   image: ["استكشاف أفكار بصرية انطلاقاً من وصف", "تجربة أساليب وتركيبات للصورة"],
@@ -17,4 +20,8 @@ const advantages: Record<CategoryId, string[]> = {
 };
 export function toolSlug(tool: Tool): string { return tool.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
 export function findTool(slug: string): Tool | undefined { return tools.find(tool => toolSlug(tool) === slug); }
-export function toolDetails(tool: Tool) { return { features: [tool.description, ...categoryFeatures[tool.category]], advantages: advantages[tool.category] }; }
+export function toolDetails(tool: Tool, lang: Lang = "ar") {
+  const t = localizeTool(tool, lang);
+  if (lang === "ar") return { features: [t.description, ...categoryFeatures[tool.category]], advantages: advantages[tool.category] };
+  return { features: [t.description, ...categoryFeaturesI18n[lang][tool.category]], advantages: advantagesI18n[lang][tool.category] };
+}

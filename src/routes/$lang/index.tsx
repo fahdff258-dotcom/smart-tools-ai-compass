@@ -5,6 +5,7 @@ import { ToolCard } from "@/components/ToolCard";
 import { categories, filterTools, tools, type PricingId } from "@/lib/tools";
 import { dictionaries, isLang } from "@/lib/i18n";
 import { pageHead } from "@/lib/page-head";
+import { localizeTool } from "@/lib/localized";
 
 type DirSearch = { q?: string | undefined; cat?: string | undefined; pricing?: string | undefined; sort?: string | undefined; ar?: boolean | undefined; nosignup?: boolean | undefined };
 
@@ -30,10 +31,11 @@ function Index() {
   const { lang: raw } = Route.useParams();
   const lang = isLang(raw) ? raw : "ar";
   const d = dictionaries[lang]; const t = d.home;
-  const results = filterTools(tools, q, cat, { pricing, sort, arabic: ar, noSignup: nosignup });
+  const localTools = tools.map((tool) => localizeTool(tool, lang));
+  const results = filterTools(localTools, q, cat, { pricing, sort, arabic: ar, noSignup: nosignup });
   const extraFilters = pricing !== "" || ar || nosignup;
   const selectCls = "rounded-xl border border-border bg-card px-3 py-2 text-sm text-foreground focus:border-primary";
-  const featured = tools.filter((t) => t.featured);
+  const featured = localTools.filter((t) => t.featured);
 
   return (
     <SiteLayout>
