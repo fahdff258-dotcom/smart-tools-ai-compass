@@ -17,7 +17,10 @@ import { Route as LangIndexRouteImport } from './routes/$lang/index'
 import { Route as LangAboutRouteImport } from './routes/$lang/about'
 import { Route as LangAffiliateDisclosureRouteImport } from './routes/$lang/affiliate-disclosure'
 import { Route as LangBlogRouteImport } from './routes/$lang/blog'
+import { Route as LangCompareRouteImport } from './routes/$lang/compare'
 import { Route as LangContactRouteImport } from './routes/$lang/contact'
+import { Route as LangFinderRouteImport } from './routes/$lang/finder'
+import { Route as LangFreeToolsRouteImport } from './routes/$lang/free-tools'
 import { Route as LangPrivacyRouteImport } from './routes/$lang/privacy'
 import { Route as LangTermsRouteImport } from './routes/$lang/terms'
 import { Route as LangBlogIndexRouteImport } from './routes/$lang/blog.index'
@@ -64,9 +67,24 @@ const LangBlogRoute = LangBlogRouteImport.update({
   path: '/blog',
   getParentRoute: () => LangRouteRoute,
 } as any)
+const LangCompareRoute = LangCompareRouteImport.update({
+  id: '/compare',
+  path: '/compare',
+  getParentRoute: () => LangRouteRoute,
+} as any)
 const LangContactRoute = LangContactRouteImport.update({
   id: '/contact',
   path: '/contact',
+  getParentRoute: () => LangRouteRoute,
+} as any)
+const LangFinderRoute = LangFinderRouteImport.update({
+  id: '/finder',
+  path: '/finder',
+  getParentRoute: () => LangRouteRoute,
+} as any)
+const LangFreeToolsRoute = LangFreeToolsRouteImport.update({
+  id: '/free-tools',
+  path: '/free-tools',
   getParentRoute: () => LangRouteRoute,
 } as any)
 const LangPrivacyRoute = LangPrivacyRouteImport.update({
@@ -103,7 +121,10 @@ export interface FileRoutesByFullPath {
   '/$lang/about': typeof LangAboutRoute
   '/$lang/affiliate-disclosure': typeof LangAffiliateDisclosureRoute
   '/$lang/blog': typeof LangBlogRouteWithChildren
+  '/$lang/compare': typeof LangCompareRoute
   '/$lang/contact': typeof LangContactRoute
+  '/$lang/finder': typeof LangFinderRoute
+  '/$lang/free-tools': typeof LangFreeToolsRoute
   '/$lang/privacy': typeof LangPrivacyRoute
   '/$lang/terms': typeof LangTermsRoute
   '/$lang/': typeof LangIndexRoute
@@ -117,7 +138,10 @@ export interface FileRoutesByTo {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/$lang/about': typeof LangAboutRoute
   '/$lang/affiliate-disclosure': typeof LangAffiliateDisclosureRoute
+  '/$lang/compare': typeof LangCompareRoute
   '/$lang/contact': typeof LangContactRoute
+  '/$lang/finder': typeof LangFinderRoute
+  '/$lang/free-tools': typeof LangFreeToolsRoute
   '/$lang/privacy': typeof LangPrivacyRoute
   '/$lang/terms': typeof LangTermsRoute
   '/$lang': typeof LangIndexRoute
@@ -134,7 +158,10 @@ export interface FileRoutesById {
   '/$lang/about': typeof LangAboutRoute
   '/$lang/affiliate-disclosure': typeof LangAffiliateDisclosureRoute
   '/$lang/blog': typeof LangBlogRouteWithChildren
+  '/$lang/compare': typeof LangCompareRoute
   '/$lang/contact': typeof LangContactRoute
+  '/$lang/finder': typeof LangFinderRoute
+  '/$lang/free-tools': typeof LangFreeToolsRoute
   '/$lang/privacy': typeof LangPrivacyRoute
   '/$lang/terms': typeof LangTermsRoute
   '/$lang/': typeof LangIndexRoute
@@ -152,7 +179,10 @@ export interface FileRouteTypes {
     | '/$lang/about'
     | '/$lang/affiliate-disclosure'
     | '/$lang/blog'
+    | '/$lang/compare'
     | '/$lang/contact'
+    | '/$lang/finder'
+    | '/$lang/free-tools'
     | '/$lang/privacy'
     | '/$lang/terms'
     | '/$lang/'
@@ -166,7 +196,10 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/$lang/about'
     | '/$lang/affiliate-disclosure'
+    | '/$lang/compare'
     | '/$lang/contact'
+    | '/$lang/finder'
+    | '/$lang/free-tools'
     | '/$lang/privacy'
     | '/$lang/terms'
     | '/$lang'
@@ -182,7 +215,10 @@ export interface FileRouteTypes {
     | '/$lang/about'
     | '/$lang/affiliate-disclosure'
     | '/$lang/blog'
+    | '/$lang/compare'
     | '/$lang/contact'
+    | '/$lang/finder'
+    | '/$lang/free-tools'
     | '/$lang/privacy'
     | '/$lang/terms'
     | '/$lang/'
@@ -256,11 +292,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LangBlogRouteImport
       parentRoute: typeof LangRouteRoute
     }
+    '/$lang/compare': {
+      id: '/$lang/compare'
+      path: '/compare'
+      fullPath: '/$lang/compare'
+      preLoaderRoute: typeof LangCompareRouteImport
+      parentRoute: typeof LangRouteRoute
+    }
     '/$lang/contact': {
       id: '/$lang/contact'
       path: '/contact'
       fullPath: '/$lang/contact'
       preLoaderRoute: typeof LangContactRouteImport
+      parentRoute: typeof LangRouteRoute
+    }
+    '/$lang/finder': {
+      id: '/$lang/finder'
+      path: '/finder'
+      fullPath: '/$lang/finder'
+      preLoaderRoute: typeof LangFinderRouteImport
+      parentRoute: typeof LangRouteRoute
+    }
+    '/$lang/free-tools': {
+      id: '/$lang/free-tools'
+      path: '/free-tools'
+      fullPath: '/$lang/free-tools'
+      preLoaderRoute: typeof LangFreeToolsRouteImport
       parentRoute: typeof LangRouteRoute
     }
     '/$lang/privacy': {
@@ -319,7 +376,10 @@ interface LangRouteRouteChildren {
   LangAboutRoute: typeof LangAboutRoute
   LangAffiliateDisclosureRoute: typeof LangAffiliateDisclosureRoute
   LangBlogRoute: typeof LangBlogRouteWithChildren
+  LangCompareRoute: typeof LangCompareRoute
   LangContactRoute: typeof LangContactRoute
+  LangFinderRoute: typeof LangFinderRoute
+  LangFreeToolsRoute: typeof LangFreeToolsRoute
   LangPrivacyRoute: typeof LangPrivacyRoute
   LangTermsRoute: typeof LangTermsRoute
   LangIndexRoute: typeof LangIndexRoute
@@ -330,7 +390,10 @@ const LangRouteRouteChildren: LangRouteRouteChildren = {
   LangAboutRoute: LangAboutRoute,
   LangAffiliateDisclosureRoute: LangAffiliateDisclosureRoute,
   LangBlogRoute: LangBlogRouteWithChildren,
+  LangCompareRoute: LangCompareRoute,
   LangContactRoute: LangContactRoute,
+  LangFinderRoute: LangFinderRoute,
+  LangFreeToolsRoute: LangFreeToolsRoute,
   LangPrivacyRoute: LangPrivacyRoute,
   LangTermsRoute: LangTermsRoute,
   LangIndexRoute: LangIndexRoute,

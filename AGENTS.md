@@ -61,3 +61,5 @@ Common findings:
 - Tool profiles show `toolLastUpdated` (per-tool `lastUpdated` or `CATALOG_REVIEWED`); bump it only after rechecking official sources.
 - Every page lives under `src/routes/$lang/` (ar|en|fr); UI strings come from `src/lib/i18n.ts` dictionaries so no page mixes languages; `/` detects language server-side (saved cookie → Accept-Language → country header → English) and legacy unprefixed URLs 301 to `/ar/...`.
 - Translated tool texts live in `tools-i18n.ts`, articles in `articles-en/fr.ts`, legal text in `legal-i18n.ts`; read them through `src/lib/localized.ts` so every language shows its own text.
+- Tool logos are official site icons stored as CDN assets under `src/assets/tool-logos/<slug>.png.asset.json` (read via `tool-logos.ts`); never hotlink a logo service so visitors' IPs aren't shared.
+- Finder, comparison and free-tools pages only use catalog data; unconfirmed facts (Arabic, no sign-up) show as "not confirmed", never as "no".

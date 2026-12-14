@@ -6,6 +6,7 @@ import logoFull from "@/assets/smartai_hub_logo.png.asset.json";
 import { SuggestToolDialog } from "./SuggestToolDialog";
 import { openPrivacySettings } from "./CookieConsent";
 import { X_URL } from "@/lib/site";
+import { featureDicts } from "@/lib/i18n-features";
 import { dictionaries, isLang, LANGS, langNames, saveLang, useLang } from "@/lib/i18n";
 
 function LanguageSwitcher() {
@@ -38,8 +39,12 @@ function LanguageSwitcher() {
 export function SiteLayout({ children }: { children: ReactNode }) {
   const lang = useLang();
   const t = dictionaries[lang];
+  const f = featureDicts[lang].nav;
   const nav = [
     { to: "/$lang", label: t.nav.home },
+    { to: "/$lang/finder", label: f.finder },
+    { to: "/$lang/free-tools", label: f.free },
+    { to: "/$lang/compare", label: f.compare },
     { to: "/$lang/blog", label: t.nav.blog },
     { to: "/$lang/about", label: t.nav.about },
     { to: "/$lang/contact", label: t.nav.contact },
@@ -74,7 +79,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       <footer className="border-t border-border bg-card/40 px-4 py-10 text-sm text-muted-foreground">
         <div className="mx-auto mb-8 grid max-w-6xl gap-8 sm:grid-cols-3">
           <div><Link to="/$lang" params={{ lang }} className="mb-4 inline-block rounded-2xl bg-white/95 px-4 py-3"><img src={logoFull.url} alt="SmartAI Hub" width={1353} height={632} loading="lazy" className="h-16 w-auto object-contain" /></Link><p className="leading-loose">{t.footer.tagline}</p></div>
-          <nav aria-label={t.footer.sitePages} className="flex flex-col items-start gap-3"><h2 className="font-bold text-foreground">{t.footer.explore}</h2><Link to="/$lang" params={{ lang }}>{t.footer.directory}</Link><Link to="/$lang/blog" params={{ lang }}>{t.nav.blog}</Link><Link to="/$lang/about" params={{ lang }}>{t.nav.about}</Link><Link to="/$lang/contact" params={{ lang }}>{t.nav.contact}</Link></nav>
+          <nav aria-label={t.footer.sitePages} className="flex flex-col items-start gap-3"><h2 className="font-bold text-foreground">{t.footer.explore}</h2><Link to="/$lang" params={{ lang }}>{t.footer.directory}</Link><Link to="/$lang/finder" params={{ lang }}>{f.finder}</Link><Link to="/$lang/free-tools" params={{ lang }}>{f.free}</Link><Link to="/$lang/compare" params={{ lang }}>{f.compare}</Link><Link to="/$lang/blog" params={{ lang }}>{t.nav.blog}</Link><Link to="/$lang/about" params={{ lang }}>{t.nav.about}</Link><Link to="/$lang/contact" params={{ lang }}>{t.nav.contact}</Link></nav>
           <nav aria-label={t.footer.legal} className="flex flex-col items-start gap-3"><h2 className="font-bold text-foreground">{t.footer.legal}</h2><Link to="/$lang/privacy" params={{ lang }}>{t.footer.privacy}</Link><Link to="/$lang/terms" params={{ lang }}>{t.footer.terms}</Link><Link to="/$lang/affiliate-disclosure" params={{ lang }}>{t.footer.affiliate}</Link><button onClick={openPrivacySettings} className="text-start underline underline-offset-4">{t.footer.privacySettings}</button></nav>
         </div>
         <div className="text-center">
