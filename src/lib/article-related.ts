@@ -2,5 +2,5 @@
 export const relatedTools: Record<string, string[]> = {
   "choose-your-ai-tool": ["ChatGPT", "Claude", "Perplexity"],
   "write-better-prompts": ["ChatGPT", "Claude", "Midjourney"],
-  "study-with-ai-responsibly": ["Gemini Notebook (NotebookLM)", "Khanmigo", "Quizlet"],
+  "study-with-ai-responsibly": ["Google NotebookLM", "Khanmigo", "Quizlet"],
 };

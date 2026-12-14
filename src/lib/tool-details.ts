@@ -19,7 +19,8 @@ const advantages: Record<CategoryId, string[]> = {
   coding: ["استكشاف مسار أولي لتنفيذ الفكرة", "توفير اقتراحات يمكن فحصها واختبارها"],
 };
 export function toolSlug(tool: Tool): string { return tool.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
-export function findTool(slug: string): Tool | undefined { return tools.find(tool => toolSlug(tool) === slug); }
+const LEGACY_SLUGS: Record<string, string> = { "gemini-notebook-notebooklm": "google-notebooklm" };
+export function findTool(slug: string): Tool | undefined { const target = LEGACY_SLUGS[slug] ?? slug; return tools.find(tool => toolSlug(tool) === target); }
 export function toolDetails(tool: Tool, lang: Lang = "ar") {
   const t = localizeTool(tool, lang);
   if (lang === "ar") return { features: [t.description, ...categoryFeatures[tool.category]], advantages: advantages[tool.category] };
