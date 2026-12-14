@@ -2,11 +2,16 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { AdSlot } from "@/components/AdSlot";
 import { ToolCard } from "@/components/ToolCard";
-import { categories, filterTools, tools } from "@/lib/tools";
+import { categories, filterTools, pricingLabels, tools, type PricingId } from "@/lib/tools";
+
+type DirSearch = { q?: string | undefined; cat?: string | undefined; pricing?: string | undefined; sort?: string | undefined; ar?: boolean | undefined; nosignup?: boolean | undefined };
 
 export const Route = createFileRoute("/")({
-  validateSearch: (search: Record<string, unknown>): { q?: string | undefined; cat?: string | undefined } => {
-    const out: { q?: string | undefined; cat?: string | undefined } = {};
+  validateSearch: (search: Record<string, unknown>): DirSearch => {
+    const out: DirSearch = {};
+    for (const k of ["pricing", "sort"] as const) { const v = search[k]; if (typeof v === "string" && v) out[k] = v; }
+    if (search["ar"] === true || search["ar"] === "1" || search["ar"] === 1) out.ar = true;
+    if (search["nosignup"] === true || search["nosignup"] === "1" || search["nosignup"] === 1) out.nosignup = true;
     if (typeof search["q"] === "string" && search["q"]) out.q = search["q"];
     if (typeof search["cat"] === "string" && search["cat"]) out.cat = search["cat"];
     return out;
@@ -24,10 +29,14 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
+const pricingIds: PricingId[] = ["free", "freemium", "paid"];
+
 function Index() {
-  const { q = "", cat = "" } = Route.useSearch();
+  const { q = "", cat = "", pricing = "", sort = "", ar = false, nosignup = false } = Route.useSearch();
   const navigate = Route.useNavigate();
-  const results = filterTools(tools, q, cat);
+  const results = filterTools(tools, q, cat, { pricing, sort, arabic: ar, noSignup: nosignup });
+  const extraFilters = pricing !== "" || ar || nosignup;
+  const selectCls = "rounded-xl border border-border bg-card px-3 py-2 text-sm text-foreground focus:border-primary";
   const featured = tools.filter((t) => t.featured);
 
   return (
@@ -55,7 +64,7 @@ function Index() {
 
       <div className="px-4"><AdSlot id="home-below-intro" /></div>
 
-      {q === "" && cat === "" && (
+      {q === "" && cat === "" && !extraFilters && (
         <section className="mx-auto max-w-6xl px-4 py-14">
           <h2 className="mb-8 text-3xl font-bold">⭐ أدوات مميزة</h2>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -89,6 +98,31 @@ function Index() {
               {c.icon} {c.name}
             </Link>
           ))}
+        </div>
+        <div className="mb-8 flex flex-wrap items-center gap-3 rounded-2xl border border-border bg-card/50 p-4">
+          <label className="flex items-center gap-2 text-sm">
+            <span className="text-muted-foreground">التسعير:</span>
+            <select aria-label="التسعير" value={pricing} className={selectCls} onChange={(e) => void navigate({ to: ".", search: (p) => ({ ...p, pricing: e.target.value || undefined }), replace: true })}>
+              <option value="">الكل</option>
+              {pricingIds.map((id) => <option key={id} value={id}>{pricingLabels[id]}</option>)}
+            </select>
+          </label>
+          <label className="flex items-center gap-2 text-sm">
+            <span className="text-muted-foreground">الترتيب:</span>
+            <select aria-label="الترتيب" value={sort} className={selectCls} onChange={(e) => void navigate({ to: ".", search: (p) => ({ ...p, sort: e.target.value || undefined }), replace: true })}>
+              <option value="">الترتيب الافتراضي</option>
+              <option value="az">أبجدياً (A–Z)</option>
+            </select>
+          </label>
+          <label className="flex items-center gap-2 text-sm">
+            <input type="checkbox" checked={ar} className="size-4 accent-primary" onChange={(e) => void navigate({ to: ".", search: (p) => ({ ...p, ar: e.target.checked || undefined }), replace: true })} />
+            تدعم العربية
+          </label>
+          <label className="flex items-center gap-2 text-sm">
+            <input type="checkbox" checked={nosignup} className="size-4 accent-primary" onChange={(e) => void navigate({ to: ".", search: (p) => ({ ...p, nosignup: e.target.checked || undefined }), replace: true })} />
+            بدون تسجيل
+          </label>
+          <span className="ms-auto text-sm text-muted-foreground">{results.length} نتيجة</span>
         </div>
         {results.length === 0 ? (
           <p className="py-12 text-center text-muted-foreground">لا توجد أدوات مطابقة لبحثك.</p>
