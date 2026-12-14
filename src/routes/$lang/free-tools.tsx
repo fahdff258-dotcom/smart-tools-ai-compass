@@ -9,7 +9,7 @@ import { localizeTool } from "@/lib/localized";
 
 export const Route = createFileRoute("/$lang/free-tools")({
   staticData: { sitemap: true },
-  head: ({ params }) => { const lang = isLang(params.lang) ? params.lang : "ar"; const t = featureDicts[lang].free; return pageHead(lang, t.title, t.desc, "/free-tools"); },
+  head: ({ params }) => { const lang = isLang(params.lang) ? params.lang : "en"; const t = featureDicts[lang].free; return pageHead(lang, t.title, t.desc, "/free-tools"); },
   component: FreeTools,
 });
 

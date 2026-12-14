@@ -21,7 +21,7 @@ export const Route = createFileRoute("/$lang/finder")({
     if (search["arabic"] === true || search["arabic"] === "true") out.arabic = true;
     return out;
   },
-  head: ({ params }) => { const lang = isLang(params.lang) ? params.lang : "ar"; const t = featureDicts[lang].finder; return pageHead(lang, t.title, t.desc, "/finder"); },
+  head: ({ params }) => { const lang = isLang(params.lang) ? params.lang : "en"; const t = featureDicts[lang].finder; return pageHead(lang, t.title, t.desc, "/finder"); },
   component: Finder,
 });
 

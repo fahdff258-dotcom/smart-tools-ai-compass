@@ -10,7 +10,7 @@ export const Route = createFileRoute("/$")({
         const url = new URL(request.url);
         const first = url.pathname.split("/")[1] ?? "";
         if (isLang(first) || !/^(tools|blog)$/.test(first)) return new Response("Not found", { status: 404 });
-        return new Response(null, { status: 301, headers: { Location: `/ar${url.pathname}${url.search}` } });
+        return new Response(null, { status: 301, headers: { Location: `/en${url.pathname}${url.search}` } });
       },
     },
   },

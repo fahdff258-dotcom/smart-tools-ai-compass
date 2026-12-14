@@ -9,7 +9,7 @@ import { pageHead } from "@/lib/page-head";
 import { localizeTool } from "@/lib/localized";
 export const Route = createFileRoute("/$lang/tools/$slug")({ staticData: { sitemap: true },
   loader: ({ params }) => { const tool = findTool(params.slug); if (!tool) throw notFound(); return tool; },
-  head: ({ loaderData, params }) => { const lang = isLang(params.lang) ? params.lang : "ar"; const d = dictionaries[lang]; return loaderData ? pageHead(lang, loaderData.name, localizeTool(loaderData, lang).description, `/tools/${toolSlug(loaderData)}`) : { meta: [{ title: `${d.tool.missing} — SmartAI Hub` }, { name: "robots", content: "noindex" }] }; },
+  head: ({ loaderData, params }) => { const lang = isLang(params.lang) ? params.lang : "en"; const d = dictionaries[lang]; return loaderData ? pageHead(lang, loaderData.name, localizeTool(loaderData, lang).description, `/tools/${toolSlug(loaderData)}`) : { meta: [{ title: `${d.tool.missing} — SmartAI Hub` }, { name: "robots", content: "noindex" }] }; },
   component: ToolPage, errorComponent: ContentError, notFoundComponent: MissingContent,
 });
 function ToolPage() {

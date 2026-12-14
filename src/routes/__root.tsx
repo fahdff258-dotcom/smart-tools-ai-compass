@@ -120,7 +120,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function langFromPath(pathname: string): Lang {
   const first = pathname.split("/")[1];
-  return isLang(first) ? first : "ar";
+  return isLang(first) ? first : "en";
 }
 
 function RootShell({ children }: { children: ReactNode }) {

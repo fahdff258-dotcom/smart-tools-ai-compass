@@ -20,7 +20,7 @@ export function pageHead(lang: Lang, title: string, description: string, path: s
     links: [
       { rel: "canonical", href: url },
       ...LANGS.map((l) => ({ rel: "alternate", hrefLang: l, href: `${ORIGIN}/${l}${path}` })),
-      { rel: "alternate", hrefLang: "x-default", href: `${ORIGIN}/` },
+      { rel: "alternate", hrefLang: "x-default", href: `${ORIGIN}/en${path}` },
     ],
   };
 }

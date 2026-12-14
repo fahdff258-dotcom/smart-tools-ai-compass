@@ -1,10 +1,9 @@
 import { useParams } from "@tanstack/react-router";
 import type { CategoryId, PricingId } from "./tools";
 
-// French texts are kept but the French version is switched off; /fr URLs redirect to /en.
 const ALL_LANGS = ["ar", "en", "fr"] as const;
 export type Lang = (typeof ALL_LANGS)[number];
-export const LANGS: readonly Lang[] = ["ar", "en"];
+export const LANGS: readonly Lang[] = ALL_LANGS;
 export const DEFAULT_LANG: Lang = "en";
 export const LANG_STORAGE_KEY = "smartai_lang";
 export const langNames: Record<Lang, string> = { ar: "العربية", en: "English", fr: "Français" };
@@ -14,20 +13,9 @@ export function isLang(v: unknown): v is Lang {
 }
 export const dirOf = (lang: Lang) => (lang === "ar" ? "rtl" : "ltr");
 
-// Countries used only when the browser sends no language preference.
-const ARABIC_COUNTRIES = new Set(["MA", "DZ", "TN", "LY", "EG", "SD", "MR", "SA", "AE", "QA", "KW", "BH", "OM", "YE", "JO", "LB", "SY", "IQ", "PS"]);
-
-/** Priority: saved choice → browser languages → country → English. */
-export function detectLang(opts: { saved?: string | null; languages?: readonly string[]; country?: string | null }): Lang {
-  if (isLang(opts.saved)) return opts.saved;
-  for (const tag of opts.languages ?? []) {
-    const base = tag.trim().toLowerCase().split(/[-_;]/)[0];
-    if (isLang(base)) return base;
-  }
-  if (opts.languages && opts.languages.length > 0) return DEFAULT_LANG;
-  const c = opts.country?.toUpperCase();
-  if (c && ARABIC_COUNTRIES.has(c)) return "ar";
-  return DEFAULT_LANG;
+/** A saved manual choice wins; everyone else gets English (no browser or country redirects). */
+export function detectLang(opts: { saved?: string | null }): Lang {
+  return isLang(opts.saved) ? opts.saved : DEFAULT_LANG;
 }
 
 /** Parses an Accept-Language header into tags ordered by q value. */
@@ -108,7 +96,7 @@ export const dictionaries: Record<Lang, Dict> = { ar, en, fr };
 
 export function useLang(): Lang {
   const params = useParams({ strict: false });
-  return isLang(params.lang) ? params.lang : "ar";
+  return isLang(params.lang) ? params.lang : "en";
 }
 export function useT(): Dict { return dictionaries[useLang()]; }
 

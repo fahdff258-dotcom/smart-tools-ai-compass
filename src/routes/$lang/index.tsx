@@ -19,7 +19,7 @@ export const Route = createFileRoute("/$lang/")({ staticData: { sitemap: true },
     if (typeof search["cat"] === "string" && search["cat"]) out.cat = search["cat"];
     return out;
   },
-  head: ({ params }) => { const lang = isLang(params.lang) ? params.lang : "ar"; const t = dictionaries[lang].home; return pageHead(lang, t.title, t.desc, ""); },
+  head: ({ params }) => { const lang = isLang(params.lang) ? params.lang : "en"; const t = dictionaries[lang].home; return pageHead(lang, t.title, t.desc, ""); },
   component: Index,
 });
 
@@ -29,7 +29,7 @@ function Index() {
   const { q = "", cat = "", pricing = "", sort = "", ar = false, nosignup = false } = Route.useSearch();
   const navigate = Route.useNavigate();
   const { lang: raw } = Route.useParams();
-  const lang = isLang(raw) ? raw : "ar";
+  const lang = isLang(raw) ? raw : "en";
   const d = dictionaries[lang]; const t = d.home;
   const localTools = tools.map((tool) => localizeTool(tool, lang));
   const results = filterTools(localTools, q, cat, { pricing, sort, arabic: ar, noSignup: nosignup });

@@ -19,7 +19,7 @@ export const Route = createFileRoute("/$lang/compare")({
     const list = parseCompare(search["tools"], slugs);
     return list.length ? { tools: list.join(",") } : {};
   },
-  head: ({ params }) => { const lang = isLang(params.lang) ? params.lang : "ar"; const t = featureDicts[lang].compare; return pageHead(lang, t.title, t.desc, "/compare"); },
+  head: ({ params }) => { const lang = isLang(params.lang) ? params.lang : "en"; const t = featureDicts[lang].compare; return pageHead(lang, t.title, t.desc, "/compare"); },
   component: Compare,
 });
 

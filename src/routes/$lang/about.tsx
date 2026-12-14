@@ -5,7 +5,7 @@ import { pageHead } from "@/lib/page-head";
 
 export const Route = createFileRoute("/$lang/about")({
   staticData: { sitemap: true },
-  head: ({ params }) => { const lang = isLang(params.lang) ? params.lang : "ar"; const t = dictionaries[lang].about; return pageHead(lang, t.title, t.desc, "/about"); },
+  head: ({ params }) => { const lang = isLang(params.lang) ? params.lang : "en"; const t = dictionaries[lang].about; return pageHead(lang, t.title, t.desc, "/about"); },
   component: About,
 });
 

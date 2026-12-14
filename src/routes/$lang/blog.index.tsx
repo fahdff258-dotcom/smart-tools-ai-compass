@@ -14,7 +14,7 @@ export const Route = createFileRoute("/$lang/blog/")({
     if (typeof s["cat"] === "string" && s["cat"]) out.cat = s["cat"];
     return out;
   },
-  head: ({ params }) => { const lang = isLang(params.lang) ? params.lang : "ar"; const t = dictionaries[lang].blog; return pageHead(lang, t.title, t.desc, "/blog"); },
+  head: ({ params }) => { const lang = isLang(params.lang) ? params.lang : "en"; const t = dictionaries[lang].blog; return pageHead(lang, t.title, t.desc, "/blog"); },
   component: Blog,
 });
 
