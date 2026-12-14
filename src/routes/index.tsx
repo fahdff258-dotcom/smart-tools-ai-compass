@@ -6,7 +6,7 @@ import { categories, filterTools, pricingLabels, tools, type PricingId } from "@
 
 type DirSearch = { q?: string | undefined; cat?: string | undefined; pricing?: string | undefined; sort?: string | undefined; ar?: boolean | undefined; nosignup?: boolean | undefined };
 
-export const Route = createFileRoute("/")({
+export const Route = createFileRoute("/")({ staticData: { sitemap: true },
   validateSearch: (search: Record<string, unknown>): DirSearch => {
     const out: DirSearch = {};
     for (const k of ["pricing", "sort"] as const) { const v = search[k]; if (typeof v === "string" && v) out[k] = v; }

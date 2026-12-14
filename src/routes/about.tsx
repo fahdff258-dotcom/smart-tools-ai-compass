@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 
-export const Route = createFileRoute("/about")({
+export const Route = createFileRoute("/about")({ staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: "من نحن — SmartAI Hub" },

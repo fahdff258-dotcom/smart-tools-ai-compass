@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { CONTACT_EMAIL, X_HANDLE, X_URL } from "@/lib/site";
 
-export const Route = createFileRoute("/contact")({
+export const Route = createFileRoute("/contact")({ staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: "تواصل معنا — SmartAI Hub" },

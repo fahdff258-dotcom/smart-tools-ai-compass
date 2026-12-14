@@ -56,3 +56,6 @@ Common findings:
 - Use the supplied consent module and Consent Mode defaults for privacy decisions; mount the consent UI at the root so settings also work on missing and error pages.
 - Put canonical and Open Graph URLs on leaf content routes via `pageHead`; never add a root canonical because nested links concatenate.
 - Ad spaces go through `AdSlot` as labelled placeholders only; keep them away from navigation and tool links, and load no ad script until AdSense is approved.
+- Every route sets `staticData.sitemap`; `/sitemap.xml` derives static URLs from the router and adds tool/article slugs from the local catalogs.
+- GA4 and Search Console IDs are public constants in `src/lib/site.ts` (empty = off); GA loads under the existing Consent Mode defaults.
+- Tool profiles show `toolLastUpdated` (per-tool `lastUpdated` or `CATALOG_REVIEWED`); bump it only after rechecking official sources.

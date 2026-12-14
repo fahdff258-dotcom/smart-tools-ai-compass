@@ -4,7 +4,7 @@ import { ContentPage } from "@/components/ContentPage";
 import { ContentError, MissingContent } from "@/components/MissingContent";
 import { AdSlot } from "@/components/AdSlot";
 import { pageHead } from "@/lib/page-head";
-export const Route = createFileRoute("/blog/$slug")({
+export const Route = createFileRoute("/blog/$slug")({ staticData: { sitemap: true },
   loader: ({ params }) => { const article = articles.find(item => item.slug === params.slug); if (!article) throw notFound(); return article; },
   head: ({ loaderData }) => loaderData ? pageHead(loaderData.title, loaderData.excerpt, `/blog/${loaderData.slug}`, "article") : { meta: [{ title: "المقال غير موجود — SmartAI Hub" }, { name: "robots", content: "noindex" }] },
   component: ArticlePage, errorComponent: ContentError, notFoundComponent: MissingContent,

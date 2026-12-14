@@ -24,6 +24,8 @@ export type Tool = {
   pricingNote?: string;
   bestFor: string;
   featured?: boolean;
+  /** ISO date this profile's details and pricing were last checked; defaults to CATALOG_REVIEWED. */
+  lastUpdated?: string;
   /** Interface or chat officially usable in Arabic. Only set when confirmed. */
   arabic?: boolean;
   /** Core feature usable without creating an account. Only set when confirmed. */
@@ -66,6 +68,17 @@ export const tools: Tool[] = [
 ];
 
 export type ToolFilters = { pricing?: string; arabic?: boolean; noSignup?: boolean; sort?: string };
+
+/** Date the whole catalog's links and pricing were last checked against official pages. */
+export const CATALOG_REVIEWED = "2026-12-12";
+
+export function toolLastUpdated(t: Tool): string {
+  return t.lastUpdated ?? CATALOG_REVIEWED;
+}
+
+export function formatArabicDate(iso: string): string {
+  return new Date(`${iso}T00:00:00Z`).toLocaleDateString("ar", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
+}
 
 export function filterTools(list: Tool[], q: string, cat: string, f: ToolFilters = {}): Tool[] {
   const query = q.trim().toLowerCase();

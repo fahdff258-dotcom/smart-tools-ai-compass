@@ -40,7 +40,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
         <div className="mx-auto mb-8 grid max-w-6xl gap-8 sm:grid-cols-3">
           <div><h2 className="mb-3 text-xl font-bold text-foreground">SmartAI Hub</h2><p className="leading-loose">دليل عربي لأدوات حقيقية ومقالات عملية. تحقق من المعلومات والشروط الرسمية قبل الاستخدام.</p></div>
           <nav aria-label="صفحات الموقع" className="flex flex-col items-start gap-3"><h2 className="font-bold text-foreground">استكشف الموقع</h2><Link to="/">دليل الأدوات</Link><Link to="/blog">المدونة</Link><Link to="/about">من نحن</Link><Link to="/contact">تواصل معنا</Link></nav>
-          <nav aria-label="المعلومات القانونية" className="flex flex-col items-start gap-3"><h2 className="font-bold text-foreground">المعلومات والخصوصية</h2><Link to="/privacy">سياسة الخصوصية</Link><Link to="/terms">شروط الاستخدام</Link><button onClick={openPrivacySettings} className="text-start underline underline-offset-4">إعدادات الخصوصية</button></nav>
+          <nav aria-label="المعلومات القانونية" className="flex flex-col items-start gap-3"><h2 className="font-bold text-foreground">المعلومات والخصوصية</h2><Link to="/privacy">سياسة الخصوصية</Link><Link to="/terms">شروط الاستخدام</Link><Link to="/affiliate-disclosure">إفصاح الروابط التابعة</Link><button onClick={openPrivacySettings} className="text-start underline underline-offset-4">إعدادات الخصوصية</button></nav>
         </div>
         <div className="text-center">
         <a href={X_URL} target="_blank" rel="noopener noreferrer" aria-label="حسابنا على X" className="mx-auto mb-3 flex size-10 items-center justify-center rounded-full border border-border text-foreground transition hover:border-primary">
