@@ -59,7 +59,7 @@ Common findings:
 - Every route sets `staticData.sitemap`; `/sitemap.xml` derives static URLs from the router and adds tool/article slugs from the local catalogs.
 - GA4 and Search Console IDs are public constants in `src/lib/site.ts` (empty = off); GA loads under the existing Consent Mode defaults.
 - Tool profiles show `toolLastUpdated` (per-tool `lastUpdated` or `CATALOG_REVIEWED`); bump it only after rechecking official sources.
-- Every page lives under `src/routes/$lang/` (ar|en|fr); UI strings come from `src/lib/i18n.ts` dictionaries so no page mixes languages; English is the default: `/` sends a saved manual choice or else `/en`, no browser/country detection, and unprefixed URLs 301 to `/en/...`.
+- Every page lives under `src/routes/$lang/` (ar|en; French texts kept but switched off, /fr 301s to /en); UI strings come from `src/lib/i18n.ts` dictionaries so no page mixes languages; English is the default: `/` sends a saved manual choice or else `/en`, no browser/country detection, and unprefixed URLs 301 to `/en/...`.
 - Translated tool texts live in `tools-i18n.ts`, articles in `articles-en/fr.ts`, legal text in `legal-i18n.ts`; read them through `src/lib/localized.ts` so every language shows its own text.
 - Tool logos are official site icons stored as CDN assets under `src/assets/tool-logos/<slug>.png.asset.json` (read via `tool-logos.ts`); never hotlink a logo service so visitors' IPs aren't shared.
 - Finder, comparison and free-tools pages only use catalog data; unconfirmed facts (Arabic, no sign-up) show as "not confirmed", never as "no".

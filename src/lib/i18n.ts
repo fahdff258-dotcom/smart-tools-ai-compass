@@ -3,7 +3,8 @@ import type { CategoryId, PricingId } from "./tools";
 
 const ALL_LANGS = ["ar", "en", "fr"] as const;
 export type Lang = (typeof ALL_LANGS)[number];
-export const LANGS: readonly Lang[] = ALL_LANGS;
+// French texts are kept but the French version is switched off; /fr URLs redirect to /en.
+export const LANGS: readonly Lang[] = ["ar", "en"];
 export const DEFAULT_LANG: Lang = "en";
 export const LANG_STORAGE_KEY = "smartai_lang";
 export const langNames: Record<Lang, string> = { ar: "العربية", en: "English", fr: "Français" };

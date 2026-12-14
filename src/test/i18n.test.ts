@@ -4,7 +4,7 @@ import { detectLang, parseAcceptLanguage } from "@/lib/i18n";
 describe("language detection", () => {
   it("keeps a manually saved language", () => {
     expect(detectLang({ saved: "ar" })).toBe("ar");
-    expect(detectLang({ saved: "fr" })).toBe("fr");
+    expect(detectLang({ saved: "fr" })).toBe("en");
   });
   it("defaults to English without a saved choice", () => {
     expect(detectLang({})).toBe("en");
