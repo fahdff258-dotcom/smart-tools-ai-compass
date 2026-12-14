@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { toolSlug } from "@/lib/tool-details";
+import { trackToolClick } from "@/lib/click-tracking";
 import { ExternalLink, Lightbulb } from "lucide-react";
 import { type PricingId, type Tool } from "@/lib/tools";
 import { dictionaries, useLang } from "@/lib/i18n";
@@ -32,6 +33,7 @@ export function ToolCard({ tool }: { tool: Tool }) {
       <div className="mb-3 grid grid-cols-[minmax(0,1fr)_auto] gap-2"><Link to="/$lang/tools/$slug" params={{ lang, slug: toolSlug(tool) }} className="rounded-xl border border-border px-4 py-2.5 text-center text-sm font-semibold text-primary transition hover:border-primary">{d.card.details}</Link><Link to="/$lang/compare" params={{ lang }} search={{ tools: toolSlug(tool) }} className="rounded-xl border border-border px-3 py-2.5 text-center text-sm text-muted-foreground transition hover:border-primary hover:text-foreground">{f.card.compare}</Link></div>
       <a
         href={tool.url}
+        onClick={() => trackToolClick(toolSlug(tool))}
         target="_blank"
         rel="noopener noreferrer"
         className="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-brand px-4 py-2.5 text-sm font-semibold text-primary-foreground transition hover:opacity-90"

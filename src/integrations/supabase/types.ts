@@ -14,31 +14,80 @@ export type Database = {
   }
   public: {
     Tables: {
-      tool_suggestions: {
+      tool_clicks: {
         Row: {
-          created_at: string
-          id: string
-          lang: string
-          name: string
-          status: string
-          url: string
+          clicks: number
+          day: string
+          tool_slug: string
         }
         ComputedFields: never
         Insert: {
+          clicks?: number
+          day?: string
+          tool_slug: string
+        }
+        Update: {
+          clicks?: number
+          day?: string
+          tool_slug?: string
+        }
+        Relationships: []
+      }
+      tool_suggestions: {
+        Row: {
+          best_for_ar: string | null
+          best_for_en: string | null
+          best_for_fr: string | null
+          category: string | null
+          created_at: string
+          description_ar: string | null
+          description_en: string | null
+          description_fr: string | null
+          id: string
+          lang: string
+          name: string
+          pricing: string | null
+          reviewed_at: string | null
+          status: string
+          url: string
+          url_key: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          best_for_ar?: string | null
+          best_for_en?: string | null
+          best_for_fr?: string | null
+          category?: string | null
           created_at?: string
+          description_ar?: string | null
+          description_en?: string | null
+          description_fr?: string | null
           id?: string
           lang?: string
           name: string
+          pricing?: string | null
+          reviewed_at?: string | null
           status?: string
           url: string
+          url_key?: never
         }
         Update: {
+          best_for_ar?: string | null
+          best_for_en?: string | null
+          best_for_fr?: string | null
+          category?: string | null
           created_at?: string
+          description_ar?: string | null
+          description_en?: string | null
+          description_fr?: string | null
           id?: string
           lang?: string
           name?: string
+          pricing?: string | null
+          reviewed_at?: string | null
           status?: string
           url?: string
+          url_key?: never
         }
         Relationships: []
       }
@@ -73,6 +122,7 @@ export type Database = {
         }
         Returns: boolean
       }
+      record_tool_click: { Args: { _slug: string }; Returns: undefined }
     }
     Enums: {
       app_role: "admin" | "user"

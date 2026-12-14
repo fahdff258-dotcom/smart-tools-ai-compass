@@ -9,6 +9,7 @@ import { pageHead } from "@/lib/page-head";
 import { tools } from "@/lib/tools";
 import { toolDetails, toolSlug } from "@/lib/tool-details";
 import { localizeTool } from "@/lib/localized";
+import { trackToolClick } from "@/lib/click-tracking";
 import { MAX_COMPARE, parseCompare } from "@/lib/finder";
 
 const slugs = tools.map(toolSlug);
@@ -42,7 +43,7 @@ function Compare() {
     { label: t.rows.bestFor, render: (x) => x.bestFor },
     { label: t.rows.features, render: (x) => <ul className="list-inside list-disc space-y-1">{toolDetails(x, lang).features.slice(1).map((f) => <li key={f}>{f}</li>)}</ul> },
     { label: t.rows.source, render: (x) => <a href={x.pricingSource} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-primary">{t.open} <ExternalLink aria-hidden="true" className="size-3.5" /></a> },
-    { label: t.rows.site, render: (x) => <a href={x.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-primary">{d.card.visit} <ExternalLink aria-hidden="true" className="size-3.5" /></a> },
+    { label: t.rows.site, render: (x) => <a href={x.url} onClick={() => trackToolClick(toolSlug(x))} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-primary">{d.card.visit} <ExternalLink aria-hidden="true" className="size-3.5" /></a> },
   ];
   return <SiteLayout><section className="mx-auto max-w-6xl px-4 py-14 sm:py-20">
     <h1 className="mb-4 text-3xl font-extrabold sm:text-4xl">{t.title}</h1>

@@ -1,3 +1,4 @@
+import { ApprovedSuggestions } from "@/components/ApprovedSuggestions";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { AdSlot } from "@/components/AdSlot";
@@ -132,6 +133,7 @@ function Index() {
           </div>
         )}
       </section>
+      <ApprovedSuggestions />
     </SiteLayout>
   );
 }

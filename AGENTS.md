@@ -63,3 +63,5 @@ Common findings:
 - Translated tool texts live in `tools-i18n.ts`, articles in `articles-en/fr.ts`, legal text in `legal-i18n.ts`; read them through `src/lib/localized.ts` so every language shows its own text.
 - Tool logos are official site icons stored as CDN assets under `src/assets/tool-logos/<slug>.png.asset.json` (read via `tool-logos.ts`); never hotlink a logo service so visitors' IPs aren't shared.
 - Finder, comparison and free-tools pages only use catalog data; unconfirmed facts (Arabic, no sign-up) show as "not confirmed", never as "no".
+- Suggestions are published only when `status='approved'` and `description_en` is set (RLS enforces it); `ApprovedSuggestions` shows them with the current language's text, falling back to English. The same site can't be suggested twice, because a unique `url_key` must match `urlKey()` in `src/lib/suggestions.ts`.
+- Clicks on official links go through `trackToolClick` → `record_tool_click` RPC (daily per-tool counter, no personal data) and only fire with analytics consent; never record conversions or revenue the site cannot observe.
