@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://smart-arabic-ai-compass.lovable.app/sitemap.xml
+Sitemap: https://smart-tools-ai-compass.lovable.app/sitemap.xml

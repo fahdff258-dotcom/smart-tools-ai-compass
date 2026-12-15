@@ -5,7 +5,7 @@ import { toolSlug } from "@/lib/tool-details";
 import { articles } from "@/lib/articles";
 import { LANGS } from "@/lib/i18n";
 
-const BASE_URL = "https://smart-arabic-ai-compass.lovable.app";
+const BASE_URL = "https://smart-tools-ai-compass.lovable.app";
 const SHARED_PAGES = ["", "/about", "/contact", "/blog", "/privacy", "/terms", "/affiliate-disclosure", "/compare", "/free-tools", "/finder"];
 
 function sitemapEntries(): SitemapEntry[] {

@@ -11,9 +11,11 @@ import { localizeTool } from "@/lib/localized";
 import { toolProfiles } from "@/lib/tool-profiles";
 import { editorialFor } from "@/lib/editorial";
 import { CopyPromptButton } from "@/components/CopyPromptButton";
+const toolTitleSuffix: Record<string, string> = { en: ": features, free plan and limits", ar: ": المزايا والخطة المجانية والقيود", fr: " : fonctionnalités, offre gratuite et limites" };
+
 export const Route = createFileRoute("/$lang/tools/$slug")({ staticData: { sitemap: true },
   loader: ({ params }) => { const tool = findTool(params.slug); if (!tool) throw notFound(); return tool; },
-  head: ({ loaderData, params }) => { const lang = isLang(params.lang) ? params.lang : "en"; const d = dictionaries[lang]; return loaderData ? pageHead(lang, loaderData.name, localizeTool(loaderData, lang).description, `/tools/${toolSlug(loaderData)}`) : { meta: [{ title: `${d.tool.missing} — SmartAI Hub` }, { name: "robots", content: "noindex" }] }; },
+  head: ({ loaderData, params }) => { const lang = isLang(params.lang) ? params.lang : "en"; const d = dictionaries[lang]; return loaderData ? pageHead(lang, `${loaderData.name}${toolTitleSuffix[lang]}`, localizeTool(loaderData, lang).description, `/tools/${toolSlug(loaderData)}`, "website", [{ name: d.nav.home, path: "" }, { name: loaderData.name, path: `/tools/${toolSlug(loaderData)}` }]) : { meta: [{ title: `${d.tool.missing} — SmartAI Hub` }, { name: "robots", content: "noindex" }] }; },
   component: ToolPage, errorComponent: ContentError, notFoundComponent: MissingContent,
 });
 function ToolPage() {
